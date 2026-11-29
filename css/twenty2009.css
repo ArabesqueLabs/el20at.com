@@ -268,8 +268,6 @@ a:hover { color: var(--al-color-accent-hover); }
 .t9f__bottom-inner { max-inline-size: 970px; margin-inline: auto; display: flex; flex-wrap: wrap; align-items: center;
   justify-content: space-between; gap: 8px 24px; padding-block: 14px; color: var(--t9-color-text-dim); font-size: 0.85em; }
 .t9f__bottom-inner p { margin: 0; }
-.t9f__top { color: var(--al-color-accent); text-decoration: none; white-space: nowrap; }
-.t9f__top:hover { color: var(--al-color-accent-hover); text-decoration: underline; }
 @media (max-width: 52rem) {
   .t9f__bottom-inner { padding-inline: 16px; }
   .t9f__search { max-inline-size: none; }
