@@ -28,7 +28,6 @@
 .t9f__bottom-inner p { margin: 0; }
 .t9f__credit a { font-weight: 700; }
 .t9f__heart { color: #FF6B6B; }
-.t9f__top { opacity: 0.85; }
 .t9f__end { display: flex; align-items: center; gap: 16px; }
 .t9f__repo { display: inline-flex; opacity: 0.85; }
 .t9f__repo:hover, .t9f__repo:focus-visible { opacity: 1; }
