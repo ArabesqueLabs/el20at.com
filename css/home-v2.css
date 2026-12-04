@@ -7,7 +7,7 @@
 .hv-home { padding-block: 24px 40px; }
 .hv-sr { position: absolute; inline-size: 1px; block-size: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .hv-date { color: var(--t9-color-text-faint); font-size: 0.8em; white-space: nowrap; }
-.hv-tag { display: inline-block; padding: 1px 10px; background: var(--ct, var(--t9-color-text-dim)); color: var(--al-color-on-accent); font-weight: 700;
+.hv-tag { display: inline-block; padding: 1px 10px; background: var(--ct, var(--t9-color-text-dim)); color: #FFFFFF; font-weight: 700;
   font-size: 0.85em; text-decoration: none; box-shadow: 2px 2px 0 var(--al-color-line-strong); }
 .hv-tag:hover { background: var(--al-color-accent); color: var(--al-color-on-accent); }
 .hv-tag--sm { padding: 0 6px; font-size: 0.8em; box-shadow: none; }
@@ -105,7 +105,7 @@
 .hv-best__list li { display: flex; gap: 10px; padding: 8px 0; background: url(/2009/dot.gif) repeat-x left top; }
 .hv-best__list li:first-child { background: none; }
 .hv-best__rank { flex: none; display: grid; place-items: center; inline-size: 1.6rem; block-size: 1.6rem; border-radius: 50%;
-  background: var(--ct); color: var(--al-color-on-accent); font-size: 0.8em; font-weight: 700; }
+  background: var(--ct); color: #FFFFFF; font-size: 0.8em; font-weight: 700; }
 .hv-best__body { display: flex; flex-direction: column; gap: 3px; min-inline-size: 0; }
 .hv-best__title { color: var(--al-color-accent); font-weight: 700; text-decoration: none; line-height: 1.4; font-size: 0.95em; }
 .hv-best__title:hover { color: var(--al-color-accent-hover); text-decoration: underline; }
@@ -117,7 +117,7 @@
 .hv-writers a { display: grid; grid-template-columns: auto 1fr; grid-template-rows: auto auto; column-gap: 10px; align-items: center;
   color: inherit; text-decoration: none; }
 .hv-writer__initial { grid-row: 1 / 3; display: grid; place-items: center; inline-size: 2.6rem; block-size: 2.6rem; border-radius: 50%;
-  background: var(--ct); color: var(--al-color-on-accent); font-weight: 700; font-size: 1.1em; }
+  background: var(--ct); color: #FFFFFF; font-weight: 700; font-size: 1.1em; }
 .hv-writer__name { color: var(--al-color-accent); font-weight: 700; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .hv-writers a:hover .hv-writer__name { color: var(--al-color-accent-hover); text-decoration: underline; }
 .hv-writer__meta { color: var(--t9-color-text-faint); font-size: 0.8em; }
@@ -244,7 +244,7 @@
 .hv-tl__m .hv-tl__bar { flex: none; min-inline-size: 0; }
 .hv-tl__said { position: absolute; inset-inline: -1px; inset-block-end: var(--s); block-size: 2px; background: #D35400; pointer-events: none; }
 .hv-tl__mark { position: absolute; inset-block-end: calc(var(--h) + 8px + var(--i, 0) * 14px); inset-inline-start: 50%; z-index: 1;
-  inline-size: 10px; block-size: 10px; margin-inline-start: -5px; background: var(--c); border: 2px solid #FFFFFF; outline: 1px solid var(--c); transform: rotate(45deg); }
+  inline-size: 10px; block-size: 10px; margin-inline-start: -5px; background: var(--c); border: 2px solid var(--al-color-surface); outline: 1px solid var(--c); transform: rotate(45deg); }
 .hv-tl__mark:hover, .hv-tl__mark:focus-visible { outline: 2px solid var(--al-color-accent-hover); }
 .hv-tl__bar.is-open { outline: 2px solid var(--al-color-accent-hover); outline-offset: 1px; }
 .hv-hero .hv-tl__bars { block-size: 150px; margin-block-start: 22px; }    /* room for the diamonds above the busiest bars */
@@ -260,5 +260,5 @@
 .hv-tl-month__list { margin: 0; padding: 0; list-style: none; columns: 2 18rem; column-gap: 28px; }
 .hv-tl-month__list li { break-inside: avoid; display: flex; gap: 8px; align-items: baseline; padding: 5px 0; border-block-end: 1px dotted var(--t9-color-line-mid); }
 .hv-tl-month__day { flex: none; min-inline-size: 1.6em; color: var(--t9-color-text-faint); font-size: 0.85em; }
-.hv-tl-month__n { flex: none; margin-inline-start: auto; color: #A04000; font-size: 0.8em; }
+.hv-tl-month__n { flex: none; margin-inline-start: auto; color: var(--t9-color-warm); font-size: 0.8em; }
 .hv-tl-month__more { display: inline-block; margin-block-start: 10px; font-size: 0.9em; }

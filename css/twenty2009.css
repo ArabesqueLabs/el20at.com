@@ -2,7 +2,7 @@
    its colours, rules, section labels, layout and 970px page; the theme's fonts are kept.
    Values from the 2009 stylesheets (templates/ja_teline_ii/css/*.css in the archive); graphics in
    /2009/ (see static/2009/SOURCE.txt). Templates: partials/header.html, partials/footer.html,
-   index.html, page.html. Light only (templates/base.html). */
+   index.html, page.html. Dark values in css/dark.css. */
 
 :root, :root[data-theme] {
   --al-size-page: 60.625rem;               /* the 2009 page: 970px */
@@ -28,6 +28,24 @@
   --t9-color-line-faint: #E0E0E0;
   --t9-color-line-soft: #E5E5E5;           /* thin rules between items */
   --t9-rule: var(--al-color-text-muted);
+  /* roles the 2009 sheets coloured inline; css/dark.css gives each its dark value */
+  --t9-color-heading: #222222;             /* titles */
+  --t9-color-text-body: #444444;           /* excerpts, lede, comments */
+  --t9-color-accent-strong: #004B80;       /* navy titles on washes */
+  --t9-color-fill: #006699;                /* buttons with white text */
+  --t9-color-fill-hover: #004B80;
+  --t9-color-wash: #EEF4F8;                /* pale blue bands and hovers */
+  --t9-color-wash-line: #C9D9E5;
+  --t9-color-warm: #A04000;                /* counts, "most read" */
+  --t9-color-warm-wash: #FFF4EB;
+  --t9-color-warm-soft: #F5B183;
+  --t9-color-said: #E07B00;
+  --t9-color-red: #CC0000;
+  --t9-color-mark: #FFF1B8;                /* search highlights */
+  --t9-color-track: #EEEEEE;               /* empty bars */
+  --t9-cal-1: #E6F0F6; --t9-cal-2: #99C2D9; --t9-cal-3: #4D94BA; --t9-cal-4: #006699;
+  --t9-cal-3-ink: #FFFFFF; --t9-cal-4-ink: #FFFFFF;
+  --t9-lift: 0%;                           /* how far section colours used as text are lightened */
 }
 body { background: var(--al-color-surface); color: var(--al-color-text); }
 a:hover { color: var(--al-color-accent-hover); }
@@ -73,9 +91,9 @@ a:hover { color: var(--al-color-accent-hover); }
 .t9-label { display: flow-root; margin-block-end: 5px; }
 .t9-label a { float: right; display: block; padding: 0 0 2px 2px; font-weight: 700; text-decoration: none;
   background: url(/2009/zin-section-bg.gif) no-repeat left top var(--al-color-line-strong); }
-.t9-label a span { display: block; min-inline-size: 100px; padding: 1px 10px; color: var(--al-color-on-accent); font-size: 0.9em;
+.t9-label a span { display: block; min-inline-size: 100px; padding: 1px 10px; color: #FFFFFF; font-size: 0.9em;
   background: var(--t9-label, var(--t9-color-text-dim)); }
-.t9-label a:hover span { background: var(--al-color-accent); }
+.t9-label a:hover span { background: var(--t9-color-fill); }
 .t9-label--page { margin-block-end: var(--al-space-4); }
 
 /* ---- the home page ----------------------------------------------------------------------------- */
@@ -109,13 +127,13 @@ a:hover { color: var(--al-color-accent-hover); }
 
 /* no archived picture: a tile in the section's colour, with its name */
 .t9-ph { display: flex; align-items: center; justify-content: center; text-align: center; text-decoration: none;
-  color: var(--al-color-on-accent); font-weight: 700; font-size: 0.85em; line-height: 1.3; padding: 6px;
+  color: #FFFFFF; font-weight: 700; font-size: 0.85em; line-height: 1.3; padding: 6px;
   background: var(--t9-label, var(--al-color-line-strong)) url(/2009/dot.gif) repeat; box-sizing: border-box;
   background-blend-mode: soft-light; }
 .t9-hl__img.t9-ph { font-size: 1.6em; }
 .t9-ph span { opacity: 0.95; }
 .t9-ph--logo { background: var(--al-color-surface-sunk) url(/2009/logo.gif) no-repeat center / 70% auto; background-blend-mode: normal; border: 1px solid var(--t9-color-line-soft); }
-.t9-ph:hover { color: var(--al-color-on-accent); filter: brightness(1.08); }
+.t9-ph:hover { color: #FFFFFF; filter: brightness(1.08); }
 
 /* section boxes: the latest article, three more headlines, and a link to the section */
 .t9-zin { display: grid; grid-template-columns: 1fr 1fr; gap: 0 20px; margin-block-start: 10px; }
@@ -200,7 +218,7 @@ a:hover { color: var(--al-color-accent-hover); }
 .t9-label--inline { display: inline-flex; margin: 0; vertical-align: middle; }
 .t9-label--inline a { float: none; }
 .t9-label--inline a span, .t9-label--inline > span { min-inline-size: 0; padding: 0 8px; font-size: 0.85em; line-height: 1.6; }
-.t9-label--inline > span { display: block; color: var(--al-color-on-accent); background: var(--t9-label, var(--t9-color-text-dim)); }
+.t9-label--inline > span { display: block; color: #FFFFFF; background: var(--t9-label, var(--t9-color-text-dim)); }
 
 /* the home page's writers box: every writer, scrolling inside the box (templates/index.html) */
 .t9-list--scroll { max-block-size: 26rem; overflow-y: auto; padding-inline-end: 6px; scrollbar-width: thin; }

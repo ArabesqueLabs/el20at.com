@@ -48,7 +48,7 @@
 .s-comments__note { font-size: var(--ar-fs-ui); line-height: 1.8; }
 .s-comment__author { font-size: var(--ar-fs-ui); font-weight: 600; }
 .s-comment__when { font-family: var(--al-font-sans); font-size: var(--ar-fs-small); letter-spacing: 0; }
-.s-comment__body { font-family: var(--al-font-serif); font-size: var(--ar-fs-comment); line-height: 1.9; color: #444444; }
+.s-comment__body { font-family: var(--al-font-serif); font-size: var(--ar-fs-comment); line-height: 1.9; color: var(--t9-color-text-body); }
 
 /* "about this archived copy", the excerpt note, the report link */
 .ar-provenance, .ar-provenance .al-notice__title { font-size: var(--ar-fs-ui); }
@@ -66,12 +66,12 @@
 .ar-side { margin-block-start: var(--al-space-12); }
 .ar-side .ar-provenance { margin-block-start: 0; }
 .ar-related { margin-block-end: var(--al-space-4); padding: 14px 18px; border-inline-start: 3px solid #F47216;
-              background: #FFF4EB; font-size: var(--ar-fs-ui); }
-.ar-related__title { margin: 0 0 8px; font-weight: 700; color: #A04000; }
+              background: var(--t9-color-warm-wash); font-size: var(--ar-fs-ui); }
+.ar-related__title { margin: 0 0 8px; font-weight: 700; color: var(--t9-color-warm); }
 .ar-related__list { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 6px; }
 .ar-related__list li { line-height: 1.6; }
-.ar-related__list a { color: #333333; text-decoration: underline; text-decoration-color: #F5B183; text-underline-offset: 0.25em; }
-.ar-related__list a:hover { color: #A04000; text-decoration-color: currentColor; }
+.ar-related__list a { color: var(--al-color-text); text-decoration: underline; text-decoration-color: var(--t9-color-warm-soft); text-underline-offset: 0.25em; }
+.ar-related__list a:hover { color: var(--t9-color-warm); text-decoration-color: currentColor; }
 
 /* ---- elsewhere: no Arabic text under 13px (Kufi's small sizes blur), except the dense grids (the
    calendar's cells, the letters' counts) and the labels the user set at 12px (home "writer of the day",
