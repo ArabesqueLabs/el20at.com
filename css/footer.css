@@ -16,8 +16,8 @@
 .t9f__search { display: flex; margin-block-start: 14px; border: 1px solid #3D6680; max-inline-size: 22rem; }
 .t9f__input { flex: 1; min-inline-size: 0; border: 0; padding: 8px 10px; background: #1C4058; color: #FFFFFF; font: inherit; font-size: 0.85em; }
 .t9f__input::placeholder { color: #9FB6C7; }
-.t9f__go { border: 0; padding: 0 14px; background: #006699; color: #FFFFFF; font: inherit; font-size: 0.85em; cursor: pointer; }
-.t9f__go:hover { background: #0077B3; }
+.t9f__go { border: 0; padding: 0 14px; background: var(--t9-color-fill); color: #FFFFFF; font: inherit; font-size: 0.85em; cursor: pointer; }
+.t9f__go:hover { background: var(--t9-color-fill-hover); }
 .t9f__sr { position: absolute; inline-size: 1px; block-size: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .t9f__title { margin: 0 0 10px; color: #FFFFFF; font-size: 0.95em; font-weight: 700; }
 .t9f__list { margin: 0; padding: 0; list-style: none; font-size: 0.85em; line-height: 2.2; }

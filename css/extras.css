@@ -22,7 +22,7 @@
 /* the special sites' front pages */
 .ar-section__about { margin-block: -6px 22px; color: var(--t9-color-text-soft); font-size: 1.05em; line-height: 1.8; }
 .ar-section__own { margin-block-end: 26px; }
-.ar-section__own h2 { margin: 0 0 10px; color: var(--ct); font-size: 1.05em; font-weight: 700; }
+.ar-section__own h2 { margin: 0 0 10px; color: color-mix(in oklab, var(--ct), #FFFFFF var(--t9-lift)); font-size: 1.05em; font-weight: 700; }
 .ar-own { display: grid; grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr)); gap: 10px; margin: 0; padding: 0; list-style: none; }
 .ar-own a { display: flex; flex-direction: column; gap: 2px; padding: 10px 14px; border: 1px solid var(--t9-color-line-soft);
   border-block-start: 3px solid var(--ct); color: var(--al-color-accent); font-weight: 700; text-decoration: none; }

@@ -28,26 +28,26 @@ a:hover { color: var(--al-color-accent-hover); }
    row 1 (sticky): the logo, the name over the dates, the search filling the rest; no colour stripe
    row 2: the content menu in 14px, the current item in blue with a 3px rule under it */
 .t9h__stripe { display: none; }
-.t9h__top { background: #FFFFFF; border-block-end: 1px solid #E5E5E5; box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06); }
+.t9h__top { background: var(--al-color-surface); border-block-end: 1px solid var(--t9-color-line-soft); box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06); }
 .t9h__bar { box-sizing: border-box; max-inline-size: 1080px; margin-inline: auto; padding: 10px 20px; gap: 10px 20px; }
 @media (max-width: 1100px) { .t9h__bar { margin-inline: 0; } }
 .t9h__brand { gap: 10px; }
 .t9h__logo { block-size: 40px; }
 .t9h__words { line-height: 1.4; }
-.t9h__name { font-size: 19px; font-weight: 700; color: #006699; }
-.t9h__tagline { display: block; font-size: 12px; color: #666666; }
-.t9h__search { flex: 1 1 320px; max-inline-size: none; margin-inline-start: 0; border: 1px solid #ABABAB; background: #FFFFFF; }
+.t9h__name { font-size: 19px; font-weight: 700; color: var(--al-color-accent); }
+.t9h__tagline { display: block; font-size: 12px; color: var(--al-color-text-muted); }
+.t9h__search { flex: 1 1 320px; max-inline-size: none; margin-inline-start: 0; border: 1px solid var(--al-color-line-strong); background: var(--al-color-surface); }
 .t9h__input { padding: 9px 12px; font-size: 14px; }
-.t9h__go { padding: 0 18px; border: 0; background: #006699; color: #FFFFFF; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer; }
-.t9h__go:hover { background: #004B80; }
-.t9-types { border-block-start: 0; border-block-end: 1px solid #E5E5E5; background: #FFFFFF; }
+.t9h__go { padding: 0 18px; border: 0; background: var(--t9-color-fill); color: #FFFFFF; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer; }
+.t9h__go:hover { background: var(--t9-color-fill-hover); }
+.t9-types { border-block-start: 0; border-block-end: 1px solid var(--t9-color-line-soft); background: var(--al-color-surface); }
 .t9-types__list { box-sizing: border-box; max-inline-size: 1080px; padding: 0 20px; gap: 2px 22px; font-size: 14px; }
 @media (max-width: 1100px) { .t9-types__list { margin-inline: 0; } }
-.t9-types__list > li > a, .t9-types .t9-drop__toggle { padding: 9px 0 7px; font-size: 14px; color: #333333; border-block-end: 3px solid transparent; }
+.t9-types__list > li > a, .t9-types .t9-drop__toggle { padding: 9px 0 7px; font-size: 14px; color: var(--al-color-text); border-block-end: 3px solid transparent; }
 .t9-types__list > li > a:hover, .t9-types .t9-drop__toggle:hover { color: var(--al-color-accent-hover); border-block-end-color: transparent; }
-.t9-types__list > li.active > a, .t9-types__list > li.active .t9-drop__toggle { color: #006699; font-weight: 700; border-block-end-color: #006699; }
+.t9-types__list > li.active > a, .t9-types__list > li.active .t9-drop__toggle { color: var(--al-color-accent); font-weight: 700; border-block-end-color: var(--al-color-accent); }
 .t9-types__end { margin-inline-start: auto; }
-.t9-types__end > a, .t9-types__end2 > a { color: #666666 !important; }
+.t9-types__end > a, .t9-types__end2 > a { color: var(--al-color-text-muted) !important; }
 
 /* ---- the footer: the light band of the published site, in the new four columns ---------------------------- */
 .t9f { background: var(--al-color-surface-sunk); color: var(--t9-color-text-soft); border-block-start: 1px solid var(--t9-color-line-soft); }
@@ -60,8 +60,8 @@ a:hover { color: var(--al-color-accent-hover); }
 .t9f__note { color: var(--t9-color-text-soft); }
 .t9f__title { color: var(--al-color-text); }
 .t9f__search { border-color: var(--al-color-line); }
-.t9f__input { background: #FFFFFF; color: var(--al-color-text); }
-.t9f__input::placeholder { color: #8A8A8A; }
+.t9f__input { background: var(--al-color-surface); color: var(--al-color-text); }
+.t9f__input::placeholder { color: var(--t9-color-text-dim); }
 .t9f__bottom { border-block-start-color: var(--t9-color-line-soft); }
-.t9f__heart { color: #CC0000; }
+.t9f__heart { color: var(--t9-color-red); }
 .t9h__go { flex: none; inline-size: auto; min-inline-size: 64px; white-space: nowrap; }

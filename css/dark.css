@@ -1,0 +1,88 @@
+/* 20at archive: the dark theme. Follows the system unless the reader picks light or dark with the header's
+   button (the theme's toggle: system, light, dark; kept in localStorage "al-theme", on <html data-theme>).
+   Only tokens: every colour in the other sheets reads from these (css/twenty2009.css has the light values).
+   Loaded last. Section colours stay as they were on fills; used as text they're lightened (--t9-lift). */
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --al-color-bg: #16191B;
+    --al-color-surface: #16191B;
+    --al-color-surface-sunk: #1F2326;
+    --al-color-text: #DEDEDE;
+    --al-color-text-muted: #A9A9A9;
+    --al-color-line: #3E4347;
+    --al-color-line-strong: #5E6469;
+    --al-color-accent: #6DB8E0;
+    --al-color-accent-wash: rgba(109, 184, 224, 0.14);
+    --al-color-on-accent: #0E1A21;
+    --t9-color-text-soft: #B8B8B8;
+    --t9-color-text-quiet: #A0A0A0;
+    --t9-color-text-dim: #929292;
+    --t9-color-text-faint: #8A8A8A;
+    --t9-color-text-fainter: #747474;
+    --t9-color-fill-quiet: #5A5F63;
+    --t9-color-line-mid: #383D41;
+    --t9-color-line-faint: #33383C;
+    --t9-color-line-soft: #2F3438;
+    --t9-color-heading: #F0F0F0;
+    --t9-color-text-body: #CACACA;
+    --t9-color-accent-strong: #8FCBEB;
+    --t9-color-fill: #1F6E9A;
+    --t9-color-fill-hover: #2A82B4;
+    --t9-color-wash: #1C2830;
+    --t9-color-wash-line: #34495A;
+    --t9-color-warm: #F0A060;
+    --t9-color-warm-wash: #2A2119;
+    --t9-color-warm-soft: #8A5530;
+    --t9-color-red: #FF7070;
+    --t9-color-mark: #5C4B12;
+    --t9-color-track: #2C3135;
+    --t9-cal-1: #1A3140; --t9-cal-2: #22506B; --t9-cal-3: #3A80AA; --t9-cal-4: #6DB8E0;
+    --t9-cal-3-ink: #FFFFFF; --t9-cal-4-ink: #0E1A21;
+    --t9-lift: 45%;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --al-color-bg: #16191B;
+  --al-color-surface: #16191B;
+  --al-color-surface-sunk: #1F2326;
+  --al-color-text: #DEDEDE;
+  --al-color-text-muted: #A9A9A9;
+  --al-color-line: #3E4347;
+  --al-color-line-strong: #5E6469;
+  --al-color-accent: #6DB8E0;
+  --al-color-accent-wash: rgba(109, 184, 224, 0.14);
+  --al-color-on-accent: #0E1A21;
+  --t9-color-text-soft: #B8B8B8;
+  --t9-color-text-quiet: #A0A0A0;
+  --t9-color-text-dim: #929292;
+  --t9-color-text-faint: #8A8A8A;
+  --t9-color-text-fainter: #747474;
+  --t9-color-fill-quiet: #5A5F63;
+  --t9-color-line-mid: #383D41;
+  --t9-color-line-faint: #33383C;
+  --t9-color-line-soft: #2F3438;
+  --t9-color-heading: #F0F0F0;
+  --t9-color-text-body: #CACACA;
+  --t9-color-accent-strong: #8FCBEB;
+  --t9-color-fill: #1F6E9A;
+  --t9-color-fill-hover: #2A82B4;
+  --t9-color-wash: #1C2830;
+  --t9-color-wash-line: #34495A;
+  --t9-color-warm: #F0A060;
+  --t9-color-warm-wash: #2A2119;
+  --t9-color-warm-soft: #8A5530;
+  --t9-color-red: #FF7070;
+  --t9-color-mark: #5C4B12;
+  --t9-color-track: #2C3135;
+  --t9-cal-1: #1A3140; --t9-cal-2: #22506B; --t9-cal-3: #3A80AA; --t9-cal-4: #6DB8E0;
+  --t9-cal-3-ink: #FFFFFF; --t9-cal-4-ink: #0E1A21;
+  --t9-lift: 45%;
+}
+:root[data-theme="light"] { color-scheme: light; }
+
+/* the theme button in the header bar (partials/header.html) */
+.t9h__theme .al-icon { inline-size: 20px; block-size: 20px; }
+@media (max-width: 52rem) { .t9h__theme { margin-inline-start: auto; } }
