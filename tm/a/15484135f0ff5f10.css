@@ -1,0 +1,43 @@
+/*------------------------------------------------------------------------
+# JA Quartz for Joomla 1.5 - Version 1.0 - Licence Owner JA125104
+# ------------------------------------------------------------------------
+# Copyright (C) 2004-2008 J.O.O.M Solutions Co., Ltd. All Rights Reserved.
+# @license - Copyrighted Commercial Software
+# Author: J.O.O.M Solutions Co., Ltd
+# Websites:  http://www.joomlart.com -  http://www.joomlancers.com
+# This file may not be redistributed in whole or significant part.
+-------------------------------------------------------------------------*/
+
+.ja-catslwi {
+  position: relative; 
+  margin: 0; 
+  padding: 0;
+}
+
+.ja-catslwi-container {
+	width: 100%;
+	position: absolute; 
+	z-index: 1; 
+	bottom: 0; 
+	left: 0;
+}
+
+.ja-catslwi-text {
+	position:relative;
+	height: 0; 
+	overflow: hidden;
+}
+
+.ja-catslwi-content {
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+}
+
+.ja-catslwi-display {
+	position: absolute; 
+	top: 0;
+	left: 10px;
+	width: 89%;
+}

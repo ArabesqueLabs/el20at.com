@@ -51,3 +51,12 @@ posted = "2009-03-29"
 text = "لا تعليق<br />وبطل هبل"
 archived = "2009-04-22"
 capture_url = "https://web.archive.org/web/20090422003609/http://www.20at.com:80/masr/t7atuf/11690.html"
+
+[[comments]]
+order = 6
+subject = "الى الحمار زخاري المتعرض لهجوم مباحث امن الدولة عل"
+author = "ها ها ها ها ها"
+posted = "2009-03-29"
+text = "لا تعليق<br />وبطل هبل"
+archived = "2010-03-14"
+capture_url = ""

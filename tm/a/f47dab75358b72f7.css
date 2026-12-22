@@ -1,0 +1,216 @@
+H3 {
+	FONT-WEIGHT: normal; FONT-SIZE: 14pt; COLOR: #0000ff; FONT-STYLE: normal; FONT-FAMILY: Arial, Helvetica, sans-serif; BACKGROUND-COLOR: transparent; FONT-VARIANT: normal
+}
+BODY {
+	BORDER-RIGHT: 0px; PADDING-RIGHT: 0px; BACKGROUND-POSITION: 0% 0%; BORDER-TOP: 0px; PADDING-LEFT: 0px; FONT-SIZE: 10px; BACKGROUND-ATTACHMENT: fixed; PADDING-BOTTOM: 0px; MARGIN: 0%; BORDER-LEFT: 0px; WIDTH: auto; COLOR: black; PADDING-TOP: 0px; BORDER-BOTTOM: 0px; BACKGROUND-REPEAT: no-repeat; FONT-FAMILY: Arial, Helvetica, sans-serif; BACKGROUND-COLOR: #ffffff
+}
+A:visited {
+	FONT-WEIGHT: bold; FONT-SIZE: 12px; COLOR: #000000; FONT-FAMILY: tahoma; BACKGROUND-COLOR: transparent; TEXT-DECORATION: none
+}
+A:link {
+	FONT-WEIGHT: bold; FONT-SIZE: 12px; COLOR: #003399; FONT-FAMILY: tahoma; BACKGROUND-COLOR: transparent; TEXT-DECORATION: none
+}
+A:hover {
+	FONT-WEIGHT: bold; FONT-SIZE: 12px; COLOR: #cc3300; FONT-FAMILY: tahoma; BACKGROUND-COLOR: transparent; TEXT-DECORATION: none
+}
+.type5 {
+	FONT-WEIGHT: normal; FONT-SIZE: 12pt; COLOR: #000000; FONT-STYLE: normal; FONT-FAMILY: taoma, Arial, Helvetica, sans-serif; BACKGROUND-COLOR: #ebf3ff; FONT-VARIANT: normal
+}
+.type5bigger {
+	FONT-WEIGHT: bold; FONT-SIZE: 12pt; COLOR: #000000; FONT-STYLE: normal; FONT-FAMILY: Arial, Helvetica, sans-serif; BACKGROUND-COLOR: #ffffff; FONT-VARIANT: normal
+}
+.bigtext {
+	FONT-WEIGHT: bold; FONT-SIZE: 12pt; COLOR: #000000; FONT-STYLE: normal; FONT-FAMILY: Arial, Helvetica, sans-serif; FONT-VARIANT: normal
+}
+.type4small {
+	FONT-WEIGHT: normal; FONT-SIZE: 8pt; COLOR: #000000; FONT-STYLE: normal; FONT-FAMILY: Arial, Helvetica, sans-serif; BACKGROUND-COLOR: #ead79d; FONT-VARIANT: normal
+}
+.smalltype {
+	FONT-WEIGHT: normal; FONT-SIZE: 8pt; FONT-STYLE: normal; FONT-FAMILY: Arial, Helvetica, sans-serif; FONT-VARIANT: normal
+}
+.type4bigger {
+	FONT-WEIGHT: bold; FONT-SIZE: 18pt; COLOR: #000000; FONT-STYLE: normal; FONT-FAMILY: Arial, Helvetica, sans-serif; BACKGROUND-COLOR: #ead79d; FONT-VARIANT: normal
+}
+.type6 {
+	FONT-WEIGHT: normal; FONT-SIZE: 10pt; COLOR: #000000; FONT-STYLE: normal; FONT-FAMILY: Arial, Helvetica, sans-serif; BACKGROUND-COLOR: #d8e4b1; FONT-VARIANT: normal
+}
+.type4 {
+	FONT-WEIGHT: bold; FONT-SIZE: 13pt; COLOR: #ffffff; FONT-STYLE: normal; FONT-FAMILY: Arial, Helvetica, sans-serif; BACKGROUND-COLOR: #11639c; FONT-VARIANT: normal
+}
+.maintitle {
+	FONT-WEIGHT: normal; FONT-SIZE: 10pt; COLOR: #0734ff; FONT-STYLE: normal; FONT-FAMILY: Arial, Helvetica, sans-serif; BACKGROUND-COLOR: #ebf3ff; FONT-VARIANT: normal
+}
+.type3 {
+	FONT-WEIGHT: normal; FONT-SIZE: 12pt; COLOR: #000000; FONT-STYLE: normal; FONT-FAMILY: Arial, Helvetica, sans-serif; BACKGROUND-COLOR: #ebf3ff; FONT-VARIANT: normal
+}
+.type1small {
+	FONT-WEIGHT: bold; FONT-SIZE: 10pt; COLOR: #000000; FONT-STYLE: normal; FONT-FAMILY: Arial, Helvetica, sans-serif; BACKGROUND-COLOR: #b79049; FONT-VARIANT: normal
+}
+TD.type2 A:visited {
+	FONT-WEIGHT: bold; COLOR: #ffffff; BACKGROUND-COLOR: transparent
+}
+TD.type2 A:link {
+	FONT-WEIGHT: bold; COLOR: #ffffff; BACKGROUND-COLOR: transparent
+}
+.type2 {
+	FONT-WEIGHT: bold; FONT-SIZE: 10pt; COLOR: #dddddd; FONT-STYLE: normal; FONT-FAMILY: Arial, Helvetica, sans-serif; BACKGROUND-COLOR: #ffffff; FONT-VARIANT: normal
+}
+.type1 {
+	BACKGROUND-COLOR: #b79049
+}
+.type0 {
+	FONT-WEIGHT: bold; FONT-SIZE: 10pt; COLOR: #ffffff; FONT-STYLE: normal; FONT-FAMILY: Arial, Helvetica, sans-serif; BACKGROUND-COLOR: #ffffff; FONT-VARIANT: normal
+}
+.smalltextatbottom {
+	FONT-WEIGHT: normal; FONT-SIZE: 8pt; COLOR: #000000; FONT-STYLE: normal; FONT-FAMILY: Arial, Helvetica, sans-serif; BACKGROUND-COLOR: transparent; TEXT-ALIGN: center; FONT-VARIANT: normal
+}
+.searchprops {
+	FONT-WEIGHT: bold; FONT-SIZE: 10pt; COLOR: #777777; FONT-STYLE: normal; FONT-FAMILY: Arial, Helvetica, sans-serif; BACKGROUND-COLOR: transparent; FONT-VARIANT: normal
+}
+.search {
+	FONT-WEIGHT: normal; FONT-SIZE: 10pt; COLOR: #ffffff; FONT-STYLE: normal; FONT-FAMILY: Arial, Helvetica, sans-serif; BACKGROUND-COLOR: transparent; FONT-VARIANT: normal
+}
+.onebiggerred {
+	FONT-WEIGHT: bold; FONT-SIZE: 10pt; COLOR: #ff0000; FONT-STYLE: normal; FONT-FAMILY: Arial, Helvetica, sans-serif; BACKGROUND-COLOR: transparent; FONT-VARIANT: normal
+}
+.onebigger {
+	FONT-WEIGHT: bold; FONT-SIZE: 14pt; COLOR: #000000; FONT-STYLE: normal; FONT-FAMILY: Arial, Helvetica, sans-serif; BACKGROUND-COLOR: transparent; FONT-VARIANT: normal
+}
+.normaltext {
+	FONT-WEIGHT: normal; FONT-SIZE: 10pt; COLOR: #000000; FONT-STYLE: normal; FONT-FAMILY: Arial, Helvetica, sans-serif; BACKGROUND-COLOR: transparent; FONT-VARIANT: normal
+}
+.boldtext {
+	FONT-WEIGHT: bold; FONT-SIZE: 12pt; COLOR: #0000ff; FONT-STYLE: normal; FONT-FAMILY: Arial, Helvetica, sans-serif; BACKGROUND-COLOR: transparent; FONT-VARIANT: normal; align: right
+}
+.article-title-font {
+	FONT-WEIGHT: bold; FONT-SIZE: 22pt; COLOR: #ff6f2f; FONT-STYLE: normal; FONT-FAMILY: traditional arabic, Arial, Helvetica, sans-serif; BACKGROUND-COLOR: transparent; FONT-VARIANT: normal
+}
+.active {
+	FONT-WEIGHT: normal; FONT-SIZE: 10pt; COLOR: #000000; FONT-STYLE: normal; FONT-FAMILY: Arial, Helvetica, sans-serif; BACKGROUND-COLOR: #00ff00; FONT-VARIANT: normal
+}
+.inactive {
+	FONT-WEIGHT: normal; FONT-SIZE: 10pt; COLOR: #000000; FONT-STYLE: normal; FONT-FAMILY: Arial, Helvetica, sans-serif; BACKGROUND-COLOR: #ff0000; FONT-VARIANT: normal
+}
+.error {
+	FONT-WEIGHT: normal; FONT-SIZE: 8pt; COLOR: #000000; FONT-STYLE: normal; FONT-FAMILY: Arial, Helvetica, sans-serif; BACKGROUND-COLOR: #ff6464; FONT-VARIANT: normal
+}
+EM {
+	FONT-WEIGHT: bold; FONT-STYLE: normal
+}
+STRONG {
+	FONT-WEIGHT: bold; FONT-STYLE: normal
+}
+EM STRONG {
+	FONT-WEIGHT: bolder; TEXT-TRANSFORM: uppercase; FONT-STYLE: normal
+}
+STRONG EM {
+	FONT-WEIGHT: bolder; TEXT-TRANSFORM: uppercase; FONT-STYLE: normal
+}
+B {
+	FONT-WEIGHT: bold
+}
+I {
+	FONT-STYLE: italic
+}
+.Title1 {
+	FONT-WEIGHT: bold; FONT-SIZE: 12px; COLOR: #ffffff; FONT-FAMILY: Tahoma, Arial, "Arabic Transparent"; TEXT-DECORATION: none
+}
+.Title2 {
+	FONT-WEIGHT: bold; FONT-SIZE: 14px; COLOR: #000000; FONT-FAMILY: Arial, "Arabic Transparent"; TEXT-DECORATION: none
+}
+.Combo {
+	FONT-SIZE: 11px; FONT-FAMILY: Tahoma; BACKGROUND-COLOR: #f0f0f0; TEXT-DECORATION: none
+}
+.Field {
+	BORDER-RIGHT: 1px inset; BORDER-TOP: 1px inset; FONT-SIZE: 12px; BORDER-LEFT: 1px inset; COLOR: #333333; BORDER-BOTTOM: 1px inset; FONT-FAMILY: Tahoma; TOP: 3px; HEIGHT: 18px; BACKGROUND-COLOR: #e6f7fb; TEXT-DECORATION: none
+}
+.bgX {
+	BACKGROUND-POSITION: 50% top; BACKGROUND-REPEAT: repeat-x
+}
+.Title3Content {
+	FONT-WEIGHT: bold; FONT-SIZE: 16px; COLOR: #cc3300; FONT-FAMILY: Arial, "Arabic Transparent"; TEXT-DECORATION: none
+}
+.text10 {
+	FONT-WEIGHT: normal; FONT-SIZE: 12px; COLOR: #000000; FONT-FAMILY: tahoma; TEXT-DECORATION: none
+}
+.Title4Blue {
+	FONT-WEIGHT: bold; FONT-SIZE: 14px; COLOR: #003366; FONT-FAMILY: Arial, "Arabic Transparent"; TEXT-DECORATION: none
+}
+A.n:link {
+	COLOR: #003399; TEXT-DECORATION: none
+}
+A.n:visited {
+	COLOR: #003399; TEXT-DECORATION: none
+}
+A.n:hover {
+	COLOR: #cc3300; TEXT-DECORATION: underline overline
+}
+A.n:active {
+	COLOR: #0066ff; TEXT-DECORATION: none
+}
+A.n2:link {
+	COLOR: #003399; TEXT-DECORATION: none
+}
+A.n2:visited {
+	COLOR: #003399; TEXT-DECORATION: none
+}
+A.n2:hover {
+	COLOR: #cc3300
+}
+A.n2:active {
+	COLOR: #0066ff; TEXT-DECORATION: none
+}
+.TableBorder {
+	BORDER-RIGHT: #666666 1px solid; BORDER-TOP: #cccccc 1px solid; BORDER-LEFT: #cccccc 1px solid; BORDER-BOTTOM: #666666 1px solid
+}
+.TrBorder {
+	BORDER-RIGHT: thin inset; BORDER-TOP: thin inset; BORDER-LEFT: thin inset; BORDER-BOTTOM: thin inset
+}
+.Title4BlueLarger {
+	FONT-WEIGHT: bold; FONT-SIZE: 15px; COLOR: #003366; FONT-FAMILY: Arial, "Arabic Transparent"; TEXT-DECORATION: none
+}
+.bgBtm {
+	BACKGROUND-POSITION: 50% bottom; RIGHT: 0px; LEFT: 0px; BOTTOM: 0px; BACKGROUND-REPEAT: repeat-x; TOP: 0px
+}
+.Field2 {
+	BORDER-RIGHT: 1px inset; BORDER-TOP: 1px inset; FONT-SIZE: 12px; BACKGROUND-IMAGE: url(/tm/missing.gif); BORDER-LEFT: 1px inset; COLOR: #333333; BORDER-BOTTOM: 1px inset; BACKGROUND-REPEAT: repeat-x; FONT-FAMILY: Tahoma; TOP: 0px; TEXT-DECORATION: none
+}
+.text10Blue {
+	FONT-WEIGHT: normal; FONT-SIZE: 12px; COLOR: #003399; FONT-FAMILY: tahoma; TEXT-DECORATION: none
+}
+.TrBorder1Px {
+	BORDER-RIGHT: 1px solid; BORDER-TOP: 1px solid; BORDER-LEFT: 1px solid; BORDER-BOTTOM: 1px solid
+}
+.bgY {
+	BACKGROUND-POSITION: left top; BACKGROUND-REPEAT: repeat-y
+}
+.bgYRight {
+	BACKGROUND-POSITION: right top; BACKGROUND-REPEAT: repeat-y
+}
+.Title4BlueLarger2 {
+	FONT-WEIGHT: bold; FONT-SIZE: 18px; COLOR: #003366; FONT-FAMILY: Arial, "Arabic Transparent"; TEXT-DECORATION: none
+}
+.Title4BlueLarger1 {
+	FONT-WEIGHT: bold; FONT-SIZE: 17px; COLOR: #003366; FONT-FAMILY: Arial, "Arabic Transparent"; TEXT-DECORATION: none
+}
+.TrBorder1PxColor {
+	BORDER-RIGHT: #003366 1px solid; BORDER-TOP: #003366 1px solid; BORDER-LEFT: #003366 1px solid; BORDER-BOTTOM: #003366 1px solid
+}
+.text8 {
+	FONT-WEIGHT: normal; FONT-SIZE: 10px; COLOR: #000000; FONT-FAMILY: tahoma; TEXT-DECORATION: none
+}
+.Title4BlueLarger3 {
+	FONT-WEIGHT: bold; FONT-SIZE: 20px; COLOR: #003366; FONT-FAMILY: Arial, "Arabic Transparent"; TEXT-DECORATION: none
+}
+.Title {
+	FONT-WEIGHT: bold; FONT-SIZE: 11px; COLOR: #000000; FONT-FAMILY: Tahoma, Arial, "Arabic Transparent"; TEXT-DECORATION: none
+}
+.text8White {
+	FONT-WEIGHT: normal; FONT-SIZE: 10px; COLOR: #ffffff; FONT-FAMILY: tahoma; TEXT-DECORATION: none
+}
+.Title3White {
+	FONT-WEIGHT: bold; FONT-SIZE: 16px; COLOR: #ffffff; FONT-FAMILY: Arial, "Arabic Transparent"; TEXT-DECORATION: none
+}
+.Title2White {
+	FONT-WEIGHT: bold; FONT-SIZE: 14px; COLOR: #ffffff; FONT-FAMILY: Arial, "Arabic Transparent"; TEXT-DECORATION: none
+}

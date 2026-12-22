@@ -1,0 +1,45 @@
+.Redlink{
+	font-family:"Arabic Transparent";
+	font-size:17px;
+	font-weight:bolder;
+	color:#9d0202;
+	text-decoration:none;
+	direction:rtl;
+	margin-top:36px;
+	
+
+}
+
+.Redlink2{
+	font-family:"Arabic Transparent";
+	font-size:16px;
+	font-weight:bolder;
+	color:#9d0202;
+	text-decoration:none;
+	direction:rtl;
+	margin-top:11px;
+}
+.Lead2{
+	
+	font-family:"Tahoma";
+	font-size:12px;
+	font-weight:lighter;
+	color:#333333;
+	text-decoration:none;
+	direction:rtl;
+
+	
+}	
+
+
+.Lead{
+	
+	font-family:"Tahoma";
+	font-size:12px;
+	font-weight:lighter;
+	color:#333333;
+	text-decoration:none;
+	direction:rtl;
+	margin-top:11px;
+	
+}

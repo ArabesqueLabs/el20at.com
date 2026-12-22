@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ar">
     <title>أرشيف عشرينات - gamal-elbana</title>
-    <subtitle>أرشيف محتوى بوابة عشرينات (فبراير ٢٠٠٤ – مارس ٢٠١٠): ١٥٬٥٧٦ مقالًا استعدناها من أرشيف الإنترنت.</subtitle>
+    <subtitle>أرشيف محتوى بوابة عشرينات (فبراير ٢٠٠٤ – مارس ٢٠١٠): ١٥٬٥٨٣ مقالًا استعدناها من أرشيف الإنترنت.</subtitle>
     <link rel="self" type="application/atom+xml" href="https://el20at.com/authors/gamal-elbana/atom.xml"/>
     <link rel="alternate" type="text/html" href="https://el20at.com"/>
     <generator uri="https://www.getzola.org/">Zola</generator>
@@ -27,7 +27,7 @@
         <link rel="alternate" type="text/html" href="https://el20at.com/articles/masr-egyptian-newspapers-11188/"/>
         <id>https://el20at.com/articles/masr-egyptian-newspapers-11188/</id>
         
-        <content type="html" xml:base="https://el20at.com/articles/masr-egyptian-newspapers-11188/">&lt;figure&gt;&lt;img src=&quot;/media/masr.20at.com/siteassets/images/takhateef/masryalyom.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+        <content type="html" xml:base="https://el20at.com/articles/masr-egyptian-newspapers-11188/">&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/masr.20at.com/siteassets/images/takhateef/masryalyom.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
 &lt;p&gt;حاول الأزهر من مدة طويلة الانفراد بالفتوى ، لأنه يرى نفسه الهيئة الوحيدة التى لها حق الحديث عن الإسلام باعتبارها هى ــ وحدها ــ المتخصصة فى ذلك ، وأنه ليس من المبادئ المقررة فى ممارسات المعرفة تطفل غير المختصين على مجال غير تخصصهم ، فلم يسمع بمهندس يتكلم عن القانون ولا بمحام عن الطب ، ولكن ما أكثر المحامين والأطباء والمهندسين الذين يتحدثون عن الإسلام ، كأنه كلأ مُباح ، وكأنه ليس فيه أعلى مستويات الفنية والتخصص .&lt;/p&gt;
 &lt;p&gt;ولكى يُسوق الأزهر هذه الدعوى ، ويبعد عن الطبيعة الذاتية لها فإنه يتكئ على &quot;فوضى الفتاوى&quot; ، فجاء فى &quot;الأهرام&quot; (٢٢/١٢/٢٠٠٦) تحت عنوان &quot;مجمع البحوث الإسلامية يضع ضوابط للإفتاء&quot; [ فى خطوة تتسم بالإيجابية تجاه فوضى الفتاوى والمتطفلين عليها من الهواة وغير المختصين الذين ازدحمت بهم شاشات الفضائيات ، وصفحات الجرائد، قرر مجمع البحوث الإسلامية مخاطبة وزير الإعلام بالضوابط الواجب مراعاتها فى العمل الإعلامى بجميع صوره المقروءة ، والمسموعة ، والمرئية تجاه القضايا الدينية ،وعلى الأخص ما يتعلق بأمور الحلال والحرام ] .&lt;/p&gt;
 &lt;p&gt;علماء المجمع حذروا من خطورة استعانة وسائل الإعلام وأجهزتها بمن سموهم &quot;أدعياء الفتوى&quot; واستقروا على ضرورة ألا تستضيف البرامج الدينية إلا المتخصصين فى الشريعة الإسلامية ، خاصة علوم الفقه الإسلامى ، وأن يلتزم كل عالم بالتحدث فى إطار تخصصه العلمى من عقيدة أو حديث ، وتكون الأسئلة الموجهة لـه مراعية لذلك .&lt;/p&gt;
@@ -72,7 +72,7 @@
         <link rel="alternate" type="text/html" href="https://el20at.com/articles/masr-n16811/"/>
         <id>https://el20at.com/articles/masr-n16811/</id>
         
-        <content type="html" xml:base="https://el20at.com/articles/masr-n16811/">&lt;figure&gt;&lt;img src=&quot;/media/masr.20at.com/siteassets/images/takhateef/masryalyom.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+        <content type="html" xml:base="https://el20at.com/articles/masr-n16811/">&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/masr.20at.com/siteassets/images/takhateef/masryalyom.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
 &lt;p&gt;وكلمة التعديل مشتقة من العدل، أي تحقيق العدل، وهي هنا كما هي في مصطلح الحديث (الجرح والتعديل).&lt;/p&gt;
 &lt;p&gt;ولكي نفهم سر هذا العنوان الغريب، الجريء، علينا أن نلحظ أننا نتكلم عن الشريعة وليس عن العقيدة، والإسلام يضم أصلين:&lt;/p&gt;
 &lt;p&gt;أولهما: العقيدة وهي الإيمان بالله وكتبه ورسله واليوم الآخر، وهذه لا تدخل في مجال موضوعنا، لأن العقيدة تقوم بالدرجة الأولي علي الوحي، والقلب، وإن لم تخالف العقل والفكر.&lt;/p&gt;
@@ -115,7 +115,7 @@
         <link rel="alternate" type="text/html" href="https://el20at.com/articles/masr-n15408/"/>
         <id>https://el20at.com/articles/masr-n15408/</id>
         
-        <content type="html" xml:base="https://el20at.com/articles/masr-n15408/">&lt;figure&gt;&lt;img src=&quot;/media/masr.20at.com/siteassets/images/takhateef/masryalyom.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+        <content type="html" xml:base="https://el20at.com/articles/masr-n15408/">&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/masr.20at.com/siteassets/images/takhateef/masryalyom.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
 &lt;p&gt;هذه مقولة شائعة ومنتشرة، ومقبولة بصفة عامة، ولكن عند تحرير معناها نجد أن لدينا معنيين، الأول: أن الإسلام لديه المرونة التي تمكنه من التعايش مع كل زمان ومكان، وبهذا تثبت صلاحيته. والمعني الثاني: أن الإسلام فيه من الكمال ما يتوجب معه علي كل زمان ومكان الالتزام به، وتكييف أوضاعه طبقاً له.&lt;/p&gt;
 &lt;p&gt;ومن الواضح أن هناك فرقاً شاسعًا في المعنيين، ونري أن المعني الأول هو المعني السليم، حتي وإن كان الذين يؤمنون به هم القلة، والذين يؤمنون بالمعني الثاني هم الكثرة، ذلك لأنه لا يمكن التحكم في التطور، وتكييفه طبقاً لأنماط مُعدة من قبل إنما سمي تطورًا، لأنه يعني تطوير القديم إلي جديد، والأخذ بضرورات التطور، لأن التطور غالب إذ هو في الحقيقة «سُنة الله» التي قال عنها القرآن «وَلَنْ تَجِدَ لِسُنَّةِ اللَّهِ تَبْدِيلاً» (الفتح : ٢٣).&lt;/p&gt;
 &lt;p&gt;إن الذين يتمسكون بأن معني هذا الشعار هو أن الإسلام بلغ درجة من الكمال والشمول، بحيث يمكن لأي تطور أن يتعايش معه، وأنه لا يجوز تغيير أي حكم جاء في قرآن أو سُنة، يستشهد بالآية «الْيوْمَ أَكْمَلْتُ لَكُمْ دِينَكُمْ وَأَتْمَمْتُ عَلَيكُمْ نِعْمَتِي وَرَضِيتُ لَكُمْ الإِسْلامَ دِيناً&quot; (المائدة: ٣)، وأن القرآن فيه &quot;تِبْياناً لِكُلِّ شَيءٍ».&lt;/p&gt;
@@ -208,7 +208,7 @@
         <id>https://el20at.com/articles/masr-egyptian-newspapers-8662/</id>
         
         <content type="html" xml:base="https://el20at.com/articles/masr-egyptian-newspapers-8662/">&lt;p&gt;وقد كنت أشفق من إيرادها، ولكن ادعاءات المتشددين تجبرني علي إيرادها&lt;/p&gt;
-&lt;figure&gt;&lt;img src=&quot;/media/masr.20at.com/siteassets/images/takhateef/masryalyom.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/masr.20at.com/siteassets/images/takhateef/masryalyom.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
 &lt;p&gt;قد يكون الرد الحاسم علي مبدأ «سد الذريعة» هو ما جاء به القرآن الكريم في سورة النجم «الذين يجتنبون كبائر الإثم والفواحش إلا اللمم»، لأنها تنص علي شيء اسمه «اللمم» استثني من وجوب الاجتناب، وتسامح بوقوع المسلمين فيه.&lt;/p&gt;
 &lt;p&gt;فما هو «اللمم»؟&lt;/p&gt;
 &lt;p&gt;لقد جاء ذلك في تفاسير قدامي المفسرين الطبري والقرطبي وابن كثير، وكذلك الشهيد سيد قطب، وقد كنت أشفق من إيرادها، ولكن ادعاءات المتشددين تجبرني علي إيرادها، وقد استغرق تفسيرها في كل تفسير ما بين ثلاث وأربع صفحات، مما لا يمكن أن نعرضه في مقال ويكون علينا أن نورد شيئاً مما جاء في كل منها.&lt;/p&gt;
@@ -297,7 +297,7 @@
         <id>https://el20at.com/articles/masr-n14760/</id>
         
         <content type="html" xml:base="https://el20at.com/articles/masr-n14760/">&lt;p&gt;ولن يجدي شيئاً أن نلوم الشبان والشابات، كما لن يجدي شيئاً أن ننصحهم&lt;/p&gt;
-&lt;figure&gt;&lt;img src=&quot;/media/masr.20at.com/siteassets/images/takhateef/masryalyom.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/masr.20at.com/siteassets/images/takhateef/masryalyom.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
 &lt;p&gt;كنا نتحدث في لقاء تليفزيوني عن ظاهرة «انفلات» الشباب والشابات في الجامعة ولواذهم بصور شاذة من العلاقات، كالزواج العرفي أو زواج الـ «بوي فرند»، الذي أباحه فقيه يمني، وأخف هذه الممارسات تبادل القبلات.&lt;/p&gt;
 &lt;p&gt;القضية قضية علاج ظاهرة اجتماعية، وليست فتوي مستقلة أو رداً علي سؤال: أحلال أم حرام؟.. وقد مللت من القول إني لا أفتي وإن عزوفي عن المستفتي والمفتي يكاد يصل إلي حد القرف، فضلاً عن أني لا أجيز لنفسي، ولا للفقهاء أيضًا أن يقولوا هذا حلال.. وهذا حرام.&lt;/p&gt;
 &lt;p&gt;هي إذن دراسة لظاهرة اجتماعية شاذة في ضوء الإسلام.&lt;/p&gt;
@@ -562,6 +562,7 @@
         <id>https://el20at.com/articles/20at-archive-5098/</id>
         
         <content type="html" xml:base="https://el20at.com/articles/20at-archive-5098/">&lt;p&gt;ونسمع ما بين آونة وأخري عن جهود لتكوين «تنظيم موازي» أو «بديل» والقضية ليست تنظيمًا موازيا أو بديلاً&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/admins.20at.com/masr/sadat.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
 &lt;p&gt;أستعير هذا العنوان، من عنوان رسالة عن هذا الموضوع كتبتها من قرابة عشرة أعوام، وذهبت كالعادة أدراج الرياح.. من يقرأ.. ومن يفكر.&lt;/p&gt;
 &lt;p&gt;أريد أولاً أن أقدم للموضوع بتوجيه النظر إلي أن الحركة النقابية ليست حركة فئوية، إنها حركة جماهيرية، وهي تمثل في مجموعها الشعب العامل، ومن هنا فإن دعوتها لرفع الأجور وتحسين ظروف العمل وأن يكون للعمال صوت في إدارة الصناعة هو ما يمكن أن يترجم سياسيا بأفضل ما تهدف إليه الاشتراكية والديمقراطية دون عرقلة بالضرورات الحزبية،&lt;/p&gt;
 &lt;p&gt;إن رفع الأجور وتحسين ظروف العمل لكل الشعب هو أسمي ما تهدف إليه الاشتراكية بصرف النظر عن الرطانات النظرية، وأن إعطاء العامل صوتًا في إدارة الصناعة هو أفضل صور الديمقراطية وحكم الشعب بالشعب، فالحركة النقابية من أكبر الحركات الإنسانية وهي تأتي بعد الأديان مباشرة، وقبل الاشتراكية والديمقراطية، ومن أجل هذا استحقت تقدير كل المفكرين الإنسانيين،&lt;/p&gt;
@@ -609,6 +610,7 @@
         <id>https://el20at.com/articles/masr-1197/</id>
         
         <content type="html" xml:base="https://el20at.com/articles/masr-1197/">&lt;p&gt;فيا حضرات الدعاة المتحمسين ارفقوا بأنفسكم واعلموا أن الله تعالى قال: «إن أكرمكم عند الله أتقاكم»، ولم يقل «ألحاكم»، أى أطولكم لحية.&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/admins.20at.com/masr/hegab_._a.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
 &lt;p&gt;المرأة التى تعتقد أن الإسلام هو الحجاب، والرجل الذى يرى أن الإسلام هو اللحية، هذان يظلمان الإسلام ويظلمان نفسيهما، ويدلان على قدر كبير من السذاجة.&lt;/p&gt;
 &lt;p&gt;الإسلام إيمان وعمل: إيمان بالقيم، أى الصدق والإخلاص فى العمل والمعرفة، والإنفاق والتضحية، والعمل لتطبيق هذه القيم.&lt;/p&gt;
 &lt;p&gt;جاء رجل إلى الرسول فقال له: أوصنى، فقال «لاتغضب»، وجاءه آخر فقال «لاتكذب»، وعاهد أصحابه على ألا يسألوا الناس شيئاً، فكان الواحد منهم يسقط منه سوطه وهو على ناقته فينزل ليأخذه ولا يسأل أحداً، لأنه عاهد الرسول على ألا يسأل الناس شىئاً.&lt;/p&gt;
@@ -762,7 +764,7 @@
         <link rel="alternate" type="text/html" href="https://el20at.com/articles/b1199/"/>
         <id>https://el20at.com/articles/b1199/</id>
         
-        <content type="html" xml:base="https://el20at.com/articles/b1199/">&lt;figure&gt;&lt;img src=&quot;/media/admins.20at.com/aly/smoke.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+        <content type="html" xml:base="https://el20at.com/articles/b1199/">&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/admins.20at.com/aly/smoke.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
 &lt;p&gt;الشائع والمنتشر أن التدخين يبطل الصيام، ومن دخن سيجارة واحدة أو حتى أخذ نفساً اعتبر مفطراً.&lt;/p&gt;
 &lt;p&gt;الغريب أن هذا الحكم وصل إلي حد الإجماع الذي لا يسأل عنه، كأنه بديهية، وأعتقد أن المسئول عن ذلك هو التعبير العامي الشائع عن شرب السجائر، وبديهي أنه مادام شرباً فإنه يبطل الصيام.&lt;/p&gt;
 &lt;p&gt;ولكن هذا التبرير، الذي يبدو بديهياً هو مما لا يصلح في الفقه، فمتى كانت الأحكام تقوم علي تعبيرات عامة؟، والتعبير نفسه غير سليم، ولا يشفع له الانتشار والشيوع لأن الدخان لا يشرب، ولكن يستنشق لأنه ليس سائلاً.&lt;/p&gt;

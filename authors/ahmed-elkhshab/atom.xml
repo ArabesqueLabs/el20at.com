@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ar">
     <title>أرشيف عشرينات - ahmed-elkhshab</title>
-    <subtitle>أرشيف محتوى بوابة عشرينات (فبراير ٢٠٠٤ – مارس ٢٠١٠): ١٥٬٥٧٦ مقالًا استعدناها من أرشيف الإنترنت.</subtitle>
+    <subtitle>أرشيف محتوى بوابة عشرينات (فبراير ٢٠٠٤ – مارس ٢٠١٠): ١٥٬٥٨٣ مقالًا استعدناها من أرشيف الإنترنت.</subtitle>
     <link rel="self" type="application/atom+xml" href="https://el20at.com/authors/ahmed-elkhshab/atom.xml"/>
     <link rel="alternate" type="text/html" href="https://el20at.com"/>
     <generator uri="https://www.getzola.org/">Zola</generator>
@@ -27,7 +27,8 @@
         <link rel="alternate" type="text/html" href="https://el20at.com/articles/masr-n16672/"/>
         <id>https://el20at.com/articles/masr-n16672/</id>
         
-        <content type="html" xml:base="https://el20at.com/articles/masr-n16672/">&lt;p&gt;على مر تاريخ الأهلي ومجلس إدارته ناجح خاصة في &quot;خطف&quot; اللاعبين من الأندية الاخرى سواء بالإغراءات المادية أو باسم الأهلي الذي لا يقاوم، ومشهود لعدلي القيعي مدير التسويق بالقلعة الحمراء بالدهاء والدبلوماسية وخبرته العريضة في التفاوض والتأثير على اللاعبين.&lt;/p&gt;
+        <content type="html" xml:base="https://el20at.com/articles/masr-n16672/">&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/masr.20at.com/siteassets/images/takhateef/genericicon.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+&lt;p&gt;على مر تاريخ الأهلي ومجلس إدارته ناجح خاصة في &quot;خطف&quot; اللاعبين من الأندية الاخرى سواء بالإغراءات المادية أو باسم الأهلي الذي لا يقاوم، ومشهود لعدلي القيعي مدير التسويق بالقلعة الحمراء بالدهاء والدبلوماسية وخبرته العريضة في التفاوض والتأثير على اللاعبين.&lt;/p&gt;
 &lt;p&gt;ولطالما كان نجاح الأهلي سببه الأساس هو القيعي والصفقات التي يبرمها لدرجة دفعت البعض لإطلاق النكات على براعته الذي زادت من تفوق الأهلي على جميع أقرانه بمراحل.&lt;/p&gt;
 &lt;p&gt;لكن أزمتي الحضري وحسني عبد ربه أثبتتا أن الأهلي &quot;أسد على المحليين من أمثال الزمالك والإسماعيلي فقط&quot;، فلا شك أن في الأهلي من هم خبراء بشؤون التفاوض ولوائح الاحتراف والعقود ، لكن هذه الكفاءة تظهر على عديمي الخبرة في الأندية المصرية وهم كُثر.&lt;/p&gt;
 &lt;p&gt;حينما &quot;هرب&quot; الحضري إلى سيون كان واثقا 100% من موقفه نظرا لأنه كان مدعوما من إدارة فاهمة وواعية بقواعد &quot;الفيفا&quot; ولوائح اللاعبين، وها هو يلعب في الدوري السويسري المتواضع مع ناد ليس له أي شأن أو سلطة عالمية، لكن لديه من هم أقدر وأعرف من القيعي بقواعد اللعبة.&lt;/p&gt;

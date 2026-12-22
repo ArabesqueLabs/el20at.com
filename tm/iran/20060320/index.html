@@ -1,0 +1,574 @@
+﻿<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" dir="rtl">
+<head><meta name="robots" content="noindex, follow">
+<title>إيران - عشرينات</title>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+</head>
+<body bgcolor="#000000" topmargin="0" bottommargin="0" rightmargin="0" leftmargin="0" marginheight="0" marginwidth="0"><script>window.urchinTracker=window.urchinTracker||function(){};</script><script src="/js/tm-bar.js" charset="utf-8" data-site="iran" data-day="20060320" data-ts="20060320185618" data-wb="" data-src="backup" data-dated="file"></script>
+<!-- ImageReady Slices (iranzzz.psd) -->
+<script LANGUAGE="JavaScript">
+// set speed of banner (pause in milliseconds between addition of new character)
+var speed = 10 
+
+// decrease value to increase speed (must be positive)
+// set pause between completion of message and beginning of following message
+var pause = 2500 
+
+// increase value to increase pause
+// set initial values
+var timerID = null
+var bannerRunning = false
+
+// create array
+var ar = new Array()
+
+// assign the strings to the array's elements
+ar[0] = "صفحة خاصة"
+ar[1] = "I hope you enjoy caesar's design"
+ar[2] = "www.20at.com"
+ar[3] = "عشرينات شباب الويب"
+
+// assign index of current message
+var message = 0
+
+// empty string initialization
+var state = ""
+
+// no value is currently being displayed
+clearState()
+
+// stop the banner if it is currently running
+function stopBanner() {	
+	// if banner is currently running	
+	if (bannerRunning)		
+	// stop the banner		
+	clearTimeout(timerID)	
+	// timer is now stopped	
+	timerRunning = false
+}
+
+// start the banner
+function startBanner() {	
+	// make sure the banner is stopped	
+	stopBanner()	
+	// start the banner from the current position	
+	showBanner()
+}
+
+// assign state a string of "0" characters of the length of the current message
+function clearState() {	
+	// initialize to empty string	
+	state = ""	
+	// create string of same length containing 0 digits	
+	for (var i = 0; i < ar[message].length; ++i) {		
+		state += "0"	
+	}
+}
+
+// display the current message
+function showBanner() {	
+	// if the current message is done	
+	if (getString()) {		
+		// increment message		
+		message++		
+		// if new message is out of range wrap around to first message		
+	if (ar.length <= message)			
+		message = 0		
+		// new message is first displayed as empty string		
+		clearState()		
+		// display next character after pause milliseconds		
+		timerID = setTimeout("showBanner()", pause)	
+	} 
+	else {		
+		// initialize to empty string		
+		var str = ""		
+		// built string to be displayed (only character selected thus far are displayed)		
+	for (var j = 0; j < state.length; ++j) {			
+		str += (state.charAt(j) == "1") ? ar[message].charAt(j) : "     "		
+	}		
+	// partial string is placed in status bar		
+	window.status = str		
+	// add another character after speed milliseconds		
+	timerID = setTimeout("showBanner()", speed)	
+	}
+}
+
+function getString() {	
+	// set variable to true (it will stay true unless proven otherwise)	
+	var full = true	
+	// set variable to false if a free space is found in string (a not-displayed char)	
+	for (var j = 0; j < state.length; ++j) {		
+		// if character at index j of current message has not been placed in displayed string		
+		if (state.charAt(j) == 0)			
+		full = false	
+	}	
+	// return true immediately if no space found (avoid infinitive loop later)	
+	if (full) return true	
+	// search for random until free space found (braoken up via break statement)	
+	while (1) {		
+		// a random number (between 0 and state.length - 1 == message.length - 1)		
+		var num = getRandom(ar[message].length)		
+		// if free space found break infinitive loop		
+	if (state.charAt(num) == "0")			
+		break	
+	}	
+	// replace the 0 character with 1 character at place found	
+	state = state.substring(0, num) + "1" + state.substring(num + 1, state.length)	
+	// return false because the string was not full (free space was found)	
+	return false
+}
+
+function getRandom(max) {	
+	// create instance of current date	
+	var now = new Date()		
+	// create a random number (good generator)	
+	var num = now.getTime() * now.getSeconds() * Math.random()	
+	// cut random number to value between 0 and max - 1, inclusive	
+	return num % max
+}
+startBanner()
+// -->
+</script>
+<div align="center">
+<table id="Table_01" width="781" border="0" cellpadding="0" cellspacing="0" dir="ltr">
+	<tr>
+		<td colspan="19">
+			<img id="irans_01" src="/tm/a/0260cda1fb89914e.jpg" width="551" height="19" alt=""/></td>
+		<td colspan="3">
+			<a href="mailto:iran@20at.com">
+			<img id="irans_02" src="/tm/a/f18eaa9a9c8aad9c.jpg" width="65" height="19" alt="اتصل بنا" border="0"/></a></td>
+		<td colspan="4">
+			<a href="/tm/20at/?d=20060320">
+			<img id="irans_03" src="/tm/a/0f921d3f297d4fe5.jpg" width="68" height="19" alt="شباب النت" border="0"/></a></td>
+		<td colspan="6">
+			<img id="irans_04" src="/tm/a/9e401d8917141fae.jpg" width="96" height="19" alt=""/></td>
+		<td>
+			<img src="/tm/a/ea7df583983133b6.gif" width="1" height="19" alt=""/></td>
+	</tr>
+	<tr>
+		<td colspan="32">
+			<img id="irans_05" src="/tm/a/d348fed07dd8cda3.jpg" width="780" height="96" alt=""/></td>
+		<td>
+			<img src="/tm/a/ea7df583983133b6.gif" width="1" height="96" alt=""/></td>
+	</tr>
+	<tr>
+		<td colspan="32">
+			<img id="irans_06" src="/tm/a/84a83491ff7ef383.jpg" width="780" height="30" alt=""/></td>
+		<td>
+			<img src="/tm/a/ea7df583983133b6.gif" width="1" height="30" alt=""/></td>
+	</tr>
+	<tr>
+		<td colspan="5" rowspan="3">
+			<img id="irans_07" src="/tm/a/1bdf3c2c80ba0547.jpg" width="178" height="55" alt=""/></td>
+		<td rowspan="6">
+			<img id="irans_08" src="/tm/a/1eee961dee8a03af.jpg" width="16" height="174" alt=""/></td>
+		<td colspan="10">
+			<img id="irans_09" src="/tm/a/0e0f5680f2fb9b20.jpg" width="311" height="1" alt=""/></td>
+		<td rowspan="4">
+			<img id="irans_10" src="/tm/a/fee7dbf6b7760df1.jpg" width="15" height="153" alt=""/></td>
+		<td colspan="13" rowspan="2" bgcolor="#FFFFFF">
+			<p dir="rtl" align="right"><a href="https://web.archive.org/web/20060320185618/http://www.iran.20at.com/"><font style="text-decoration:none;font-family: Arabic Transparent; color:#CC0000; font-size:19px; font-weight:bold;"><b>
+	  <span lang="ar-eg">محمد المعتصم يهنئ الأمة</span></b></font></a></td>
+		<td colspan="2" rowspan="2">
+			<img id="irans_12" src="/tm/a/6fdeb4018214cf3a.jpg" width="26" height="29" alt=""/></td>
+		<td>
+			<img src="/tm/a/ea7df583983133b6.gif" width="1" height="1" alt=""/></td>
+	</tr>
+	<tr>
+		<td colspan="10" rowspan="4">
+			<a href="https://web.archive.org/web/20060320185618/http://www.iran.20at.com/">
+			<img src="/tm/a/48065f8749b84456.jpg" alt="الألت تاج" name="irans_13" width="311" height="170" border="0" id="irans_13"/></a></td>
+		<td>
+			<img src="/tm/a/ea7df583983133b6.gif" width="1" height="28" alt=""/></td>
+	</tr>
+	<tr>
+		<td colspan="14" rowspan="2" background="/tm/a/2c931e0cdaff7f84.jpg" valign="middle">
+			<p dir="rtl" align="right"><font size="2" face="Tahoma">مما لاشك فيه 
+			ان تشكى تعد من أهم معالم مصر الحديثة و أحد أهم إنجازات فلاحين مصر و 
+			من الطبيعي و جدير بالذكر أن الفرد العامل بمصلحة الضرائب لا يمثل</font><p dir="rtl" align="left" style="line-height: 150%; margin-bottom: -7px">
+			<b><font face="Tahoma" size="2" color="#FFFFFF">&nbsp;<span lang="ar-eg"><a href="/tm/20at/?d=20060320" style="text-decoration: none"><font color="#000000">التفاصيل</font></a></span> <span lang="ar-eg">&nbsp;&nbsp;&nbsp;
+	  </span></font></b></td>
+		<td rowspan="5">
+			<img id="irans_15" src="/tm/a/2b7c9f61e850deac.jpg" width="16" height="149" alt=""/></td>
+		<td>
+			<img src="/tm/a/ea7df583983133b6.gif" width="1" height="26" alt=""/></td>
+	</tr>
+	<tr>
+		<td rowspan="34">
+			<img id="irans_16" src="/tm/a/56114c4e742cee02.jpg" width="12" height="544" alt=""/></td>
+		<td colspan="4" rowspan="7">
+		  <a href="https://web.archive.org/web/20060320185618/http://www.iran.20at.com/"><img id="irans_17" src="/tm/a/7955436b0b8ed4f8.jpg" width="166" height="208" alt="الألت تاج" border="0"/></a></td>
+		<td>
+			<img src="/tm/a/ea7df583983133b6.gif" width="1" height="98" alt=""/></td>
+	</tr>
+	<tr>
+		<td colspan="15" rowspan="3">
+			<img id="irans_18" src="/tm/a/709db4b04e651406.jpg" width="259" height="25" alt=""/></td>
+		<td>
+			<img src="/tm/a/ea7df583983133b6.gif" width="1" height="18" alt=""/></td>
+	</tr>
+	<tr>
+		<td colspan="10">
+			<img id="irans_19" src="/tm/a/49d817c2169e5e33.jpg" width="311" height="3" alt=""/></td>
+		<td>
+			<img src="/tm/a/ea7df583983133b6.gif" width="1" height="3" alt=""/></td>
+	</tr>
+	<tr>
+		<td colspan="11" rowspan="2">
+			<img id="irans_20" src="/tm/a/6c491aa827211dae.jpg" width="327" height="53" alt=""/></td>
+		<td>
+			<img src="/tm/a/ea7df583983133b6.gif" width="1" height="4" alt=""/></td>
+	</tr>
+	<tr>
+		<td colspan="15">
+			<img id="irans_21" src="/tm/a/025f39ac124543d8.jpg" width="259" height="49" alt=""/></td>
+		<td>
+			<img id="irans_22" src="/tm/a/1268c4669392351f.jpg" width="16" height="49" alt=""/></td>
+		<td>
+			<img src="/tm/a/ea7df583983133b6.gif" width="1" height="49" alt=""/></td>
+	</tr>
+	<tr>
+		<td colspan="2" rowspan="10">
+			<img id="irans_23" src="/tm/a/e97727e34003edd2.jpg" width="89" height="136" alt=""/></td>
+		<td rowspan="7">
+			<img id="irans_24" src="/tm/a/72b1e0dcdffc0a33.jpg" width="4" height="116" alt=""/></td>
+		<td colspan="2">
+			<img id="irans_25" src="/tm/a/d03ce9585e3331ff.jpg" width="109" height="1" alt=""/></td>
+		<td rowspan="7">
+			<img id="irans_26" src="/tm/a/29f2186445d0643c.jpg" width="2" height="116" alt=""/></td>
+		<td colspan="2" rowspan="7">
+			<img id="irans_27" src="/tm/a/74a73e467df6d62e.jpg" width="56" height="116" alt=""/></td>
+		<td colspan="2" rowspan="6">
+			<img id="irans_28" src="/tm/a/b0fd32da3aa92364.jpg" width="4" height="115" alt=""/></td>
+		<td colspan="4">
+			<img id="irans_29" src="/tm/a/d03ce9585e3331ff.jpg" width="109" height="1" alt=""/></td>
+		<td rowspan="6">
+			<img id="irans_30" src="/tm/a/5e759068067ce157.jpg" width="2" height="115" alt=""/></td>
+		<td colspan="2" rowspan="6">
+			<img id="irans_31" src="/tm/a/8ec6499e1aa64b3d.jpg" width="63" height="115" alt=""/></td>
+		<td rowspan="6">
+			<img id="irans_32" src="/tm/a/bf9bbf933e011e98.jpg" width="4" height="115" alt=""/></td>
+		<td colspan="5">
+			<img id="irans_33" src="/tm/a/d03ce9585e3331ff.jpg" width="109" height="1" alt=""/></td>
+		<td colspan="3" rowspan="10">
+			<img id="irans_34" src="/tm/a/78dbe2899d41a59e.jpg" width="35" height="136" alt=""/></td>
+		<td rowspan="10">
+			<img id="irans_35" src="/tm/a/aa6adc05fdd793d7.jpg" width="16" height="136" alt=""/></td>
+		<td>
+			<img src="/tm/a/ea7df583983133b6.gif" width="1" height="1" alt=""/></td>
+	</tr>
+	<tr>
+		<td colspan="2" rowspan="4">
+			<a href="https://web.archive.org/web/20060320185618/http://www.iran.20at.com/">
+			<img src="/tm/a/b57574a5a42a5817.jpg" alt="الألت تاج" name="irans_36" width="109" height="111" border="0" id="irans_36"/></a></td>
+		<td colspan="4" rowspan="4">
+			<a href="https://web.archive.org/web/20060320185618/http://www.iran.20at.com/">
+			<img src="/tm/a/af1a53b2d35d618f.jpg" alt="الألت تاج" name="irans_37" width="109" height="111" border="0" id="irans_37"/></a></td>
+		<td colspan="5" rowspan="4">
+			<a href="https://web.archive.org/web/20060320185618/http://www.iran.20at.com/">
+			<img src="/tm/a/4f558835275021d0.jpg" alt="الألت تاج" name="irans_38" width="109" height="111" border="0" id="irans_38"/></a></td>
+		<td>
+			<img src="/tm/a/ea7df583983133b6.gif" width="1" height="35" alt=""/></td>
+	</tr>
+	<tr>
+		<td colspan="4">
+			<img id="irans_39" src="/tm/a/1c32a9b274f5589a.jpg" width="166" height="14" alt=""/></td>
+		<td>
+			<img src="/tm/a/ea7df583983133b6.gif" width="1" height="14" alt=""/></td>
+	</tr>
+	<tr>
+		<td colspan="3">
+			<img id="irans_40" src="/tm/a/2e80119b42667f46.jpg" width="165" height="1" alt=""/></td>
+		<td rowspan="24">
+			<img id="irans_41" src="/tm/a/c1ac357c09c01278.jpg" width="1" height="313" alt=""/></td>
+		<td>
+			<img src="/tm/a/ea7df583983133b6.gif" width="1" height="1" alt=""/></td>
+	</tr>
+	<tr>
+		<td colspan="2" rowspan="22">
+			<img id="irans_42" src="/tm/a/589befea8b0a42f2.jpg" width="22" height="311" alt=""/></td>
+		<td rowspan="4">
+			<a href="https://web.archive.org/web/20060320185618/http://www.iran.20at.com/">
+			<img src="/tm/a/0e7e7237be62a3b3.jpg" alt="الألت تاج" name="irans_43" width="143" height="74" border="0" id="irans_43"/></a></td>
+		<td>
+			<img src="/tm/a/ea7df583983133b6.gif" width="1" height="61" alt=""/></td>
+	</tr>
+	<tr>
+		<td colspan="2" rowspan="2">
+			<img id="irans_44" src="/tm/a/cfc4b035163513ea.jpg" width="109" height="4" alt=""/></td>
+		<td colspan="4">
+			<img id="irans_45" src="/tm/a/ccb19de4905b8274.jpg" width="109" height="3" alt=""/></td>
+		<td colspan="5">
+			<img id="irans_46" src="/tm/a/41578476a2e1d1c3.jpg" width="109" height="3" alt=""/></td>
+		<td>
+			<img src="/tm/a/ea7df583983133b6.gif" width="1" height="3" alt=""/></td>
+	</tr>
+	<tr>
+		<td colspan="5" rowspan="4" background="/tm/a/37c163da1209a073.jpg">
+			<p dir="rtl" align="right">
+			<a href="https://web.archive.org/web/20060320185618/http://www.iran.20at.com/"><font style="text-decoration:none;font-family: Arabic Transparent; color:#CC0000; font-size:16px; font-weight:bold;">محمد المعتصم</font></a></td>
+		<td rowspan="4">
+			<img id="irans_48" src="/tm/a/6342a77f4c30b43c.jpg" width="13" height="21" alt=""/></td>
+		<td colspan="3" rowspan="4">
+			<img id="irans_49" src="/tm/a/1e30bad7bde174d1.jpg" width="65" height="21" alt=""/></td>
+		<td colspan="5" rowspan="4" bgcolor="#FFFFFF">
+			<p dir="rtl" align="right">
+			<a href="https://web.archive.org/web/20060320185618/http://www.iran.20at.com/"><font style="text-decoration:none;font-family: Arabic Transparent; color:#CC0000; font-size:16px; font-weight:bold;">محمد المعتصم</font></a></td>
+		<td rowspan="4">
+			<img id="irans_51" src="/tm/a/6404ced06727eb47.jpg" width="11" height="21" alt=""/></td>
+		<td>
+			<img src="/tm/a/ea7df583983133b6.gif" width="1" height="1" alt=""/></td>
+	</tr>
+	<tr>
+		<td colspan="2" rowspan="3" bgcolor="#FFFFFF">
+			<p dir="rtl" align="right">
+			<a href="https://web.archive.org/web/20060320185618/http://www.iran.20at.com/"><font style="text-decoration:none;font-family: Arabic Transparent; color:#CC0000; font-size:16px; font-weight:bold;">محمد المعتصم</font></a></td>
+		<td rowspan="3">
+			<img id="irans_53" src="/tm/a/f00a699a718ed4ef.jpg" width="13" height="20" alt=""/></td>
+		<td colspan="3" rowspan="3">
+			<img id="irans_54" src="/tm/a/77d56c131cb27ba7.jpg" width="58" height="20" alt=""/></td>
+		<td>
+			<img src="/tm/a/ea7df583983133b6.gif" width="1" height="9" alt=""/></td>
+	</tr>
+	<tr>
+		<td>
+			<img id="irans_55" src="/tm/a/636c06b9c2ea0a62.jpg" width="143" height="1" alt=""/></td>
+		<td>
+			<img src="/tm/a/ea7df583983133b6.gif" width="1" height="1" alt=""/></td>
+	</tr>
+	<tr>
+		<td rowspan="2" bgcolor="#FFFFFF">
+			<p dir="rtl" align="center"><a href="https://web.archive.org/web/20060320185618/http://www.iran.20at.com/"><font style="text-decoration:none;font-family: Arabic Transparent; color:#000000; font-size:16px; font-weight:bold;">محمد المعتصم</font></a></td>
+		<td>
+			<img src="/tm/a/ea7df583983133b6.gif" width="1" height="10" alt=""/></td>
+	</tr>
+	<tr>
+		<td rowspan="13">
+			<img id="irans_57" src="/tm/a/d5a48d42fc80daa9.jpg" width="16" height="209" alt=""/></td>
+		<td colspan="20" rowspan="3">
+			<img id="irans_58" src="/tm/a/df0fd43e2f2ebca2.jpg" width="490" height="73" alt=""/></td>
+		<td colspan="5" rowspan="3">
+			<img id="irans_59" src="/tm/a/866b3c971c5131b2.jpg" width="80" height="73" alt=""/></td>
+		<td rowspan="12">
+			<img id="irans_60" src="/tm/a/dddf9acf7d4c2907.jpg" width="16" height="187" alt=""/></td>
+		<td>
+			<img src="/tm/a/ea7df583983133b6.gif" width="1" height="11" alt=""/></td>
+	</tr>
+	<tr>
+		<td>
+			<img id="irans_61" src="/tm/a/59534b2e094956b4.jpg" width="143" height="15" alt=""/></td>
+		<td>
+			<img src="/tm/a/ea7df583983133b6.gif" width="1" height="15" alt=""/></td>
+	</tr>
+	<tr>
+		<td rowspan="2">
+			<a href="https://web.archive.org/web/20060320185618/http://www.iran.20at.com/">
+			<img src="/tm/a/0d38975dcf28beb5.jpg" alt="الألت تاج" name="irans_62" width="143" height="74" border="0" id="irans_62"/></a></td>
+		<td>
+			<img src="/tm/a/ea7df583983133b6.gif" width="1" height="47" alt=""/></td>
+	</tr>
+	<tr>
+		<td colspan="6" rowspan="2" background="/tm/a/b81010097955bc65.jpg">
+			<p dir="rtl" align="right">
+			<a target="_blank" href="https://web.archive.org/web/20060320185618/http://www.iran.20at.com/"><font style="text-decoration:none;font-family: Arabic Transparent; color:#000000; font-size:16px; font-weight:bold;">محمد المعتصم</font></a></td>
+		<td colspan="2" rowspan="2">
+			<img id="irans_64" src="/tm/a/082cb7b1c3ce7049.jpg" width="18" height="28" alt=""/></td>
+		<td colspan="10" rowspan="2" background="/tm/a/a46dc6e90e1c60ba.jpg">
+			<p dir="rtl" align="right">
+			<a target="_blank" href="https://web.archive.org/web/20060320185618/http://www.iran.20at.com/"><font style="text-decoration:none;font-family: Arabic Transparent; color:#000000; font-size:16px; font-weight:bold;">محمد المعتصم</font></a></td>
+		<td rowspan="2">
+			<img id="irans_66" src="/tm/a/849247788ae8ecf3.jpg" width="19" height="28" alt=""/></td>
+		<td rowspan="8">
+			<img id="irans_67" src="/tm/a/11c32b3fa281bb09.jpg" width="15" height="100" alt=""/></td>
+		<td colspan="5" rowspan="8">
+			<img id="irans_68" src="/tm/a/bf9cf2633d8d9239.jpg" width="80" height="100" alt=""/></td>
+		<td>
+			<img src="/tm/a/ea7df583983133b6.gif" width="1" height="27" alt=""/></td>
+	</tr>
+	<tr>
+		<td>
+			<img id="irans_69" src="/tm/a/636c06b9c2ea0a62.jpg" width="143" height="1" alt=""/></td>
+		<td>
+			<img src="/tm/a/ea7df583983133b6.gif" width="1" height="1" alt=""/></td>
+	</tr>
+	<tr>
+		<td bgcolor="#FFFFFF">
+			<p align="center" dir="rtl"><a href="https://web.archive.org/web/20060320185618/http://www.iran.20at.com/"><font style="text-decoration:none;font-family: Arabic Transparent; color:#000000; font-size:14px; font-weight:bold;">محمد المعتصم</font></a></td>
+		<td colspan="6" rowspan="3" background="/tm/a/dde65cf655efa740.jpg">
+			<p dir="rtl" align="right">
+			<a target="_blank" href="https://web.archive.org/web/20060320185618/http://www.iran.20at.com/"><font style="text-decoration:none;font-family: Arabic Transparent; color:#000000; font-size:16px; font-weight:bold;">محمد المعتصم</font></a></td>
+		<td colspan="2" rowspan="3">
+			<img id="irans_72" src="/tm/a/97e303a26b39f7ef.jpg" width="18" height="27" alt=""/></td>
+		<td colspan="10" rowspan="3" background="/tm/a/017556c7e4d06b23.jpg">
+		<p dir="rtl" align="right">
+			<a target="_blank" href="https://web.archive.org/web/20060320185618/http://www.iran.20at.com/"><font style="text-decoration:none;font-family: Arabic Transparent; color:#000000; font-size:16px; font-weight:bold;">محمد المعتصم</font></a></td>
+		<td rowspan="3">
+			<img id="irans_74" src="/tm/a/f6b3e73c551b64d5.jpg" width="19" height="27" alt=""/></td>
+		<td>
+			<img src="/tm/a/ea7df583983133b6.gif" width="1" height="21" alt=""/></td>
+	</tr>
+	<tr>
+		<td>
+			<img id="irans_75" src="/tm/a/4fa7940bc4930bbe.jpg" width="143" height="1" alt=""/></td>
+		<td>
+			<img src="/tm/a/ea7df583983133b6.gif" width="1" height="1" alt=""/></td>
+	</tr>
+	<tr>
+		<td rowspan="2">
+			<img id="irans_76" src="/tm/a/ee343d1b95ff451a.jpg" width="143" height="14" alt=""/></td>
+		<td>
+			<img src="/tm/a/ea7df583983133b6.gif" width="1" height="5" alt=""/></td>
+	</tr>
+	<tr>
+		<td colspan="6" rowspan="2" background="/tm/a/a83f0c12fed2e7d5.jpg">
+			<p dir="rtl" align="right">
+			<a target="_blank" href="https://web.archive.org/web/20060320185618/http://www.iran.20at.com/"><font style="text-decoration:none;font-family: Arabic Transparent; color:#000000; font-size:16px; font-weight:bold;">محمد المعتصم</font></a></td>
+		<td colspan="2" rowspan="2">
+			<img id="irans_78" src="/tm/a/08149245f158027b.jpg" width="18" height="28" alt=""/></td>
+		<td colspan="10" rowspan="2" background="/tm/a/78c2aef707d39b18.jpg">
+		<p dir="rtl" align="right">
+			<a target="_blank" href="https://web.archive.org/web/20060320185618/http://www.iran.20at.com/"><font style="text-decoration:none;font-family: Arabic Transparent; color:#000000; font-size:16px; font-weight:bold;">محمد المعتصم</font></a></td>
+		<td rowspan="2">
+			<img id="irans_80" src="/tm/a/6f0969d11ffc3cbc.jpg" width="19" height="28" alt=""/></td>
+		<td>
+			<img src="/tm/a/ea7df583983133b6.gif" width="1" height="9" alt=""/></td>
+	</tr>
+	<tr>
+		<td rowspan="5">
+			<a href="https://web.archive.org/web/20060320185618/http://www.iran.20at.com/">
+			<img src="/tm/a/d46b990a29cdc3f0.jpg" alt="الألت تاج" name="irans_81" width="143" height="74" border="0" id="irans_81"/></a></td>
+		<td>
+			<img src="/tm/a/ea7df583983133b6.gif" width="1" height="19" alt=""/></td>
+	</tr>
+	<tr>
+		<td colspan="19" rowspan="3">
+			<img id="irans_82" src="/tm/a/e46b2f81b255f688.jpg" width="475" height="53" alt=""/></td>
+		<td>
+			<img src="/tm/a/ea7df583983133b6.gif" width="1" height="17" alt=""/></td>
+	</tr>
+	<tr>
+		<td colspan="6">
+			<img id="irans_83" src="/tm/a/9821ee4950dcadd8.jpg" width="95" height="14" alt=""/></td>
+		<td>
+			<img src="/tm/a/ea7df583983133b6.gif" width="1" height="14" alt=""/></td>
+	</tr>
+	<tr>
+		<td colspan="4">
+			<img id="irans_84" src="/tm/a/5e2c2db5ff8fea04.jpg" width="66" height="22" alt=""/></td>
+		<td colspan="3" rowspan="7">
+			<a href="https://web.archive.org/web/20060320185618/http://www.20at.com/iran/www.20at.com">
+			<img id="irans_85" src="/tm/a/279743a4376ab050.jpg" width="45" height="49" alt="" border="0"/></a></td>
+		<td>
+			<img src="/tm/a/ea7df583983133b6.gif" width="1" height="22" alt=""/></td>
+	</tr>
+	<tr>
+		<td colspan="16" rowspan="6">
+			<img id="irans_86" src="/tm/a/1dd9fcd05b1086db.jpg" width="391" height="27" alt=""/></td>
+		<td colspan="8" rowspan="6">
+			<img id="irans_87" src="/tm/a/da1b202f6cf57572.jpg" width="166" height="27" alt=""/></td>
+		<td>
+			<img src="/tm/a/ea7df583983133b6.gif" width="1" height="2" alt=""/></td>
+	</tr>
+	<tr>
+		<td>
+			<img id="irans_88" src="/tm/a/636c06b9c2ea0a62.jpg" width="143" height="1" alt=""/></td>
+		<td>
+			<img src="/tm/a/ea7df583983133b6.gif" width="1" height="1" alt=""/></td>
+	</tr>
+	<tr>
+		<td rowspan="3" bgcolor="#FFFFFF">
+			<p align="center" dir="rtl"><a href="https://web.archive.org/web/20060320185618/http://www.iran.20at.com/"><font style="text-decoration:none;font-family: Arabic Transparent; color:#000000; font-size:14px; font-weight:bold;">محمد المعتصم</font></a></td>
+		<td>
+			<img src="/tm/a/ea7df583983133b6.gif" width="1" height="14" alt=""/></td>
+	</tr>
+	<tr>
+		<td colspan="2" rowspan="2">
+			<img id="irans_90" src="/tm/a/79dc87188f4b8b63.jpg" width="22" height="7" alt=""/></td>
+		<td>
+			<img src="/tm/a/ea7df583983133b6.gif" width="1" height="1" alt=""/></td>
+	</tr>
+	<tr>
+		<td>
+			<img id="irans_91" src="/tm/a/c0436dffcff69415.jpg" width="1" height="6" alt=""/></td>
+		<td>
+			<img src="/tm/a/ea7df583983133b6.gif" width="1" height="6" alt=""/></td>
+	</tr>
+	<tr>
+		<td>
+			<img id="irans_92" src="/tm/a/706b123fc3f7a7fc.jpg" width="21" height="3" alt=""/></td>
+		<td colspan="3">
+			<img id="irans_93" src="/tm/a/973382f62bc642bc.jpg" width="145" height="3" alt=""/></td>
+		<td>
+			<img src="/tm/a/ea7df583983133b6.gif" width="1" height="3" alt=""/></td>
+	</tr>
+	<tr>
+		<td>
+			<img src="/tm/a/ea7df583983133b6.gif" width="12" height="1" alt=""/></td>
+		<td>
+			<img src="/tm/a/ea7df583983133b6.gif" width="21" height="1" alt=""/></td>
+		<td>
+			<img src="/tm/a/ea7df583983133b6.gif" width="1" height="1" alt=""/></td>
+		<td>
+			<img src="/tm/a/ea7df583983133b6.gif" width="143" height="1" alt=""/></td>
+		<td>
+			<img src="/tm/a/ea7df583983133b6.gif" width="1" height="1" alt=""/></td>
+		<td>
+			<img src="/tm/a/ea7df583983133b6.gif" width="16" height="1" alt=""/></td>
+		<td>
+			<img src="/tm/a/ea7df583983133b6.gif" width="73" height="1" alt=""/></td>
+		<td>
+			<img src="/tm/a/ea7df583983133b6.gif" width="4" height="1" alt=""/></td>
+		<td>
+			<img src="/tm/a/ea7df583983133b6.gif" width="96" height="1" alt=""/></td>
+		<td>
+			<img src="/tm/a/ea7df583983133b6.gif" width="13" height="1" alt=""/></td>
+		<td>
+			<img src="/tm/a/ea7df583983133b6.gif" width="2" height="1" alt=""/></td>
+		<td>
+			<img src="/tm/a/ea7df583983133b6.gif" width="40" height="1" alt=""/></td>
+		<td>
+			<img src="/tm/a/ea7df583983133b6.gif" width="16" height="1" alt=""/></td>
+		<td>
+			<img src="/tm/a/ea7df583983133b6.gif" width="2" height="1" alt=""/></td>
+		<td>
+			<img src="/tm/a/ea7df583983133b6.gif" width="2" height="1" alt=""/></td>
+		<td>
+			<img src="/tm/a/ea7df583983133b6.gif" width="63" height="1" alt=""/></td>
+		<td>
+			<img src="/tm/a/ea7df583983133b6.gif" width="15" height="1" alt=""/></td>
+		<td>
+			<img src="/tm/a/ea7df583983133b6.gif" width="18" height="1" alt=""/></td>
+		<td>
+			<img src="/tm/a/ea7df583983133b6.gif" width="13" height="1" alt=""/></td>
+		<td>
+			<img src="/tm/a/ea7df583983133b6.gif" width="2" height="1" alt=""/></td>
+		<td>
+			<img src="/tm/a/ea7df583983133b6.gif" width="16" height="1" alt=""/></td>
+		<td>
+			<img src="/tm/a/ea7df583983133b6.gif" width="47" height="1" alt=""/></td>
+		<td>
+			<img src="/tm/a/ea7df583983133b6.gif" width="4" height="1" alt=""/></td>
+		<td>
+			<img src="/tm/a/ea7df583983133b6.gif" width="30" height="1" alt=""/></td>
+		<td>
+			<img src="/tm/a/ea7df583983133b6.gif" width="19" height="1" alt=""/></td>
+		<td>
+			<img src="/tm/a/ea7df583983133b6.gif" width="15" height="1" alt=""/></td>
+		<td>
+			<img src="/tm/a/ea7df583983133b6.gif" width="34" height="1" alt=""/></td>
+		<td>
+			<img src="/tm/a/ea7df583983133b6.gif" width="11" height="1" alt=""/></td>
+		<td>
+			<img src="/tm/a/ea7df583983133b6.gif" width="6" height="1" alt=""/></td>
+		<td>
+			<img src="/tm/a/ea7df583983133b6.gif" width="19" height="1" alt=""/></td>
+		<td>
+			<img src="/tm/a/ea7df583983133b6.gif" width="10" height="1" alt=""/></td>
+		<td>
+			<img src="/tm/a/ea7df583983133b6.gif" width="16" height="1" alt=""/></td>
+		<td></td>
+	</tr>
+</table>
+</div>
+</body>
+</html>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ar">
     <title>أرشيف عشرينات - ismail-dabara</title>
-    <subtitle>أرشيف محتوى بوابة عشرينات (فبراير ٢٠٠٤ – مارس ٢٠١٠): ١٥٬٥٧٦ مقالًا استعدناها من أرشيف الإنترنت.</subtitle>
+    <subtitle>أرشيف محتوى بوابة عشرينات (فبراير ٢٠٠٤ – مارس ٢٠١٠): ١٥٬٥٨٣ مقالًا استعدناها من أرشيف الإنترنت.</subtitle>
     <link rel="self" type="application/atom+xml" href="https://el20at.com/authors/ismail-dabara/atom.xml"/>
     <link rel="alternate" type="text/html" href="https://el20at.com"/>
     <generator uri="https://www.getzola.org/">Zola</generator>
@@ -22,7 +22,7 @@
         <id>https://el20at.com/articles/20at-arts-11210/</id>
         
         <content type="html" xml:base="https://el20at.com/articles/20at-arts-11210/">&lt;p&gt;صادرت السلطات التونسية صباح يوم 30 يناير الماضي معدات وتجهيزات راديو كلمة&lt;/p&gt;
-&lt;figure&gt;&lt;img src=&quot;/media/currentarticleassets/zafer.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/currentarticleassets/zafer.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
 &lt;p&gt;لم يكن الصحفيون الشباب العاملون في إذاعة (كلمة) الالكترونيّة في تونس يتصورون أن الإعلان عن تحوّلها من راديو عبر الانترنت إلى البث عبر الأقمار الصناعيّة سينتهي بذلك الشكل.&lt;/p&gt;
 &lt;p&gt;حيث صادرت السلطات التونسية صباح يوم 30 يناير الماضي معدات وتجهيزات راديو &quot;كلمة&quot; مع فتح تحقيق قضائي ضد الناشطة الحقوقية سهام بن سدرين رئيسة تحرير الراديو بحجة عدم حصولها على ترخيص قانوني.&lt;/p&gt;
 &lt;p&gt;تقول سهام رئيسة تحرير راديو كلمة في تصريحات لـ&quot;عشرينات&quot;:&quot;طرقنا أبواب القانون منذ العام 1999 وقدمنا مطلبا للحصول على ترخيص لإذاعة تبثّ عبر الأثير، و توجهنا إلى وزير الداخلية بطلب رخصة بثّ بعد أن استوفينا كلّ الإجراءات القانونيّة اللازمة . لكنّ السيد الوزير رفض منحنا الترخيص الذي يمكننا من الحصول على رقم في سجلات المحكمة التجاريّة مما يحفظ وجودنا بشكل قانونيّ&quot;.&lt;/p&gt;
@@ -58,6 +58,7 @@
         <id>https://el20at.com/articles/20at-7ayatna-11177/</id>
         
         <content type="html" xml:base="https://el20at.com/articles/20at-7ayatna-11177/">&lt;p&gt;مهنة حفر القبور تبدو للبعض غير محترمة لذا لا يقبل عليها&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/currentarticleassets/makba.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
 &lt;p&gt;على الرغم من الصورة المألوفة التي يحملها الشباب التونسي عن المقابر كأماكن مهيبة وموحشة يرقد فيها الموتى بسلام، إلا أن هناك طائفة أخرى من الشباب دفعته ظروف خاصّة للغاية إلى تغيير تلك الصورة النمطية عن المقابر والمدافن باشتغالهم فيها ساعات النهار وأطراف الليل.&lt;/p&gt;
 &lt;p&gt;عائلة &quot;العثموني&quot; التي قدمت إلى العاصمة التونسيّة من المناطق الجنوبيّة للبلاد واستقرّت فيها وجدت في مهنة حراسة مقبرة &quot;الفردوس&quot; مكانا طيبا لعمل الأب الشيخ عبد الرحمن والذي ترك المهنة لأبنيه رشدي وعليّ من بعده.&lt;/p&gt;
 &lt;p&gt;يقول عليّ، 24 سنة: &quot;لم يعد الوضع الصحّي لوالدنا مناسبا لمهنة حفر القبور وحراستها أو تعهّدها بالنظافة و الطلاء، و بما أنني وأخي غادرنا مقاعد الدراسة باكرا فقد ورثنا هذه المهنة الجليلة عن أبينا&quot;.&lt;/p&gt;
@@ -89,7 +90,8 @@
         <link rel="alternate" type="text/html" href="https://el20at.com/articles/ana-20at-7ayatna-11235/"/>
         <id>https://el20at.com/articles/ana-20at-7ayatna-11235/</id>
         
-        <content type="html" xml:base="https://el20at.com/articles/ana-20at-7ayatna-11235/">&lt;p&gt;هم شباب تونسي.. تلاميذ وطلبة وعاطلون عن العمل.. يتابعون نشرات الطقس، وينتظرون هطول الأمطار، ليس كرها في فصل الصيف أو سخونة الجوّ، بل سعيا منهم إلى ربح بعض الدنانير أو &quot;مصروف الجيب&quot; عندما يبيعون &quot;المطارية&quot; أو &quot;السحابة&quot;، التي تقي من النزول المفاجئ للأمطار في فصل الشتاء.&lt;/p&gt;
+        <content type="html" xml:base="https://el20at.com/articles/ana-20at-7ayatna-11235/">&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/currentarticleassets/umberela.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+&lt;p&gt;هم شباب تونسي.. تلاميذ وطلبة وعاطلون عن العمل.. يتابعون نشرات الطقس، وينتظرون هطول الأمطار، ليس كرها في فصل الصيف أو سخونة الجوّ، بل سعيا منهم إلى ربح بعض الدنانير أو &quot;مصروف الجيب&quot; عندما يبيعون &quot;المطارية&quot; أو &quot;السحابة&quot;، التي تقي من النزول المفاجئ للأمطار في فصل الشتاء.&lt;/p&gt;
 &lt;p&gt;حيث يظلّ هؤلاء متجولين طوال اليوم في الأسواق الشعبية وفي الشوارع الرئيسية للعاصمة التونسية أو في المقاهي، محملين ببضائعهم من المطاريات إلى حين نزول المطر المفاجئ حتى يباشرون عمليّة البيع.&lt;/p&gt;
 &lt;h3&gt;بـ 3 دنانير ونصف&lt;/h3&gt;
 &lt;p&gt;أحمد بوغانم، 23 سنة، طالب رياضيات، قال أنه لا يحبّ الجوّ الممطر من قبل، لكنه ومنذ سنتين أضحى ينتظر بفارغ الصبر نزول الأمطار في تونس حتى يبيع كميات &quot;السحابات&quot; التي يخزّنها في الأيام العاديّة انتظارا لأمطار الشتاء، و يتابع أحمد: &quot;أوصاني صديق لي بهذه المهنة المربحة التي لا تتطلب رأسمال كبير أو دعما ماديا من أيّ جهة، فهي بضع &quot;مطاريات&quot; نشتريها من أماكن نعرفها جيّدا و بسعر منخفض، ونستغلّ نزول الأمطار المفاجئ لننطلق نحو تجمّعات الناس و الشوارع والأسواق لنبيعها لهم بـ 3 دنانير ونصف على أقلّ تقدير&quot;.&lt;/p&gt;
@@ -121,7 +123,7 @@
         <id>https://el20at.com/articles/eshtbak-10991/</id>
         
         <content type="html" xml:base="https://el20at.com/articles/eshtbak-10991/">&lt;p&gt;لاحظت تغيرا في سلوكهما منذ بدء العدوان الإسرائيليّ على أهل القطاع، فهما يترقبان عودة والدهما&lt;/p&gt;
-&lt;figure&gt;&lt;img src=&quot;/media/currentarticleassets/3169823511_bcdb773590.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/currentarticleassets/3169823511_bcdb773590.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
 &lt;p&gt;مع نشر صور القتل والدماء والأشلاء للشهداء الفلسطينيين التي لم تتورّع الفضائيات والصحف والمواقع الالكترونية عن بثها ليلا ونهارا منذ بدء العدوان الإسرائيلي على غزة وحتى بعد توقفه؛ تحاول السيّدة سهام فوراتي قدر الإمكان إزاحة ابنيها فهد وجواد عن تلك المشاهد إلى جانب مشاهد هدم البيوت والقصف والغارات..&lt;/p&gt;
 &lt;p&gt;تقول: &quot;لاحظت تغيرا في سلوكهما منذ بدء العدوان الإسرائيليّ على أهل القطاع، فهما يترقبان عودة والدهما الذي يمكث كثيرا أمام التلفزيون ويبادران بطرح الأسئلة عن أسباب قتل الأطفال ومن يأوي المشردّين؟ وكيف لصبيّ قضت والدته أمام عينيه أن يعيش حياة سليمة؟ .. وعلى الرغم من حداثة عهدهما إلا أنهما يطرحان علينا أسئلة تدلّ عن اضطراب كبير لديهما لما يشاهدانه على الهواء&quot;.&lt;/p&gt;
 &lt;p&gt;أما الابن فهد، 11 عاما، فيحكي لنا كابوسه المؤلم قائلا: &quot;حلمت بنفسي وسط القطاع وأنا أدرس في مدرسة تعرضت للقصف جنبا إلى جنب مع أطفال فلسطينيين، وتخيلت نفسي أحتضنهم.. كم هم لطفاء ..هم لا يستحقون القتل&quot;&lt;/p&gt;
@@ -188,7 +190,7 @@
         <id>https://el20at.com/articles/20at-arts-10771/</id>
         
         <content type="html" xml:base="https://el20at.com/articles/20at-arts-10771/">&lt;p&gt;كسحابة معلقة بين السماء والأرض، تتربع بلدة سيدي أبي سعيد على تلّة صخرية صلبة تغازل&lt;/p&gt;
-&lt;figure&gt;&lt;img src=&quot;/media/currentarticleassets/tunes_1_.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/currentarticleassets/tunes_1_.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
 &lt;p&gt;لا يمكنك أن تذهب إلى تونس ولا تعرّج على &quot;عروس المتوسط&quot; كما يسميها التوانسة، أو مدينة سيدي أبي سعيد.&lt;/p&gt;
 &lt;p&gt;تبعد البلدة عن تونس العاصمة 20 كيلومترا لها من الخصوصية ما يجعلها قبلة لزوار تونس الأجانب وملاذا لشبابها الباحث عن القليل من الرومانسية التي قد تنسي عذابات الضغط النفسي للعاصمة ومشاكلها الجمة.&lt;/p&gt;
 &lt;h3&gt;&quot;عين تاساط&quot;&lt;/h3&gt;
@@ -228,7 +230,7 @@
         <id>https://el20at.com/articles/klam-rosas-10733/</id>
         
         <content type="html" xml:base="https://el20at.com/articles/klam-rosas-10733/">&lt;p&gt;شرائح مهمة من المراهقين في تونس يقلدون بعض فرق الروك العالمية من خلال إطالة الشعر والأظافر&lt;/p&gt;
-&lt;figure&gt;&lt;img src=&quot;/media/masr.20at.com/currentarticleassets/marwah/getattachment.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/masr.20at.com/currentarticleassets/marwah/getattachment.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
 &lt;p&gt;في مقهى &quot;لونيفار&quot; وسط العاصمة تونس، انبرى كلّ من سفيان بن عمر، 25 سنة، ونصر الدين الطرابلسي، 22 سنة، وبلال عبداوي، 29 سنة، يتهامسون فيما بينهم عن موسيقى الهارد روك وأخر الأغاني الموجودة على الساحة خلال هذه الأيام.&lt;/p&gt;
 &lt;p&gt;الشبّان الثلاثة هم مؤسسّوا فرقة &quot;سناك&quot; لاغاني الهارد روك، وهي فرقة لا تحمل صيتا واسعا بين التونسيين لكنها تبدو كغيرها من الفرق الموسيقية التي يؤسسها شباب يافع انجذب إلى هذا النوع من الموسيقى الصاخبة، حيث بدأت موسيقى الهارد روك تأخذ حيزا مهما من اهتمام الشباب التونسي ليس فقط من زاوية الاستماع بل أيضا من زوايا اللباس والمظهر العام والسلوكات.&lt;/p&gt;
 &lt;h3&gt;مظاهر&lt;/h3&gt;
@@ -261,7 +263,7 @@
         <link rel="alternate" type="text/html" href="https://el20at.com/articles/20at-arts-10607/"/>
         <id>https://el20at.com/articles/20at-arts-10607/</id>
         
-        <content type="html" xml:base="https://el20at.com/articles/20at-arts-10607/">&lt;figure&gt;&lt;img src=&quot;/media/currentarticleassets/lakhdar2.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+        <content type="html" xml:base="https://el20at.com/articles/20at-arts-10607/">&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/currentarticleassets/lakhdar2.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
 &lt;p&gt;مخلوقان عجيبان، الأول أخضر اللون بأسنان بارزة زادت مظهره غرابة، غير قادر على نطق حرف السين، وينطق بدلا عنه حرف الثاء.. أما الشخص الثاني فضخم الجثة مفتول العضلات.. يتوجه الأول &quot;الأخضر&quot; إلى الثاني طالبا منه قسمة عادلة لقطعة الشيكولاتة التي يحملها، لكنّ &quot;الضخم&quot; يرفض ذلك مستندا إلى قوته البدنية ويقوم أحيانا بضرب &quot;لخضر&quot; الذي يستعطفه تارة ويستشيط غضبا مرة أخرى.. ليقَسم لخضر &quot;اقثم برأس أمك&quot; ويرد الثاني بـ &quot;مااهاا&quot; - وتعني لا باللهجة العامية التونسية.&lt;/p&gt;
 &lt;p&gt;كان ذلك محتوى الإعلان الكوميدي &quot;اقسم يا لخضر&quot; التي انطلقت في شهر رمضان الماضي، والمتعلّقة بالإشهار عن قطعة شيكولاتة، التي لاقت اهتماما شبابيّا كبيرا وشغفا متزايدا حولها بشكل وصل أحيانا إلى حدّ الهذيان وإنشاء حلقات النقاش الصاخبة.&lt;/p&gt;
 &lt;p&gt;فظاهرة &quot;لخضر&quot; انتشرت بسرعة بين الشباب التونسي، بعضهم اختار الاهتمام بقضية هذا &quot;المغضوب عليه&quot; أو &quot;المحروم&quot; من قطعة الشيوكلاتة عبر وضع صوره على خلفية هاتفه المحمول، وبعضهم اختار النغمة المرافقة للإشهار لجعلها رنينا مميزا لهاتفه الخلويّ.&lt;/p&gt;
@@ -293,7 +295,7 @@
         <id>https://el20at.com/articles/20at-klam-rosas-10592/</id>
         
         <content type="html" xml:base="https://el20at.com/articles/20at-klam-rosas-10592/">&lt;p&gt;الاعتماد على فريق شبابي في تسيير راديو 6 يمكن اعتباره خيارا من خياراتنا&lt;/p&gt;
-&lt;figure&gt;&lt;img src=&quot;/media/masr.20at.com/currentarticleassets/marwah/samir_2_.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/masr.20at.com/currentarticleassets/marwah/samir_2_.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
 &lt;p&gt;بعد أيام قليلة يحتفل مؤسسي وجمهور إذاعة &quot;راديو 6&quot; الالكترونيّة التونسية بمرور عام على بث الإذاعة، حيث أطلقت في العاشر من ديسمبر 2007، وخلال عام فائت استطاعت الإذاعة الشبابية استقطاب شريحة هامة من شباب ألنت من خلال &lt;span class=&quot;ar-dead-link&quot; title=&quot;لم يحفظها الأرشيف&quot;&gt; موقعها &lt;/span&gt; .&lt;/p&gt;
 &lt;p&gt;تتميز برامج الإذاعة الالكترونية بتناول مواضيع حساسة ومسكوت عنها، وأخرى تتسم بالتنوع والطرافة، على الرغم من أن بثها لا يتجاوز 3 ساعات ونصف، كما تتخللها أغاني متنوعة يغلب عليها الطابع الملتزم.&lt;/p&gt;
 &lt;p&gt;(عشرينات) التقت مع شباب &quot;راديو 6&quot; في مقرّ الإذاعة يقع بشارع انكلترا بالعاصمة تونس..&lt;/p&gt;
@@ -370,6 +372,7 @@
         <id>https://el20at.com/articles/20at-7ayatna-9647/</id>
         
         <content type="html" xml:base="https://el20at.com/articles/20at-7ayatna-9647/">&lt;p&gt;أعمال عنف اندلعت في أعقاب مباراة الدور النهائي لكأس تونس لكرة القدم&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/currentarticleassets/tunis.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
 &lt;p&gt;لا سيرة للصحف التونسية والأوساط الرياضية هذه الأيام إلا في الاتهامات الموجّهة إلى جمهور النجم الرياضي الساحلي أو&quot;السّواحليّة&quot;، فهم الذين (شعلُوها وحرقوها وهلكوها).&lt;/p&gt;
 &lt;p&gt;اتهامات مماثلة موجهة إلى جمهور &quot;الترجي&quot; الرياضي التونسي جاءت اثر أعمال عنف اندلعت في أعقاب مباراة الدور النهائي لكأس تونس لكرة القدم، يوم 5 يوليو الجاري وأسفرت عن أضرار مادية كبيرة.&lt;/p&gt;
 &lt;p&gt;&quot;عشرينات&quot; توجهت إلى مشجعي الفريقين للبحث عن أسباب هذا الشغب والعنف في مجال كرة القدم على وجه الخصوص، ويرى منذر ورغمّي (25 سنة) من مشجعي الترجي، أن مشجعي النجم الساحلي لا يقبلون الهزيمة بسهولة ويقول:&quot; كل التوانسة يعرفون أن السواحلية لا علاقة لهم بالروح الرياضية وتقبل الهزيمة أو تقبل فرحة الجمهور الفائز&quot;.&lt;/p&gt;
@@ -474,6 +477,7 @@
         <id>https://el20at.com/articles/20at-religious-8746/</id>
         
         <content type="html" xml:base="https://el20at.com/articles/20at-religious-8746/">&lt;p&gt;الإقبال ضعيف للغاية، يبدو أن هذه حوارات لا تستهوي أحدا، فمن المفروض&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/currentarticleassets/images/marwah/banattones.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
 &lt;p&gt;في خطابه بمناسبة عيدي الشباب والاستقلال في 21 مارس/ آذار الماضي، أعلن الرئيس التونسي زين العابدين بن علي انطلاق الحوار الشامل مع الشباب تحت شعار &quot;تونس أولا&quot;.&lt;/p&gt;
 &lt;p&gt;يستمر الحوار إلى 20 سبتمبر 2008، بمشاركة 3 ملايين شاب وشابة، مّمن لم يبلغوا 30 سنة بعدُ، ومن كل الفئات وجهات البلاد وبمختلف الانتماءات الفكرية والسياسية، بهدف صياغة ما يسمى &quot;الميثاق الشبابي الوطني&quot;.&lt;/p&gt;
 &lt;p&gt;&quot;الحوار يمثل فرصة لتحسيس الشباب التونسي بأهمية الانخراط في نشاط المنظمات والأحزاب وقضايا المجتمع المدني بشكل عام، حتى لا تبرز على الساحة رموز وسلوكيات ومظاهر دخيلة على المجتمع التونسي يكون شباب الغد غير قادر على احتوائها وغير محصن منها&quot;، وهو ما أعلنه السيد الصادق شعبان، رئيس اللجنة الوطنية للحوار مع الشباب، في تصريحات صحفية سابقة.&lt;/p&gt;
@@ -538,6 +542,7 @@
         <id>https://el20at.com/articles/20at-politics-8545/</id>
         
         <content type="html" xml:base="https://el20at.com/articles/20at-politics-8545/">&lt;p&gt;لكن العيد مر مثل كل عام دون أن يضع حلولا لقضايا هذه الفئة المهمومة&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/masr.20at.com/currentarticleassets/images/zin.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
 &lt;p&gt;21 مارس (آذار).. هو عيد الشباب التونسي، والذي يتم الاحتفال به على المستوى الرسمي منذ اعتلاء الرئيس زين العابدين بن علي لسدة الحكم في تونس سنة 1987..&lt;/p&gt;
 &lt;p&gt;العيد يكون عطلة رسمية في البلاد ، أما فعاليّاته فهي عادة لقاءات تجمع وزير الشباب والرياضة والثقافة التونسي أو مسئولا كبيرا مع عدد من الشباب..لكن العيد مر مثل كل عام دون أن يضع حلولا حقيقية لقضايا هذه الفئة المهمومة.&lt;/p&gt;
 &lt;p&gt;فكيف يرى الشباب التونسي عيدهم؟ وهل يحتفلون به فعلياً؟&lt;/p&gt;
@@ -569,6 +574,7 @@
         <id>https://el20at.com/articles/20at-religious-8336/</id>
         
         <content type="html" xml:base="https://el20at.com/articles/20at-religious-8336/">&lt;p&gt;فئة &quot;الملحدين&quot; التي تنكر وجود الله جملة وتفصيلا، وإليها ينتمي الكثير من الشباب والفتيات&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/currentarticleassets/box_allah.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
 &lt;p&gt;يعيشون بيننا في تونس، لكن من الصعب أن تكتشفهم بالعين المجردة ولا حتى بالتخمين، ليست لهم مشاكل تذكر في التعايش مع عامّة الناس، ولا فوارق بينهم وبين الآخرين لا خلقيا ولا في الممارسة اليومية.. إنما فقط في الإيمان بالله سبحانه وتعالى، فهم لا يسلمون بوجوده كفاطر للسموات والأرض وخالق للعباد ومسيّر لشؤونهم!.&lt;/p&gt;
 &lt;p&gt;ما نقصده هم فئة &quot;الملحدين&quot; التي تنكر وجود الله جملة وتفصيلا، وإليها ينتمي الكثير من الشباب والفتيات من مختلف الأعمار.. قد تتساءل عن السبب الذي يدفع بشباب يعيش في بيئة مسلمة منذ قرون خلت إلى إنكار وجود الرحمن، لكن الملحد في تونس له أسبابه التي أقنعته بصواب خياره الإلحادي..&lt;/p&gt;
 &lt;p&gt;اقتربنا من بعضهم وأفسحنا لهم المجال لنتعرف على أفكارهم..&lt;/p&gt;
@@ -603,7 +609,8 @@
         <link rel="alternate" type="text/html" href="https://el20at.com/articles/20at-religious-8168/"/>
         <id>https://el20at.com/articles/20at-religious-8168/</id>
         
-        <content type="html" xml:base="https://el20at.com/articles/20at-religious-8168/">&lt;p&gt;على الرغم من أن نسبة المقاعد التي حصل عليها &quot;الطلبة المستقلون&quot; - أصحاب التوجه الإسلامي- في انتخابات المجالس العلمية الأخيرة بالجامعات التونسية، لم تتعد 2.5 % من مجموع المقاعد، إلا أن طلبة الاتحاد يعتبرونهم الخطر الأكبر الذي يهدد الجامعة ومصيرها، خاصة بعد المواجهات العنيفة التي حدثت بين الطرفين..&lt;/p&gt;
+        <content type="html" xml:base="https://el20at.com/articles/20at-religious-8168/">&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/currentarticleassets/images/tunis.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+&lt;p&gt;على الرغم من أن نسبة المقاعد التي حصل عليها &quot;الطلبة المستقلون&quot; - أصحاب التوجه الإسلامي- في انتخابات المجالس العلمية الأخيرة بالجامعات التونسية، لم تتعد 2.5 % من مجموع المقاعد، إلا أن طلبة الاتحاد يعتبرونهم الخطر الأكبر الذي يهدد الجامعة ومصيرها، خاصة بعد المواجهات العنيفة التي حدثت بين الطرفين..&lt;/p&gt;
 &lt;p&gt;حاولنا أن نستمع إلى آراء الطرفين .. فماذا قالوا؟&lt;/p&gt;
 &lt;h3&gt;متهمون.. مستبدون&lt;/h3&gt;
 &lt;p&gt;أحمد، 26 سنة، طالب بكلية العلوم، يقول: &quot;يسمون أنفسهم هنا الطلبة المستقلون والكل يعرف توجههم الإسلامي، لقد ظهروا للعيان في انتخابات المجالس العلمية الأخيرة لما واجهوا طلبة الاتحاد وقاموا بطردهم من الحرم الجامعي، وعرفوا أيضا بدفاعهم عن الحجاب والمحجبات بعد أن منعت الحكومة الطالبات المحجبات من دخول الحرم الجامعي&quot;.&lt;/p&gt;
@@ -672,7 +679,8 @@
         <link rel="alternate" type="text/html" href="https://el20at.com/articles/20at-arts-8057/"/>
         <id>https://el20at.com/articles/20at-arts-8057/</id>
         
-        <content type="html" xml:base="https://el20at.com/articles/20at-arts-8057/">&lt;p&gt;المولود الجديد في تونس هذه المرة ليس إذاعة أو فضائية أو صحيفة جديدة، بل نقابة للصحفيين تدافع عن مصالحهم المادية وتحميهم من الاستهداف الحكومي لحريتهم و تتصدى لحملات الاعتقال التي تلاحقهم.&lt;/p&gt;
+        <content type="html" xml:base="https://el20at.com/articles/20at-arts-8057/">&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/currentarticleassets/images/saudi/tunisia.png&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+&lt;p&gt;المولود الجديد في تونس هذه المرة ليس إذاعة أو فضائية أو صحيفة جديدة، بل نقابة للصحفيين تدافع عن مصالحهم المادية وتحميهم من الاستهداف الحكومي لحريتهم و تتصدى لحملات الاعتقال التي تلاحقهم.&lt;/p&gt;
 &lt;p&gt;إنها(النقابة الوطنية للصحفيين التونسيين) التي يراها الكثير من الصحفيين انفراجه لهم،بينما يراها البعض الآخر خليفة لـ&quot;جمعية الصحفيين التونسيين&quot; التي تكونت من مجموعة من الموالين للحكومة والتي تم حلها مؤخرا.&lt;/p&gt;
 &lt;p&gt;وانتخب الصحفيون الأعضاء التسعة للمجلس التنفيذي للنقابة الجديدة الأسبوع الماضي،ولكن الصحفي أكرم حامدي يرى أن العملية الانتخابية أتت للمجلس بـ4 عناصر محسوبة على السلطة و5 مستقلين ولكنه مع ذلك يرى أن&quot;الأمر سيكون أفضل بالتأكيد من حال الجمعية السابقة التي كانت حكومية بامتياز&quot;.&lt;/p&gt;
 &lt;h3&gt;قانون أساسي مثالي&lt;/h3&gt;
@@ -709,6 +717,7 @@
         <id>https://el20at.com/articles/20at-arts-8019/</id>
         
         <content type="html" xml:base="https://el20at.com/articles/20at-arts-8019/">&lt;p&gt;وربما يحتاج في الأيام الأولى إلى من يترجم له ما يسمعه من كلمات ممتزجة بمفردات فرنسية&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/currentarticleassets/images/letter.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
 &lt;p&gt;&quot;أخر مشكلة كنت أتوقع أنها ستواجهني في تونس هي مشكلة اللغة.. ظننت أنني مسافر إلى بلد عربي، فتبين لي الهوة التي تفصلني عنهم أثناء التواصل، فالجميع يستعمل الفرنسية بدل العربية&quot;.&lt;/p&gt;
 &lt;p&gt;كلمات يعبر بها الطالب القطري منصور عن مشكلته، ففهم التوانسة وهم يتحدثون بلهجتهم المحلية مشكلة تواجه الزائر من دول المشرق العربي لتونس، وربما يحتاج في الأيام الأولى إلى من يترجم له ما يسمعه من كلمات ممتزجة بمفردات فرنسية!.&lt;/p&gt;
 &lt;p&gt;تراجع دور اللغة العربية في تونس أمام نظيرتها بالفرنسية، أصبح مشكلة في المدارس والجامعات والإدارات، بل وصل الأمر إلى داخل البيوت.. فماذا يقول أنصار اللغتين؟&lt;/p&gt;
@@ -739,7 +748,8 @@
         <link rel="alternate" type="text/html" href="https://el20at.com/articles/20at-politics-7753/"/>
         <id>https://el20at.com/articles/20at-politics-7753/</id>
         
-        <content type="html" xml:base="https://el20at.com/articles/20at-politics-7753/">&lt;p&gt;(سأدخل في إضراب عن الطعام إن لم تستجب السلطة لمطالب مناضلي إتحاد الطلبة، بعد أن تأكدنا أن أكثر ما يقلق هذا النظام هو إضراب الجوع الذي يشوه صورته في الخارج).&lt;/p&gt;
+        <content type="html" xml:base="https://el20at.com/articles/20at-politics-7753/">&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/admins.20at.com/aly/strike67.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+&lt;p&gt;(سأدخل في إضراب عن الطعام إن لم تستجب السلطة لمطالب مناضلي إتحاد الطلبة، بعد أن تأكدنا أن أكثر ما يقلق هذا النظام هو إضراب الجوع الذي يشوه صورته في الخارج).&lt;/p&gt;
 &lt;p&gt;هكذا يصرخ زياد، 22 سنة، أثناء اجتماع عام له بالكلية، بعد أن أصبحت كلماته هذه موضة الحركة الديمقراطية والنقابية في تونس هذه الأيام، إذ بلغت إضرابات الجوع حدا قياسيا في فترة زمنية وجيزة.&lt;/p&gt;
 &lt;p&gt;البداية كانت مع إضراب قيادات &quot;الحزب الديمقراطي التقدمي&quot;، والذي امتد لمدة 31 يوما خلال شهري سبتمبر وأكتوبر الماضيين، بعد أن هددت السلطة بإخراج الحزب من مقره المركزي بسبب قضية عقارية تخفي صراعا سياسيا.&lt;/p&gt;
 &lt;p&gt;وبعد أسبوع واحد من الإضراب السابق شن المحامي محمد النوري ومراسل صحيفة القدس العربي الصحفي سليم بو خذير، إضرابا آخر بعد أن احتجزت السلطات جوازات سفريهما ومنعتهما من السفر، والآن إضراب جديد تجاوز يومه العاشر لثلاثة أساتذة تعليم ثانوي طردوا من عملهم بدون سبب.&lt;/p&gt;
@@ -987,7 +997,7 @@
         <id>https://el20at.com/articles/20at-7ayatna-6719/</id>
         
         <content type="html" xml:base="https://el20at.com/articles/20at-7ayatna-6719/">&lt;p&gt;سبب مجيئي لشاطئ بو جعفر لما أسمعه عن قصص غرامية تنشأ بين الشباب والفتيات&lt;/p&gt;
-&lt;figure&gt;&lt;img src=&quot;/media/admins.20at.com/cherine/bouja3fr.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/admins.20at.com/cherine/bouja3fr.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
 &lt;p&gt;مدينة سوسة التونسية أو كما يسميها أهلها &quot;جوهرة الساحل&quot;، تعيش في هذه الأيام الصيفية الحارة أوج انتعاشها، فهي تعج بالمصطافين من مختلف الجنسيات..&lt;/p&gt;
 &lt;p&gt;فبعد انتهاء موسم الدراسة مع ما حمله معه من ضغوطات نفسية ومادية هائلة؛ لا يجد شباب سوسة والمدن القريبة منها مكانا أفضل للترويح عن أنفسهم إلا رمال الشواطئ، خاصة شاطئ &quot;بو جعفر&quot; حيث البحر الهادئ، والكورنيش الخلاب، وقصص الحب الملتهبة التي يطلق عليها الشباب ساخرين &quot;الحب الجياش&quot;...&lt;/p&gt;
 &lt;h3&gt;ليس للسباحة بل للحب&lt;/h3&gt;

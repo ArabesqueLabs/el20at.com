@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ar">
     <title>أرشيف عشرينات - gonathan-rait</title>
-    <subtitle>أرشيف محتوى بوابة عشرينات (فبراير ٢٠٠٤ – مارس ٢٠١٠): ١٥٬٥٧٦ مقالًا استعدناها من أرشيف الإنترنت.</subtitle>
+    <subtitle>أرشيف محتوى بوابة عشرينات (فبراير ٢٠٠٤ – مارس ٢٠١٠): ١٥٬٥٨٣ مقالًا استعدناها من أرشيف الإنترنت.</subtitle>
     <link rel="self" type="application/atom+xml" href="https://el20at.com/authors/gonathan-rait/atom.xml"/>
     <link rel="alternate" type="text/html" href="https://el20at.com"/>
     <generator uri="https://www.getzola.org/">Zola</generator>
@@ -28,7 +28,7 @@
         <id>https://el20at.com/articles/masr-1806/</id>
         
         <content type="html" xml:base="https://el20at.com/articles/masr-1806/">&lt;p&gt;خمسة في المئة لليوم كله&lt;/p&gt;
-&lt;figure&gt;&lt;img src=&quot;/media/admins.20at.com/masr/dostor11.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/admins.20at.com/masr/dostor11.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
 &lt;p&gt;قالت الحكومة المصرية اليوم الثلاثاء إن 75.9 في المئة من الناخبين وافقوا على تعديلات مثيرة للجدل على الدستور طرحت للتصويت في استفتاء أجري أمس قال المعارضون ان نتيجته مزورة.&lt;/p&gt;
 &lt;p&gt;وقال وزير العدل ممدوح مرعي أن نسبة المشاركة في التصويت بلغت 27.1 في المئة. وقاطعت جميع جماعات المعارضة الرئيسية التصويت احتجاجا على الترتيبات وقالت جماعات حقوق الانسان إن النسبة الحقيقية للاقبال على التصويت كانت اقل بكثير.&lt;/p&gt;
 &lt;p&gt;وقالت المنظمة المصرية لحقوق الإنسان إنها تقدر أن نسبة الذين أدلوا بأصواتهم بلغت خمسة في المئة من اجمالي عدد الناخبين المسجلين. وقال شهود رويترز ان بعض مراكز الاقتراع كانت إما خالية أو لم يدخلها سوى قلة قليلة من الناخبين.&lt;/p&gt;
@@ -70,6 +70,7 @@
         <id>https://el20at.com/articles/masr-8/</id>
         
         <content type="html" xml:base="https://el20at.com/articles/masr-8/">&lt;p&gt;وظهرت الحركات الإسلامية حيثما أعطت لها الحكومات التسلطية مساحة كمدافعين مؤثرين عن الحكم الديمقراطي مكذبين المنتقدين الذين يصفونهم بأنهم مؤيدون متعصبون للحكم الديني.&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/admins.20at.com/masr/islamyeen.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
 &lt;p&gt;اقترب الإسلاميون من السلطة في انتخابات جرت من المغرب إلى الأردن ومؤخرا في مصر والأراضي الفلسطينية بالانتقال إلى الوسط وخوض حملتهم ببرامج تدعو لحكومة نظيفة وحريات سياسية.&lt;/p&gt;
 &lt;p&gt;وبدأت هذه الحركات ذات الجذور الدينية تأخذ الصدارة بشأن قضايا الإصلاح السياسي في أنحاء كثيرة في قلب العالم العربي بعد أن نحت في الوقت الراهن البرامج الاجتماعية المحافظة.&lt;/p&gt;
 &lt;p&gt;وظهرت الحركات الإسلامية حيثما أعطت لها الحكومات التسلطية مساحة كمدافعين مؤثرين عن الحكم الديمقراطي مكذبين المنتقدين الذين يصفونهم بأنهم مؤيدون متعصبون للحكم الديني.&lt;/p&gt;

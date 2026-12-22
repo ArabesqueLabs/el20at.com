@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ar">
     <title>أرشيف عشرينات - fonoon</title>
-    <subtitle>أرشيف محتوى بوابة عشرينات (فبراير ٢٠٠٤ – مارس ٢٠١٠): ١٥٬٥٧٦ مقالًا استعدناها من أرشيف الإنترنت.</subtitle>
+    <subtitle>أرشيف محتوى بوابة عشرينات (فبراير ٢٠٠٤ – مارس ٢٠١٠): ١٥٬٥٨٣ مقالًا استعدناها من أرشيف الإنترنت.</subtitle>
     <link rel="self" type="application/atom+xml" href="https://el20at.com/sections/fonoon/atom.xml"/>
     <link rel="alternate" type="text/html" href="https://el20at.com"/>
     <generator uri="https://www.getzola.org/">Zola</generator>
@@ -605,7 +605,8 @@
         <link rel="alternate" type="text/html" href="https://el20at.com/articles/20at-arts-15229/"/>
         <id>https://el20at.com/articles/20at-arts-15229/</id>
         
-        <content type="html" xml:base="https://el20at.com/articles/20at-arts-15229/">&lt;p&gt;لجأ راهب بوذى من اليابان إلى طريقة جديدة لاجتذاب المزيد من الشباب اليابانيين لتعلم الديانة البوذية، وهى المزج بين تعاليم الديانة ورقصة الراب.&lt;/p&gt;
+        <content type="html" xml:base="https://el20at.com/articles/20at-arts-15229/">&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/images/stories/20at/qalam_rosas/rap_buddhist_01.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+&lt;p&gt;لجأ راهب بوذى من اليابان إلى طريقة جديدة لاجتذاب المزيد من الشباب اليابانيين لتعلم الديانة البوذية، وهى المزج بين تعاليم الديانة ورقصة الراب.&lt;/p&gt;
 &lt;p&gt;وفي معبد كيوجي الذي يعود إلى 400 عام، يقيم عادة الراهب كانشو تاجاي صلواته ويلقي تعليمات البوذا مستخدما اليابانية الحديثة على أنغام الراب، ويأمل تاجاي بجذب المزيد من الشباب اليابانيين إلى ديانته باستخدام هذا النوع من الموسيقى.&lt;/p&gt;
 &lt;p&gt;ويقول تاجاي: &quot;بطريقتنا الجديدة مع الأجيال الشابة، أتمنى بالفعل أن يروا الجانب المرح من البوذية وأن يهتموا بها&quot;.&lt;/p&gt;
 &lt;p&gt;ويتطلع الراهب البالغ من العمر 49 عاما، إلى استخدام نوع آخر من الموسيقى في وقت لاحق من هذا الشهر، ويؤكد تاجاى أنه بعد محاولته تعلم رقصة السير على القمر، فأنه قد يتعلم السامبا أيضا.&lt;/p&gt;

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ar">
     <title>أرشيف عشرينات - hazem-saghia</title>
-    <subtitle>أرشيف محتوى بوابة عشرينات (فبراير ٢٠٠٤ – مارس ٢٠١٠): ١٥٬٥٧٦ مقالًا استعدناها من أرشيف الإنترنت.</subtitle>
+    <subtitle>أرشيف محتوى بوابة عشرينات (فبراير ٢٠٠٤ – مارس ٢٠١٠): ١٥٬٥٨٣ مقالًا استعدناها من أرشيف الإنترنت.</subtitle>
     <link rel="self" type="application/atom+xml" href="https://el20at.com/authors/hazem-saghia/atom.xml"/>
     <link rel="alternate" type="text/html" href="https://el20at.com"/>
     <generator uri="https://www.getzola.org/">Zola</generator>
@@ -27,7 +27,8 @@
         <link rel="alternate" type="text/html" href="https://el20at.com/articles/masr-egyptian-newspapers-10835/"/>
         <id>https://el20at.com/articles/masr-egyptian-newspapers-10835/</id>
         
-        <content type="html" xml:base="https://el20at.com/articles/masr-egyptian-newspapers-10835/">&lt;p&gt;المأساة نفسها، الألم نفسه، الصور نفسها، والخطابات نفسها. ومرّة أخرى، يبدو من السهل توظيف الألم خادماً للخطأ. أما العنوان الأبرز اليوم، على هامش مأساة غزّة، فهو: مصر.&lt;/p&gt;
+        <content type="html" xml:base="https://el20at.com/articles/masr-egyptian-newspapers-10835/">&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/masr.20at.com/siteassets/images/takhateef/haya.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+&lt;p&gt;المأساة نفسها، الألم نفسه، الصور نفسها، والخطابات نفسها. ومرّة أخرى، يبدو من السهل توظيف الألم خادماً للخطأ. أما العنوان الأبرز اليوم، على هامش مأساة غزّة، فهو: مصر.&lt;/p&gt;
 &lt;p&gt;حتّى الأعمى يرى الرغبة الجارفة في توتير مصر وهزّها، إن لم يكن في إشعالها. أمين عام «حزب الله» اللبنانيّ يحضّ المصريّين على اقتحام معبر رفح بالقوّة. السفارات المصريّة يستهدفها المتظاهرون والمحتجّون. بعض التلفزيونات لا يتكتّم على حملته ضدّ مصر. هنيبعل معمّر القذّافي، هنيبعل ابن أبيه وضارب الخدم، يخبرنا أن مصر تمنع طائرة تحمل المساعدات الليبيّة من الهبوط في مطار العريش، وأن سفينة ليبيّة «انتحاريّة» ستتوجّه إلى القطاع (مرّة واحدة!). السخافة تبلغ ذروتها مع اتّهام الأمن المصريّ بإرشاد طائرات إسرائيل إلى حيث ينبغي الضرب!&lt;/p&gt;
 &lt;p&gt;الموجة توحي كأنّ مأساة غزّة كانت مطلوبة ومرغوبة من أجل إحراج مصر. فعلاً ما كادت الهجمة الإسرائيليّة تبدأ حتى اكتملت مضابط الاتّهام للقاهرة. أمر عجيب!&lt;/p&gt;
 &lt;p&gt;«الإخوة في حماس والجهاد والبعث وحزب الله والقيادة العامّة والقوميّ السوريّ وحرس الثورة» فاتهم أن مصر بلد يناهز الثمانين مليوناً، محكوم، كما الدول جميعاً، بالتزامات ومعاهدات ومواثيق. فاتهم أنّ مصر لن تفتح معبر رفح هكذا بحيث «تطيح رياح الغضب كلّ الحدود وتهدم السدود». هذا كلام أطفال.&lt;/p&gt;

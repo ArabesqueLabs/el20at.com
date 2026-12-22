@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ar">
     <title>أرشيف عشرينات - egyvote</title>
-    <subtitle>أرشيف محتوى بوابة عشرينات (فبراير ٢٠٠٤ – مارس ٢٠١٠): ١٥٬٥٧٦ مقالًا استعدناها من أرشيف الإنترنت.</subtitle>
+    <subtitle>أرشيف محتوى بوابة عشرينات (فبراير ٢٠٠٤ – مارس ٢٠١٠): ١٥٬٥٨٣ مقالًا استعدناها من أرشيف الإنترنت.</subtitle>
     <link rel="self" type="application/atom+xml" href="https://el20at.com/sections/egyvote/atom.xml"/>
     <link rel="alternate" type="text/html" href="https://el20at.com"/>
     <generator uri="https://www.getzola.org/">Zola</generator>
@@ -19,7 +19,8 @@
         <link rel="alternate" type="text/html" href="https://el20at.com/articles/egyvote-10/"/>
         <id>https://el20at.com/articles/egyvote-10/</id>
         
-        <content type="html" xml:base="https://el20at.com/articles/egyvote-10/">&lt;p&gt;لم يكد الشارع المصري يتنفس الصعداء بعد رحيل لافتات مرشحي الرئاسة، حتى عاد الشارع إلى لافتات أخرى، ولكن هذه المرة بأسماء مرشحي الانتخابات البرلمانية التي انتهت مرحلتها الأولى الأربعاء الماضي وبقيت مرحلتان تنتهيان يوم 7 ديسمبر (كانون الاول) المقبل وعادت الصحف لتمتلئ مرة أخرى بأخبار المرشحين وصورهم وبرامجهم وحكاياتهم.&lt;/p&gt;
+        <content type="html" xml:base="https://el20at.com/articles/egyvote-10/">&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/egyvote.20at.com/images/7382.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+&lt;p&gt;لم يكد الشارع المصري يتنفس الصعداء بعد رحيل لافتات مرشحي الرئاسة، حتى عاد الشارع إلى لافتات أخرى، ولكن هذه المرة بأسماء مرشحي الانتخابات البرلمانية التي انتهت مرحلتها الأولى الأربعاء الماضي وبقيت مرحلتان تنتهيان يوم 7 ديسمبر (كانون الاول) المقبل وعادت الصحف لتمتلئ مرة أخرى بأخبار المرشحين وصورهم وبرامجهم وحكاياتهم.&lt;/p&gt;
 &lt;p&gt;الحرب الإعلامية هذه المرة تحولت إلى «حرب شوارع» حقيقية، ففي حين كانت الانتخابات الرئاسية، رغم الضجيج الذي أثارته، شبه محسومة، إلا أن هذه الانتخابات، التي تجرى في جميع محافظات مصر، غطت حوائط وسماء الشارع المصري لدرجة أن الشوارع أصبحت «مسقوفة» باللافتات.&lt;/p&gt;
 &lt;p&gt;تعددت أنواع الدعاية هذه المرة، وابتكر المرشحون أنواعاً جديدة.. ففي حين لجأ أحد مرشحي دائرة مصر القديمة إلى توزيع شرائط كاسيت عليها أغان تحض على التصويت له، وهو نفس الشيء الذي فعله الصحافي مصطفى بكري في دائرة حلوان، حيث قام الشاعر عبد الرحمن الأبنودي بكتابة الأغنيات، لجأ البعض إلى توزيع أكواب شاي على المقاهي مرسوم عليها صورة أو اسم المرشح.&lt;/p&gt;
 &lt;p&gt;ولجأ البعض الآخر إلى توزيع أكياس بلاستيكية، وكشاكيل مدرسية. لكن الأطرف هو ما وقع في دائرة بمحافظة بني سويف حيث قام مرشح الحزب الحاكم بتوزيع «غسالات» على الناخبين، وقام آخر باستدعاء شخصية تراثية مصرية وهي الأراجوز في مدينة دمياط تجول أحياء المدينة للدعاية له يومياً، كما لجأ البعض إلى اصدار جرائد خاصة للدعاية لهم وتوزيعها على الناخبين.&lt;/p&gt;
@@ -65,9 +66,9 @@
         <link rel="alternate" type="text/html" href="https://el20at.com/articles/egyvote-14/"/>
         <id>https://el20at.com/articles/egyvote-14/</id>
         
-        <content type="html" xml:base="https://el20at.com/articles/egyvote-14/">&lt;figure&gt;&lt;img src=&quot;/media/egyvote.20at.com/images/uvs051115-002_0001.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+        <content type="html" xml:base="https://el20at.com/articles/egyvote-14/">&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/egyvote.20at.com/images/uvs051115-002_0001.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
 &lt;p class=&quot;center&quot;&gt;&lt;strong&gt;أقفلت صناديق الترشيح لجولة الإعادة اليوم الثلاثاء &lt;/strong&gt;15/11/2005&lt;strong&gt; بثماني محافظات في المرحلة الأولى من الانتخابات البرلمانية، والإعلان عن النتيجة سيعلن خلال ساعات، ولكن إلى أي مدى ستكون هذه النتائج نزيهة وعادلة؟!&lt;/strong&gt;&lt;/p&gt;
-&lt;p class=&quot;center&quot;&gt;&lt;strong&gt;* شاهد تقرير قناة الجزيرة عن &lt;span class=&quot;ar-dead-link&quot; title=&quot;لم يحفظها الأرشيف&quot;&gt;جولة الإعادة&lt;/span&gt;&lt;/strong&gt;&lt;/p&gt;
+&lt;p class=&quot;center&quot;&gt;&lt;strong&gt;* شاهد تقرير قناة الجزيرة عن &lt;a href=&quot;/recordings/video-masr1/&quot;&gt;جولة الإعادة&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
 </content>
         
     </entry>
@@ -129,7 +130,7 @@
         <link rel="alternate" type="text/html" href="https://el20at.com/articles/egyvote-2/"/>
         <id>https://el20at.com/articles/egyvote-2/</id>
         
-        <content type="html" xml:base="https://el20at.com/articles/egyvote-2/">&lt;figure&gt;&lt;img src=&quot;/media/egyvote.20at.com/free-university1.gif&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+        <content type="html" xml:base="https://el20at.com/articles/egyvote-2/">&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/egyvote.20at.com/free-university1.gif&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
 &lt;p&gt;اتهم طلاب الإخوان المسلمين إدارة الجامعات المصرية بتزوير انتخابات الاتحادات الطلابية التي جرت في 9 نوفمبر 2005، وأكدوا في مؤتمر طلابي عقدوه اليوم الأحد 13/11/2005 بجامعة الأزهر تحت عنوان (اتحاد حر في جامعة حرة) أن الجهات الأمنية استهدفت استبعاد طلبة الإخوان المسلمين عن الاتحادات الطلابية.&lt;/p&gt;
 &lt;p&gt;وأضاف عدد من الطلاب أن الجامعات تعمدت الإعلان عن الانتخابات الطلابية قبل العيد مباشرة، بالإضافة إلى أنه تم فتح باب الترشيح للانتخابات عقب العيد مباشرة، مما منع معظم الطلاب من الإدلاء بأصواتهم نتيجة لظروف السفر إلى المحافظات المختلفة، وأدى إلى حصول الطلاب المرضي عنهم أمنيا على أمانة الاتحادات الطلابية بالتزكية.&lt;/p&gt;
 &lt;p&gt;وقد أكد الطلاب في كلماتهم على معنى واحد، وهو ضرورة إخلاء الجامعات من التواجد الأمني الذي يمنع تمثيل حقيقي للطلاب بكافة تياراتهم داخل الجامعة، وإلغاء اللائحة 79 من قانون الجامعات من التي تجعل لعمداء الكليات التدخل في النشاط الطلابي، ومنعه إذا لزم الأمر، مطالبين بلائحة جديدة تجعل للطلاب لسيطرة على كافة أمورهم وأنشطتهم الطلابية، ويقتصر دور عمداء الكليات في الإعلام والإخبار فقط، هذا بالإضافة إلى جعل عمداء الكليات بالانتخاب من قبل الطلاب وأعضاء هيئة التدريس.&lt;/p&gt;
@@ -153,7 +154,7 @@
         <link rel="alternate" type="text/html" href="https://el20at.com/articles/egyvote-21/"/>
         <id>https://el20at.com/articles/egyvote-21/</id>
         
-        <content type="html" xml:base="https://el20at.com/articles/egyvote-21/">&lt;figure&gt;&lt;img src=&quot;/media/egyvote.20at.com/images/80685-206.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+        <content type="html" xml:base="https://el20at.com/articles/egyvote-21/">&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/egyvote.20at.com/images/80685-206.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
 &lt;p&gt;بدأ نادي قضاة مصر أمس الثلاثاء تشكيل لجنة تقصي خاصة للتحقيق في التجاوزات التي تشهدها الانتخابات التشريعية، تلك المخالفات التي تم رصدها خلال المرحلة الأولى من الانتخابات، والتي يأمل النادي في إيقافها؛ حتى لا تكرر في المرحتين التاليتين، والمقرر انتهائهما في التاسع من ديسمبر القادم.&lt;/p&gt;
 &lt;p&gt;ويأتي تشكيل هذه اللجنة بعد تورط عدد من القضاة في العديد من التجاوزات، سواء من خلال الاشتراك المباشر في صنعها، مثل الاجتماعات التي قام بها عدد من قضاة اللجان العامة برجال وقيادات قوات الأمن، والتي ترتب عليها تعديلاً في بعض نتائج الدوائر.&lt;/p&gt;
 &lt;p&gt;ومن المقرر أن تقوم هذه اللجنة بالتحقيق في وقائع تزوير شهدتها العديد من لجان المرحلة الأولى من الانتخابات، إلا أن المستشار محمود الخضيري رئيس نادي القضاة بالإسكندرية أكد لـ(Egyvote) أن دور اللجنة ليس قانونياً، بقدر ما هو كاشفاً للحقيقة، ومكملاً لدور منظمات المجتمع المدني في رصد التجاوزات التي تحاط بهذه الانتخابات والوقوف على مدى نزاهتها.&lt;/p&gt;
@@ -393,7 +394,8 @@
         <link rel="alternate" type="text/html" href="https://el20at.com/articles/egyvote-44/"/>
         <id>https://el20at.com/articles/egyvote-44/</id>
         
-        <content type="html" xml:base="https://el20at.com/articles/egyvote-44/">&lt;p&gt;&quot;نحن البلد الوحيد الذي يقضي على المرض قبل ظهوره&quot;..&lt;/p&gt;
+        <content type="html" xml:base="https://el20at.com/articles/egyvote-44/">&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/egyvote.20at.com/images/ekhwan-aqbat.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+&lt;p&gt;&quot;نحن البلد الوحيد الذي يقضي على المرض قبل ظهوره&quot;..&lt;/p&gt;
 &lt;p&gt;جملة من فيلم النوم في العسل، نطقها وزير الصحة ردا على إشاعات (هي في الأصل حقائق) بشأن مرض العجز الـ(....) الذي أصاب رجال هذا الوطن.&lt;/p&gt;
 &lt;p&gt;بالطريقة نفسها تتعامل الحكومة المصرية (وربما نحن جميعا) مع حالة عجز يعيشها الشارع السياسي على المستوى &quot;الديني&quot;.&lt;/p&gt;
 &lt;p&gt;يعجز الشارع السياسي بأقطابه المتشعبة وأبرزها الحزب الوطني والإخوان والأقباط على التعايش سويا وعلى إيجاد حل &quot;سلمي&quot; معقول لأزمة العجز التي للأسف لم تستطع الحكومة القضاء عليها قبل ظهورها.&lt;/p&gt;
@@ -480,8 +482,8 @@
 &lt;p&gt;وقد أعلن النادي أن كل دائرة شبتها عمليات تزوير أو تأخر في إعلان النتائج في نتيجة الانتخابات بها باطلة وعلي جانب آخر أكد الخضيري أن نتائج هذه التحقيقات التي تقوم بها اللجنة ستكون متاحة كمستند قانوني في حالة لجوء هؤلاء المرشحين إلي القضاء&lt;/p&gt;
 &lt;h3&gt;نواب ضد التزوير&lt;/h3&gt;
 &lt;p&gt;يبدو أن لقب النائب الشرعي عن الدائرة سيصبح رمزا ضد النواب المزورين الذين يجب أن يعاملوا معاملة خاصة وأن توضع قائمة سوداء بأسمائهم في البرلمان وفي كافة وسائل الإعلام الشريفة، وعلي الوجه الآخر علي هؤلاء النواب الشرعيين ألا يختفي دورهم ولا أن يكتفوا بالملاحقات القضائية أدعوهم لتكوين جبهة تسمي (نواب ضد التزوير) ويكون لها دور في الإشراف علي أعمال البرلمان وملاحقة الفساد وملاحقة تحركات نواب التزوير والتصدي لمواقفهم الفاسدة ضد الشعب المصري فيستحيل أن يأتي شخصا بالتزوير ويعمل لصالح هذا الشعب.&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/ArabesqueLabs/el20at.com/releases/download/recordings/egyvote.20at.com__video__heshmat.wmv&quot;&gt;شاهد فيلم الدكتور جمال&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&quot;https://github.com/ArabesqueLabs/el20at.com/releases/download/recordings/egyvote.20at.com__video__masr1.wmv&quot;&gt;فيلم آخر&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;/recordings/heshmat/&quot;&gt;شاهد فيلم الدكتور جمال&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;/recordings/masr1/&quot;&gt;فيلم آخر&lt;/a&gt;&lt;/p&gt;
 &lt;h3&gt;&lt;span style=&quot;color:#AC1D4B&quot;&gt; 23/11/2005 &lt;/span&gt;&lt;/h3&gt;
 </content>
         
@@ -518,7 +520,8 @@
         <link rel="alternate" type="text/html" href="https://el20at.com/articles/egyvote-50/"/>
         <id>https://el20at.com/articles/egyvote-50/</id>
         
-        <content type="html" xml:base="https://el20at.com/articles/egyvote-50/">&lt;p&gt;المنوفية دار الحزب الوطني ومسقط رأسه، منها انطلقت فكرة الرئيس السادات في تأسيس الحزب الوطني، ومنها أعلن الرئيس مبارك رئيس الحزب الوطني إعادة ترشيح نفسه في انتخابات الرئاسة 2005، وإليها ينتمي قيادات ورموز الحزب الوطني &quot;الكبار&quot; بداية من الرئيس ونجله جمال مبارك رئيس لجنة السياسات، ومرورا بـ(كمال الشاذلي) الأمين العام المساعد بالحزب و(أحمد عز) رجل أعمال الحزب الأول..&lt;/p&gt;
+        <content type="html" xml:base="https://el20at.com/articles/egyvote-50/">&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/egyvote.20at.com/images/i-013-0166.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+&lt;p&gt;المنوفية دار الحزب الوطني ومسقط رأسه، منها انطلقت فكرة الرئيس السادات في تأسيس الحزب الوطني، ومنها أعلن الرئيس مبارك رئيس الحزب الوطني إعادة ترشيح نفسه في انتخابات الرئاسة 2005، وإليها ينتمي قيادات ورموز الحزب الوطني &quot;الكبار&quot; بداية من الرئيس ونجله جمال مبارك رئيس لجنة السياسات، ومرورا بـ(كمال الشاذلي) الأمين العام المساعد بالحزب و(أحمد عز) رجل أعمال الحزب الأول..&lt;/p&gt;
 &lt;h3&gt;سقوط الوطني&lt;/h3&gt;
 &lt;p&gt;لكن شتان الفارق بين &quot;وطني&quot; انتخابات الرئاسة التي جرت في سبتمبر الماضي وبين &quot;وطني&quot; انتخابات مجلس الشعب نوفمبر 2005 في محافظة المنوفية، فإذا كانت المنوفية هي أكثر محافظات مصر تصويتا لصالح مبارك في انتخابات الرئاسة حيث أعطت مبارك 88% من أصواتها وهو ما لم يحدث في محافظة أخرى، فإنها كانت علي النقيض تماما من ذلك في انتخابات مجلس الشعب.&lt;/p&gt;
 &lt;p&gt;ففي دوائر المنوفية والتي يبلغ عددها 11 دائرة انتخابية ( 22 مرشح ) سقط الحزب الوطني و فشل فشلا ذريعا لم يكن يتوقعه قيادات الحزب ، حيث جاءت النتائج مخيبة للآمال بفوز الإخوان المسلمين بـ 9 مقاعد مقابل 6 مقاعد فقط للوطني و 7 للمستقلين!&lt;/p&gt;
@@ -904,7 +907,8 @@
         <link rel="alternate" type="text/html" href="https://el20at.com/articles/egyvote-104/"/>
         <id>https://el20at.com/articles/egyvote-104/</id>
         
-        <content type="html" xml:base="https://el20at.com/articles/egyvote-104/">&lt;p&gt;&quot;نحن لا ننتمي إلي أي تيار، ولا نحالف احد علي حساب الأخر، ولن نعمل في الوقت نفسه &quot;محلل&quot; للحزب الوطني ، كما أننا لم نعطي الفرصة لمن يخطط للنيل من سمعة وكرامة القضاة ولذلك لن نسحب من الإشراف علي الانتخابات وسنضيع عليهم الفرصة&quot; ..&lt;/p&gt;
+        <content type="html" xml:base="https://el20at.com/articles/egyvote-104/">&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/admins.20at.com/albaraa/k1.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+&lt;p&gt;&quot;نحن لا ننتمي إلي أي تيار، ولا نحالف احد علي حساب الأخر، ولن نعمل في الوقت نفسه &quot;محلل&quot; للحزب الوطني ، كما أننا لم نعطي الفرصة لمن يخطط للنيل من سمعة وكرامة القضاة ولذلك لن نسحب من الإشراف علي الانتخابات وسنضيع عليهم الفرصة&quot; ..&lt;/p&gt;
 &lt;p&gt;لم يكتفي القضاة بإطلاق تلك التصريحات الساخنة أمس خلال إعلان نادي القضاة بعدم انسحابه من الإشراف علي الانتخابات البرلمانية ولن يعطوا الفرصة، بل قام المستشار زكريا عبد العزيز رئيس نادي القضاة بالقسم بأن القضاة لن يسكتوا على تلك الإهانة، ولن يسمحوا لأحد بانتهاك كرامتهم لأنها جزء من كيان وكرامه الشعب، وذلك في حالة إذا أخلف وزير العدل كلمته ووعوده للقضاة للمرة الثانية.&lt;/p&gt;
 &lt;p&gt;بينما طالب المستشار أحمد مكي من القضاة عدم المقاطعة، بل وسد جميع ذرائع التزوير خلال مرحلة الإعادة من الجولة الثالثة والتي وصفها بأنها ستكون أسوء المراحل الانتخابية وأدماها.&lt;/p&gt;
 &lt;h3&gt;احموا أنفسكم بـ47&lt;/h3&gt;

@@ -88,11 +88,17 @@
   ]);
   bar.appendChild(top);
   var redrawn = me.getAttribute("data-redrawn") === "1";
+  // a page from the site's own files (pipeline/timemachine.py, backup_pages), not a Wayback capture: dated by the
+  // newest article it links to, or by its file's date
+  var fromFiles = me.getAttribute("data-src") === "backup", byArticles = me.getAttribute("data-dated") === "articles";
+  var said = fromFiles
+    ? "الصفحة كما وُجدت في ملفات الموقع الأصلية، " + (byArticles ? "وتاريخها " + fmt(day) + " هو تاريخ أحدث مقال تشير إليه" : "بتاريخ حفظ ملفها " + fmt(day)) +
+      ". ما لم يبقَ من صورها يظهر فراغًا، والمقالات تُفتح في الأرشيف. "
+    : "الصفحة الأولى كما حفظها أرشيف الإنترنت يوم " + fmt(day) + ". ما لم يُحفظ من صورها يظهر فراغًا، والمقالات تُفتح في الأرشيف. ";
   var note = el("div", { "class": "row note" }, [
-    el("span", { text: "الصفحة الأولى كما حفظها أرشيف الإنترنت يوم " + fmt(day) + ". ما لم يُحفظ من صورها يظهر فراغًا، والمقالات تُفتح في الأرشيف. " +
-      (redrawn ? "بعض عناصر شكلها (الألوان والخلفيات والرأس) لم يحفظها الأرشيف أبدًا، فأعدنا رسمها تقريبًا مما بقي منها. " : "") }),
-    el("a", { href: wb, rel: "noopener", text: "اللقطة نفسها على أرشيف الإنترنت ↗" })
-  ]);
+    el("span", { text: said +
+      (redrawn ? "بعض عناصر شكلها (الألوان والخلفيات والرأس) لم يحفظها الأرشيف أبدًا، فأعدنا رسمها تقريبًا مما بقي منها. " : "") })
+  ].concat(wb ? [el("a", { href: wb, rel: "noopener", text: fromFiles ? "لقطة اليوم نفسه على أرشيف الإنترنت ↗" : "اللقطة نفسها على أرشيف الإنترنت ↗" })] : []));
   bar.appendChild(note);
 
   fetch("/data/tm.json").then(function (r) { return r.json(); }).then(function (data) {

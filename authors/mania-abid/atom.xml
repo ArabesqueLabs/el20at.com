@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ar">
     <title>أرشيف عشرينات - mania-abid</title>
-    <subtitle>أرشيف محتوى بوابة عشرينات (فبراير ٢٠٠٤ – مارس ٢٠١٠): ١٥٬٥٧٦ مقالًا استعدناها من أرشيف الإنترنت.</subtitle>
+    <subtitle>أرشيف محتوى بوابة عشرينات (فبراير ٢٠٠٤ – مارس ٢٠١٠): ١٥٬٥٨٣ مقالًا استعدناها من أرشيف الإنترنت.</subtitle>
     <link rel="self" type="application/atom+xml" href="https://el20at.com/authors/mania-abid/atom.xml"/>
     <link rel="alternate" type="text/html" href="https://el20at.com"/>
     <generator uri="https://www.getzola.org/">Zola</generator>
@@ -21,7 +21,8 @@
         <link rel="alternate" type="text/html" href="https://el20at.com/articles/b817/"/>
         <id>https://el20at.com/articles/b817/</id>
         
-        <content type="html" xml:base="https://el20at.com/articles/b817/">&lt;p&gt;احتفل العالم أمس الأول، الموافق الخامس عشر من أيار (مايو) بيوم الأسرة العالمي، في الوقت الذي يفهم فيه كل شخص كلمة (أسرة)، حسب عاداته وتقاليده ودينه ومجتمعه الذي تربى فيه.&lt;/p&gt;
+        <content type="html" xml:base="https://el20at.com/articles/b817/">&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/images/main/family-east-west.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+&lt;p&gt;احتفل العالم أمس الأول، الموافق الخامس عشر من أيار (مايو) بيوم الأسرة العالمي، في الوقت الذي يفهم فيه كل شخص كلمة (أسرة)، حسب عاداته وتقاليده ودينه ومجتمعه الذي تربى فيه.&lt;/p&gt;
 &lt;p&gt;فلكل شعب ولكل حضارة تعريفها الخاص لمعنى الأسرة ودورها في بناء الفرد والمجتمع. ونلحظ اختلافاً واضحاً ما بين الأسرة العربية والأسرة الغربية؛ فلكل منهما نظرته الخاصة للأسرة وللزواج وللأطفال.. كل منهما يتفق على أن الأسرة مجتمع صغير يجب أن تسود فيه المحبة والمودة والاحترام ليتمكنوا من بناء مجتمع كامل.&lt;/p&gt;
 &lt;p&gt;ولكن تظهر الاختلافات في طريقة ممارسة كل منهما لهذه الحياة الأسرية، وفي عدد الأطفال، وفي نظرتهما للحياة الزوجية وما يترتب عليها من مسؤوليات.&lt;/p&gt;
 &lt;p&gt;وبمناسبة ذلك اليوم أظهرت إحصائيات حديثة ازدياد معدلات الطلاق في أوروبا لتصل إلى نصف الزيجات، كما ازداد عدد المواليد خارج علاقة الزوجية. أما في العالم العربي فيزداد في المقابل عدد الأسر التي تعيلها المرأة.&lt;/p&gt;

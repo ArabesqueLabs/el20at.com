@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ar">
     <title>أرشيف عشرينات - reuters</title>
-    <subtitle>أرشيف محتوى بوابة عشرينات (فبراير ٢٠٠٤ – مارس ٢٠١٠): ١٥٬٥٧٦ مقالًا استعدناها من أرشيف الإنترنت.</subtitle>
+    <subtitle>أرشيف محتوى بوابة عشرينات (فبراير ٢٠٠٤ – مارس ٢٠١٠): ١٥٬٥٨٣ مقالًا استعدناها من أرشيف الإنترنت.</subtitle>
     <link rel="self" type="application/atom+xml" href="https://el20at.com/authors/reuters/atom.xml"/>
     <link rel="alternate" type="text/html" href="https://el20at.com"/>
     <generator uri="https://www.getzola.org/">Zola</generator>
@@ -437,6 +437,7 @@
         <id>https://el20at.com/articles/20at-latest-news-11350/</id>
         
         <content type="html" xml:base="https://el20at.com/articles/20at-latest-news-11350/">&lt;p&gt;تحليلا لصور الأقمار الصناعية وأساليب جغرافية مُفصلة لوضع النظرية&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/currentarticleassets/osama.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
 &lt;p&gt;بعد كل هذه السنوات أين يوجد أسامة بن لادن؟ .... هذا سؤال يعتقد أستاذان جامعيان للجغرافيا أنهما يعرفان الإجابة عنه.&lt;/p&gt;
 &lt;p&gt;واستخدم الأستاذان &quot;توماس جيلسباي&quot; و&quot;جون اجنيو&quot; بجامعة كاليفورنيا بلوس انجلوس تحليلا لصور الأقمار الصناعية وأساليب جغرافية مُفصلة لوضع نظريتهما بأن ابن لادن موجود في مدينة باراتشينار في جبال شمال غرب باكستان.&lt;/p&gt;
 &lt;p&gt;تقع باراتشينار على بعد 19 كيلومترا من الحدود الباكستانية مع أفغانستان. ويعتقد الأستاذان أن ابن لادن ربما يكون في أحد ثلاثة مُجمعات مُحاطة بجدران في المدينة.&lt;/p&gt;
@@ -497,6 +498,7 @@
         <id>https://el20at.com/articles/masr-n19975/</id>
         
         <content type="html" xml:base="https://el20at.com/articles/masr-n19975/">&lt;p&gt;الحادث وقع بسبب السرعة الشديدة للحافلة والشاحنة اللتين كانتا تسيران&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/masr.20at.com/currentarticleassets/marwah/sge.fgr03.0204081444.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
 &lt;p&gt;قالت مصادر أمنية وطبية مصرية بمحافظة الاسماعيلية أن 16 مصريا لقوا حتفهم في حادث تصادم وقع بين حافلة وشاحنة على طريق الاسماعيلية/ابو حماد شرقي دلتا مصر مساء يوم السبت.&lt;/p&gt;
 &lt;p&gt;وقال مصدر أمني لرويترز: &quot;الحادث وقع بسبب السرعة الشديدة للحافلة والشاحنة اللتين كانتا تسيران في اتجاه متقابل.&quot;&lt;/p&gt;
 &lt;p&gt;واضاف أن بين القتلى أربعة اطفال فيما أصيب أربعة اخرون.&lt;/p&gt;

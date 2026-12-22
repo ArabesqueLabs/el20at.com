@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ar">
     <title>أرشيف عشرينات - mohamed-nasr</title>
-    <subtitle>أرشيف محتوى بوابة عشرينات (فبراير ٢٠٠٤ – مارس ٢٠١٠): ١٥٬٥٧٦ مقالًا استعدناها من أرشيف الإنترنت.</subtitle>
+    <subtitle>أرشيف محتوى بوابة عشرينات (فبراير ٢٠٠٤ – مارس ٢٠١٠): ١٥٬٥٨٣ مقالًا استعدناها من أرشيف الإنترنت.</subtitle>
     <link rel="self" type="application/atom+xml" href="https://el20at.com/authors/mohamed-nasr/atom.xml"/>
     <link rel="alternate" type="text/html" href="https://el20at.com"/>
     <generator uri="https://www.getzola.org/">Zola</generator>
@@ -22,6 +22,7 @@
         <id>https://el20at.com/articles/masr-n9317/</id>
         
         <content type="html" xml:base="https://el20at.com/articles/masr-n9317/">&lt;p&gt;ودلوقتى بقى أعزائي المشاهدين معادنا مع فقره.. الحكومة والعيد!، ويسعدنا أن نستضيف في الأستوديو السيد عباس القرش المسئول بوزارة التموين، والسيد عبد الله التمساح المسئول بوزارة الصحة..&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/admins.20at.com/masr/zena.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
 &lt;p&gt;الساعة الثامنة صباحا.. بعد القرآن الكريم وعلى الاصطباحه كده هتلاقى في وشك الأغنية العيدية التقليدية الأزلية التي لم تتغير من عصر الفراعنة&lt;/p&gt;
 &lt;h3&gt;أهلا أهلا بالعيد&lt;/h3&gt;
 &lt;h3&gt;مرحب مرحب بالعيد&lt;/h3&gt;
@@ -291,7 +292,10 @@
         <link rel="alternate" type="text/html" href="https://el20at.com/articles/worldcup2006-60/"/>
         <id>https://el20at.com/articles/worldcup2006-60/</id>
         
-        <content type="html" xml:base="https://el20at.com/articles/worldcup2006-60/">&lt;p&gt;لم يكن ما حققته غانا اليوم فوزاً عادياً...!&lt;/p&gt;
+        <content type="html" xml:base="https://el20at.com/articles/worldcup2006-60/">&lt;figure class=&quot;zt-figure&quot;&gt;
+  &lt;img src=&quot;https://media.el20at.com/media/admins.20at.com/worldkoop/ghana-inside.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot;&gt;
+&lt;/figure&gt;
+&lt;p&gt;لم يكن ما حققته غانا اليوم فوزاً عادياً...!&lt;/p&gt;
 &lt;p&gt;إنما كان إستعادة لذاكرة الإنتصارات المدوية التي حققتها المنتخبات الأفريقية من قبل أمام فرق من العيار الثقيل في بطولات كأس العالم السابقة.&lt;/p&gt;
 &lt;p&gt;ورد على المشككين في قوة الخمس فرق الأفريقية المتأهلة هذا العام والإنتقادات الشديدة التي وجهت إليهم..!!&lt;/p&gt;
 &lt;h3&gt;سيطرة من الدقيقة الأولى&lt;/h3&gt;
@@ -326,7 +330,10 @@
         <link rel="alternate" type="text/html" href="https://el20at.com/articles/worldcup2006-54/"/>
         <id>https://el20at.com/articles/worldcup2006-54/</id>
         
-        <content type="html" xml:base="https://el20at.com/articles/worldcup2006-54/">&lt;p&gt;إذا كان الشارع الرياضي العربي من المحيط إلى الخليج قد اختلف حول رغبته في فوز أحد الفريقين، السعودية وتونس، على الآخر - وهذا حقه طبعاً - إلا أن الكل اتفق على أهمية أو &quot;حتمية&quot; فوز أحدهما على الآخر، والبعد عن النتيجة السيئة .. التعادل!!&lt;/p&gt;
+        <content type="html" xml:base="https://el20at.com/articles/worldcup2006-54/">&lt;figure class=&quot;zt-figure&quot;&gt;
+  &lt;img src=&quot;https://media.el20at.com/media/admins.20at.com/worldkoop/sa_inside.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot;&gt;
+&lt;/figure&gt;
+&lt;p&gt;إذا كان الشارع الرياضي العربي من المحيط إلى الخليج قد اختلف حول رغبته في فوز أحد الفريقين، السعودية وتونس، على الآخر - وهذا حقه طبعاً - إلا أن الكل اتفق على أهمية أو &quot;حتمية&quot; فوز أحدهما على الآخر، والبعد عن النتيجة السيئة .. التعادل!!&lt;/p&gt;
 &lt;p&gt;ولكن يبدو أن من يخاف من العفريت يطلع له.!&lt;/p&gt;
 &lt;p&gt;فلقد تحققت أسوأ نتيجة توقعناها لفرساننا العرب وتعادلا سوياً ليضعفا من فرصهما في الصعود إلى الدور الثاني، فبدون عواطف أو مجاملات.. من لم يستطع الفوز على فريق مماثل له في القوة ماذا سيفعل مع أوكرانيا أو أسبانيا اللذين يقعان مع ممثلي العرب في المجموعة الثامنة؟!!&lt;/p&gt;
 &lt;h3&gt;شوط تونسي&lt;/h3&gt;
@@ -364,6 +371,7 @@
         <id>https://el20at.com/articles/masr-359/</id>
         
         <content type="html" xml:base="https://el20at.com/articles/masr-359/">&lt;p&gt;ولكن التساؤل الأهم هنا هل هناك أي سند يبرر لأي سلطه في العالم أن تحدد وقت الخطب بمدد معين.. والعشرون دقيقة المحددة للخطبة ماذا يقال فيهم إذا كان الصلاة علي النبي (ص) والدعاء يستغرقون نصف هذه المدة.&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/admins.20at.com/masr/masged.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
 &lt;p&gt;&quot;لا يا عم ده جامع من بتوع الحكومة من أبو خطبه &quot;تلت&quot; ساعة, شوف لنا أي جمعية شرعية قدام كده&quot;!!&lt;/p&gt;
 &lt;p&gt;هذه الجملة أصبحنا نسمعها كثيرا هذه الأيام عندما يأتي موعد الصلاة ونكون مع أحد أصدقائنا &quot;الملتزمين&quot; أو أحد كبار السن.&lt;/p&gt;
 &lt;p&gt;الحقيقة أن هذه الجملة ليست البداية، فالإنسان المصري من يومه ومن أيام الفراعنة وهو عقائدي بطبعه..(مع إني مش عارف يعني إيه عقائدي.. بس الدراسات بتقول كده) يشكل الدين حجر الزاوية في تشكيله النفسي فحاولت النظم الاستبدادية أن تسيطر عليه بمنهاج ديني معين.&lt;/p&gt;

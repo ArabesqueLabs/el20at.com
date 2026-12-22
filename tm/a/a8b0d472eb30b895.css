@@ -1,0 +1,72 @@
+.mainlink{
+	font-family:"Arabic Transparent";
+	font-size:20px;
+	font-weight:bolder;
+	color:#FF9900;
+	text-decoration:none;
+	direction:rtl;
+	margin-top:36px;
+}
+
+.qaalo{
+	font-family:"Arabic Transparent";
+	font-size:19px;
+	font-weight:bolder;
+	color:#000000;
+	text-decoration:none;
+	direction:rtl;
+}
+
+.link2{
+	font-family:"tahoma";
+	font-size:12px;
+	font-weight:bolder;
+	color:#FFFFFF;
+	text-decoration:none;
+	direction:rtl;
+	margin-top:15px;
+}
+.title{
+	
+	font-family:"Tahoma";
+	font-size:11px;
+	font-weight:bold;
+	color:#FFFFFF;
+	text-decoration:none;
+	direction:rtl;
+
+	
+}	
+
+.Blacklink{
+
+	font-family:Arabic Transparent;
+	font-size:17px;
+	font-weight:bolder;
+	color:#000000;
+	text-decoration:none;
+	direction:rtl;
+	margin-top:36px;
+}
+
+.Lead{
+	line-height:18px;
+	font-family:"Tahoma";
+	font-size:13px;
+	font-weight:light;
+	color:#FFFFFF;
+	text-decoration:none;
+	direction:rtl;
+	margin-top:5px;
+	
+}
+
+.footer{
+	font-family:"Tahoma";
+	font-size:12px;
+	font-weight:light;
+	color:#444444;
+	text-decoration:none;
+	direction:rtl;
+	margin-top:8px;
+	}

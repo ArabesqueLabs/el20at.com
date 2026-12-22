@@ -1,0 +1,725 @@
+﻿body#bd {
+	/*background: url(/tm/missing.gif) #FFFFFF;*/
+	background:#EFEFEF;/*3F0430 url(/tm/missing.gif) no-repeat scroll top;*/
+	color:#000000;
+}
+
+a {
+	color:#000000;
+}
+
+a:hover, a:active, a:focus {
+	color: #5A463E;
+}
+
+.inputbox {
+	background: #FEFEFE;
+	border:0.5px solid #aaa;
+	color: #555555;
+}
+
+.button {
+	border: 1px solid #131D27;
+	background: url(/tm/missing.gif) repeat-x left center #131D27;
+}
+
+#ja-headerwrap {
+	/* background: url(/tm/missing.gif) no-repeat scroll center bottom; */
+}
+
+h1.logo a {
+	background: url(/tm/missing.gif) no-repeat center center;
+}
+
+#ja-pathway {
+	/*background: url(/tm/missing.gif) no-repeat center top;*/
+	color:#000000;
+	font-weight:bold;
+}
+
+#ja-pathway span {
+	padding: 0 10px 0 5px;
+	margin-right:27px;
+	margin-top:7px;
+	/*background: #131D27;*/
+}
+
+#ja-pathway a {
+	color:#000000;
+	font-weight:normal !important;
+}
+
+.img_caption img,
+.img-desc img {
+	background: #FFFFFF;
+	border: 1px solid #D9D9D9;
+}
+
+#ja-search .inputbox {
+	background: url(/tm/missing.gif);
+	border: 1px solid #9B866A;
+	color: #131D27;
+}
+
+#ja-current-content {
+	background:#EFEFEF none repeat scroll 0 0;
+	border:0 solid #F5D9C4;
+	margin-top:0;
+	padding-top:2px;
+	padding-left:9px;
+	}
+.article_content{
+	background:#FFFFFF url(/tm/missing.gif) no-repeat top right !important;
+	margin-left:4px !important;
+	padding-right:10px !important;
+	padding-bottom:10px !important;
+}
+div.moduletable h3,
+div.moduletable_default h3,
+div.moduletable_menu h3,
+div.moduletable_text h3,
+div.moduletable_blank h3,
+div.moduletable_hilite2 h3,
+div.moduletable_hilite1 h3 {
+	background-image:url(/tm/missing.gif) center left;
+	margin-top: 2px;
+/* 	margin-right: 12px;
+ */	margin-bottom:2px;
+	padding-right: 17px;
+	padding-top: 9px;
+/* 	background:#E73CA2 transparent url(/tm/missing.gif) no-repeat scroll center center;
+ */	color:#ffffff;
+	/* color: #727272; */
+	
+}
+
+div.moduletable,
+div.moduletable_default,
+div.moduletable_menu,
+div.moduletable_text,
+div.moduletable_blank,
+div.moduletable_hilite1,
+div.moduletable_hilite2 {
+	/*background: url(/tm/missing.gif);*/
+	/*background: #7F1254;*/
+}
+	div.moduletable {
+	background:#ffffff url(/tm/missing.gif) repeat-x top center;
+	padding-top:0;
+	margin-bottom : 10px !important;
+	}
+	
+/* 	div.moduletable_default{
+	background: red;
+	} */
+/* div.moduletable_menu{
+	background: yello;
+	}
+div.moduletable_text{
+	background: blue;
+	}
+div.moduletable_blank{
+	background: Cornsilk ;
+	}
+div.moduletable_hilite1{
+	background: green;
+	}
+div.moduletable_hilite2{
+	background: Wheat ;
+	} */
+
+div.hilite2 h3 {
+	background: url(/tm/missing.gif) no-repeat left bottom !important;
+	color: #727272;
+}
+
+div.hilite1 h3 {
+	background: url(/tm/missing.gif) no-repeat left bottom !important;
+	color: #5A463E;
+}
+
+div.moduletable_hilite2 {
+	background: url(/tm/missing.gif);
+	color: #727272;
+}
+
+div.moduletable_hilite2 a,
+div.moduletable_hilite2 ul.menu li a {
+	color: #727272;
+}
+
+div.moduletable_hilite2 a:hover,
+div.moduletable_hilite2 a:active,
+div.moduletable_hilite2 a:focus {
+	color: #FFFFFF;
+}
+
+div.moduletable_hilite2 ul.menu li {
+	background: url(/tm/missing.gif) repeat-x left bottom;
+}
+
+div.moduletable_hilite2 ul.menu li a {
+	background: url(/tm/missing.gif) no-repeat  0px 10px;
+	padding-left: 8px;
+}
+
+div.moduletable_hilite2 ul.menu li a:hover,
+div.moduletable_hilite2 ul.menu li a:active,
+div.moduletable_hilite2 ul.menu li a:focus {
+	background: url(/tm/missing.gif) no-repeat  0px 10px;
+}
+
+div.moduletable_hilite2 ul.menu li.active a {
+	color: #9B866A;
+}
+
+div.moduletable_hilite2 ul.menu li li a:hover,
+div.moduletable_hilite2 ul.menu li li a:active,
+div.moduletable_hilite2 ul.menu li li a:focus {
+	color: #9B866A !important;
+}
+
+div.moduletable_hilite1 {
+	background:#E73EA3 url(/tm/missing.gif);
+	color: #657281;
+}
+
+div.moduletable_hilite1 a,
+div.moduletable_hilite1 ul.menu li a {
+	color: #657281;
+}
+
+div.moduletable_hilite1 a:hover,
+div.moduletable_hilite1 a:active,
+div.moduletable_hilite1 a:focus {
+	color: #FFFFFF !important;
+}
+
+div.moduletable_hilite1 ul.menu li {
+	background: url(/tm/missing.gif) repeat-x left bottom;
+}
+
+div.moduletable_hilite1 ul.menu li a {
+	background: url(/tm/missing.gif) no-repeat 0px 10px;
+}
+
+div.moduletable_hilite1 ul.menu li a:hover,
+div.moduletable_hilite1 ul.menu li a:active,
+div.moduletable_hilite1 ul.menu li a:focus {
+	background: url(/tm/missing.gif) no-repeat 0px 10px;
+}
+
+div.moduletable_hilite1 ul.menu li.active a {
+	color: #FFFFFF;
+}
+
+div.moduletable_hilite1 ul.menu li li a {
+	color: #FFFFFF !important;
+}
+
+div.moduletable_hilite1 ul.menu li li a:hover,
+div.moduletable_hilite1 ul.menu li li a:active,
+div.moduletable_hilite1 ul.menu li li a:focus {
+	color: #FFFFFF !important;
+	text-decoration: none;
+}
+
+div.ja-innerdiv {
+	background: url(/tm/missing.gif) repeat-x bottom !important;
+}
+
+div.ja-innerdiv .img-border {
+	background: #FFFFFF;
+	border: 1px solid #D9D9D9;
+}
+
+#ja-botsl div.moduletable {
+	background: url(/tm/missing.gif);
+}
+
+#ja-subnav li {
+	background: url(/tm/missing.gif) repeat-x left bottom;
+}
+
+#ja-subnav a {
+	color: #555555;
+}
+
+#ja-subnav a:hover,
+#ja-subnav a:active,
+#ja-subnav a:focus {
+	color: #131D27;
+	background: url(/tm/missing.gif) no-repeat 0px 10px;
+}
+
+#ja-subnav li.active a {
+	color: #131D27;
+	background: url(/tm/missing.gif) no-repeat 0px 10px;
+}
+
+ul.menu li {
+	background: url(/tm/missing.gif) repeat-x left bottom;
+}
+
+ul.menu li a {
+	color: #555555;
+}
+
+ul.menu li a:hover,
+ul.menu li a:active,
+ul.menu li a:focus {
+background:transparent url(/tm/missing.gif) no-repeat fixed right 0 10px;
+	color: #131D27;
+}
+
+ul.menu li.active a {
+	color: #131D27;
+}
+
+#ja-footerwrap {
+/* 	background:#D5C6B3 url(/tm/missing.gif);
+	border-top: none;/*1px solid #9B866A;*/ 
+	
+	background:none;/*#FFFFFF url(/tm/missing.gif) repeat-x scroll center bottom;	border-top:medium none;*/
+	height:171px; /*ahmed elmalkey*/
+	margin:0 auto;
+	width:965px;
+}
+
+#ja-footer {
+	color: #131D27;
+}
+
+#ja-footer a {
+	color: #5A463E !important;
+}
+
+#ja-footer li a {
+	color: #5A463E !important;
+}
+
+#ja-footer li a:hover,
+#ja-footer li a:active,
+#ja-footer li a:focus {
+	color: #41332D !important;
+}
+
+/* Joomla Style */
+.article_separator, .article_seperator {
+	background: url(/tm/missing.gif) repeat-x center;
+}
+
+h1.componentheading_fp {
+	background: url(/tm/missing.gif) no-repeat left bottom;
+	color: #727272;
+}
+
+div.content-desc h2.contentheading_fp {
+	background: #131D27;
+	color: #FFFFFF;
+}
+
+.contentpaneopen_fp .createdate {
+	color: #131D27;
+}
+
+.contentpaneopen_fp .createdate span.month {
+	color: #131D27;
+}
+
+#ja-current-content table tbody tr td a{
+/*display:list-item;*/
+list-style:circle;
+margin:5px 40px 5px 20px;
+}
+h1.componentheading, .componentheading {
+	background:transparent url(/tm/missing.gif) no-repeat scroll center center;
+	border-bottom:0 solid #131D27;
+	color:#FFFFFF;
+	font-family:times New Roman !important;
+	font-size:18px;
+	height:25px;
+	padding-right:26px;
+	/*width:421px;*/
+	padding-bottom:0px;
+}
+
+h2.contentheading, .contentheading {
+	color: #131D27;
+}
+
+a.readon_fp:hover, a.readon_fp:focus, a.readon_fp:active,
+a.readon:hover, a.readon:focus, a.readon:active {
+	color: #131D27;
+	text-decoration: underline;
+}
+
+.modifydate {
+	color: #131D27;
+}
+
+ul.pagination {
+	border-top: 0px solid #131D27;
+	color: #131D27;
+}
+
+ul.pagination a {
+	background: #FFFFFF;
+	border: 1px solid #727272;
+	color: #131D27;
+}
+
+ul.pagination a:hover, ul.pagination a:active, ul.pagination a:focus {
+	border: 1px solid #727272;
+	color: #131D27;
+}
+
+.sectiontableheader {
+	/*background: #131D27;*/
+/* 	border: 1px solid #131D27;
+ */	color:#000000;
+	margin-bottom:10px;
+}
+
+.sectiontableheader a,
+.sectiontableheader a:hover,
+.sectiontableheader a:active,
+.sectiontableheader a:focus {
+	color: #FFFFFF;
+}
+
+tr.sectiontableentry0 td,
+tr.sectiontableentry1 td,
+tr.sectiontableentry2 td {
+	border-bottom: 1px solid #CCCCCC;
+}
+
+tr.sectiontableentry2 td {
+	background: #FFFFFF;
+}
+
+table.pollstableborder tr.sectiontableentry1 td {
+	background: #FFFFFF;
+}
+
+/* JA tab */
+.quartz .ja-tabs-title-top ul.ja-tabs-title li.hilite1 {
+	background: url(/tm/missing.gif);
+	color: #FFFFFF;
+}
+
+.quartz .ja-tabs-title-top ul.ja-tabs-title li.hilite2 {
+	background: url(/tm/missing.gif);
+	color: #657281;
+}
+
+.quartz .hilite1 {
+	background: url(/tm/missing.gif);
+	color: #FFFFFF;
+}
+
+.quartz .hilite2 {
+	background: url(/tm/missing.gif);
+	color: #657281;
+}
+`
+.hilite1 .img-border {
+	background: #41332D;
+	border: 1px solid #5A463E;
+}
+
+.hilite2 .img-border {
+background: #131D27;
+	border: 1px solid #1A2633;
+}
+
+/* JA Slideshow2 */
+.ja-slide-item img {
+	background: url(/tm/missing.gif);
+	border: 1px solid #E8DECA;
+	padding: 4px;
+}
+
+#ja-slideshow .ja-slide-thumbs-wrap {
+	background: #9B866A;
+}
+
+#ja-slideshow .ja-slide-thumb img {
+	background: #9B866A;
+	border: 1px solid #E8DECA;
+}
+
+.maskDesc a.readon {
+	color: #5A463E;
+	/*display:block;
+	height:299px;
+	position:fixed;
+	width:600px !important;*/
+}
+
+.maskDesc a.readon:hover, .maskDesc a.readon:active, .maskDesc a.readon:focus {
+	text-decoration: none;
+}
+
+#ja-botsl .ja-slide-buttons span {
+	background: #FFFFFF;
+	border: 1px solid #727272;
+	color: #131D27;
+}
+
+#ja-botsl .ja-slide-buttons span:hover {
+	border: 1px solid #131D27;
+	color: #131D27;
+}
+
+/* JA Highslide */
+.thumbwrapper a.highslide:hover img,
+.thumwrapper a.highslide:focus img,
+.thumbwrapper a.highslide:active img {
+	border: 1px solid #727272;
+}
+
+.highslide img {
+	background: #FFFFFF;
+	border: 1px solid #D9D9D9;
+}
+
+/* JA Bulletin */
+#ja-botsl div.moduletable ul.ja-bullettin li {
+	border-bottom: 1px solid #D9D9D9 !important;
+}
+
+ul.ja-bullettin span {
+	color: #131D27 !important;
+}
+
+/* Typography */
+pre, .code {
+	background: #FFFFFF;
+	border-left: 5px solid #131D27;
+}
+
+.highlight {
+	color: #131D27;
+	background: #FFFFFF;
+}
+
+ul.checklist li {
+	/*background: url(/tm/missing.gif) no-repeat 0 6px !important;*/
+	background: transparent url(/tm/missing.gif) no-repeat scroll right 6px !important;
+}
+
+ul.arrow li {
+	background: url(/tm/missing.gif) no-repeat 3px 7px;
+}
+
+div.bubble1 div {
+	background: url(/tm/missing.gif) no-repeat bottom right;
+}
+
+div.bubble1 div div {
+	background: url(/tm/missing.gif) no-repeat bottom left;
+}
+
+div.bubble1 div div div {
+	background: url(/tm/missing.gif) no-repeat top right;
+}
+
+div.bubble1 div div div div {
+	background: url(/tm/missing.gif) no-repeat top left;
+}
+
+div.bubble2 div {
+	background: url(/tm/missing.gif) no-repeat bottom right;
+}
+
+div.bubble2 div div {
+	background: url(/tm/missing.gif) no-repeat bottom left;
+}
+
+div.bubble2 div div div {
+	background: url(/tm/missing.gif) no-repeat top right;
+}
+
+div.bubble2 div div div div {
+	background: url(/tm/missing.gif) no-repeat top left;
+}
+
+div.bubble3 div {
+	background: url(/tm/missing.gif) no-repeat bottom right;
+}
+
+div.bubble3 div div {
+	background: url(/tm/missing.gif) no-repeat bottom left;
+}
+
+div.bubble3 div div div {
+	background: url(/tm/missing.gif) no-repeat top right;
+}
+
+div.bubble3 div div div div {
+	background: url(/tm/missing.gif) no-repeat top left;
+}
+
+div.bubble4 div {
+	background: url(/tm/missing.gif) no-repeat bottom right;
+}
+
+div.bubble4 div div {
+	background: url(/tm/missing.gif) no-repeat bottom left;
+}
+
+div.bubble4 div div div {
+	background: url(/tm/missing.gif) no-repeat top right;
+}
+
+div.bubble4 div div div div {
+	background: url(/tm/missing.gif) no-repeat top left;
+}
+
+p.stickynote {
+	background: url(/tm/missing.gif) no-repeat left top #FFFFFF;
+	border: 1px solid #CCCCCC;
+}
+
+p.download {
+	background: url(/tm/missing.gif) no-repeat left top #FFFFFF;
+	border: 1px solid #CCCCCC;
+}
+
+blockquote span.open {
+	background: url(/tm/missing.gif) no-repeat left top;
+}
+
+blockquote span.close {
+	background: url(/tm/missing.gif) no-repeat bottom right;
+}
+
+.bignumber {
+	background: url(/tm/missing.gif) no-repeat top left;
+	color: #FFFFFF;
+}
+
+.dropcap {
+	color: #131D27;
+}
+
+.legend-title {
+	background: url(/tm/missing.gif);
+	color: #131D27;
+}
+
+.legend {
+	border: 1px solid #CCCCCC;
+}
+
+/* Split menu */
+#ja-splitmenu a {
+	color: #727272;
+}
+
+#ja-splitmenu a:hover,
+#ja-splitmenu a:active,
+#ja-splitmenu a:focus {
+	background: url(/tm/missing.gif) repeat-x left top;
+	color: #FFFFFF;
+}
+
+#ja-splitmenu li.active a,
+#ja-splitmenu li.active a:hover,
+#ja-splitmenu li.active a:active,
+#ja-splitmenu li.active a:focus {
+	background: url(/tm/missing.gif) repeat-x left top;
+	color: #FFFFFF;
+}
+
+/* CSS Menu */
+#ja-cssmenu li a {
+	color: #727272;
+}
+
+#ja-cssmenu li a:hover,
+#ja-cssmenu li a:active,
+#ja-cssmenu li a:focus {
+	background: url(/tm/missing.gif) repeat-x left top;
+	color: #FFFFFF;
+}
+
+#ja-cssmenu li:hover a,
+#ja-cssmenu li.sfhover a,
+#ja-cssmenu li.havechildsfhover a,
+#ja-cssmenu li.havechild-activesfhover a {
+	background: url(/tm/missing.gif) repeat-x left top;
+	color: #FFFFFF;
+}
+
+#ja-cssmenu li a.active,
+#ja-cssmenu li a.active:hover,
+#ja-cssmenu li a.active:active,
+#ja-cssmenu li a.active:focus {
+	background: url(/tm/missing.gif) repeat-x left top;
+	color: #FFFFFF;
+}
+
+#ja-cssmenu li ul {
+	border: 1px solid #CCCCCC;
+	background: url(/tm/missing.gif);
+}
+
+#ja-cssmenu li ul ul {
+	border: 1px solid #CCCCCC;
+}
+
+#ja-cssmenu li ul li {
+	border-bottom: 1px solid #CCCCCC;
+}
+
+#ja-cssmenu li ul a {
+	color: #333333 !important;
+}
+
+#ja-cssmenu li ul a:hover,
+#ja-cssmenu li ul a:active,
+#ja-cssmenu li ul a:focus,
+#ja-cssmenu ul li:hover,
+#ja-cssmenu ul li.sfhover,
+#ja-cssmenu ul li.havesubchildsfhover,
+#ja-cssmenu ul li.havesubchild-activesfhover,
+#ja-cssmenu ul ul li:hover,
+#ja-cssmenu ul ul li.sfhover,
+#ja-cssmenu ul ul li.havesubchildsfhover,
+#ja-cssmenu ul ul li.havesubchild-activesfhover {
+	background: #333333;
+	color: #FFFFFF !important;
+}
+
+#ja-cssmenu ul li a.active {
+	color: #333333 !important;
+}
+
+#ja-cssmenu ul li a.active:hover,
+#ja-cssmenu ul li a.active:active,
+#ja-cssmenu ul li a.active:focus {
+	color: #FFFFFF !important;
+}
+div._bb{
+background:none;
+}
+div.srhbox{
+	margin-top:10px;
+}
+.button .moduletableearchIcon .srhbox{
+margin-top:-1px;
+padding-bottom:0;
+padding-top:0;
+}
+.srhbox input.button{
+background:none;
+border:none;
+margin-top:-2px;
+padding-left:0;
+padding-right:0;
+}
+div.flow{
+text-align:center;
+}

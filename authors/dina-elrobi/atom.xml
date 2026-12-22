@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ar">
     <title>أرشيف عشرينات - dina-elrobi</title>
-    <subtitle>أرشيف محتوى بوابة عشرينات (فبراير ٢٠٠٤ – مارس ٢٠١٠): ١٥٬٥٧٦ مقالًا استعدناها من أرشيف الإنترنت.</subtitle>
+    <subtitle>أرشيف محتوى بوابة عشرينات (فبراير ٢٠٠٤ – مارس ٢٠١٠): ١٥٬٥٨٣ مقالًا استعدناها من أرشيف الإنترنت.</subtitle>
     <link rel="self" type="application/atom+xml" href="https://el20at.com/authors/dina-elrobi/atom.xml"/>
     <link rel="alternate" type="text/html" href="https://el20at.com"/>
     <generator uri="https://www.getzola.org/">Zola</generator>
@@ -78,7 +78,10 @@
         <link rel="alternate" type="text/html" href="https://el20at.com/articles/worldcup2006-48/"/>
         <id>https://el20at.com/articles/worldcup2006-48/</id>
         
-        <content type="html" xml:base="https://el20at.com/articles/worldcup2006-48/">&lt;p&gt;فيما تعتبر أضعف مباريات المونديال حتى الآن، حقق منتخب كوريا الجنوبية فوزاً ثميناً على منتخب توجو، في لقاء متوسط المستوى من جانب الفريقين، شهده ملعب فرانكفورت تحت قيادة الحكم الإنجليزي جراهام بول، في مواجهة آسيوية أفريقية من العيار الخفيف.&lt;/p&gt;
+        <content type="html" xml:base="https://el20at.com/articles/worldcup2006-48/">&lt;figure class=&quot;zt-figure&quot;&gt;
+  &lt;img src=&quot;https://media.el20at.com/media/admins.20at.com/worldkoop/korea_wins.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot; decoding=&quot;async&quot;&gt;
+&lt;/figure&gt;
+&lt;p&gt;فيما تعتبر أضعف مباريات المونديال حتى الآن، حقق منتخب كوريا الجنوبية فوزاً ثميناً على منتخب توجو، في لقاء متوسط المستوى من جانب الفريقين، شهده ملعب فرانكفورت تحت قيادة الحكم الإنجليزي جراهام بول، في مواجهة آسيوية أفريقية من العيار الخفيف.&lt;/p&gt;
 &lt;p&gt;وتبقى الإثارة الوحيدة في المباراة، هي تمكن منتخب كوريا الجنوبية من تحويل تأخره بهدف في الشوط الأول إلى انتصار في الشوط الثاني.&lt;/p&gt;
 &lt;p&gt;قدمت توجو عرضاً قوياً في الشوط الأول، وتمكن لاعبوها من فرض إيقاعهم خلال ذلك الشوط بفضل تفوقهم الجسماني على الكوريين ومهاراتهم العالية، لكن في النهاية تخسر توجو، مثل سابقيها ... المنتخب الإيفواري وغانا وأنجولا..!&lt;/p&gt;
 &lt;p&gt;وقد شهدت المباراة وجود المدرب الألماني أوتو فيستر على دكة احتياط التوجوليين، بعد المشاكل التي أثيرت بخصوص مستحقات اللاعبين وإعلانه انسحابه من تدريب توجو.&lt;/p&gt;
