@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ar">
     <title>أرشيف عشرينات - yasmin-abdel-elshkor</title>
-    <subtitle>أرشيف محتوى بوابة عشرينات (فبراير ٢٠٠٤ – مارس ٢٠١٠): ١٥٬٥٧٦ مقالًا استعدناها من أرشيف الإنترنت.</subtitle>
+    <subtitle>أرشيف محتوى بوابة عشرينات (فبراير ٢٠٠٤ – مارس ٢٠١٠): ١٥٬٥٨٣ مقالًا استعدناها من أرشيف الإنترنت.</subtitle>
     <link rel="self" type="application/atom+xml" href="https://el20at.com/authors/yasmin-abdel-elshkor/atom.xml"/>
     <link rel="alternate" type="text/html" href="https://el20at.com"/>
     <generator uri="https://www.getzola.org/">Zola</generator>
@@ -25,19 +25,19 @@
 &lt;p&gt;&lt;u&gt;ياسمين عبد الشكور – عشرينات – 11/8/2004&lt;/u&gt;&lt;/p&gt;
 &lt;p&gt;سائق التاكسي من أحب &quot;الكركترات&quot; التي قد تشاهدها في أي مدنية فهو العالم السري، وهو الخبرة، وهو الجدع الذي سيعطيك خريطة البلد في حكاية أو اثنين.. يتجول في بيته الصفيح في كل المدن يجوب أركانها الأربعة..&lt;/p&gt;
 &lt;p&gt;هذا البيت هو سيارته التي تأخذ أشكال وألوان حسب &quot;مزاج&quot; سائق التاكسي وحسب رغبة إدارة المرور في بلاد الله خلق الله.. هنا في عشرينات سنصحبك في جولة مصورة مع سيارات التاكسي حول العالم.. فإن – صادف – وذهبت إلى بلد من هذه البلدان لا تشعر بغربة.. وكأنك في بيتك تمام!!......... تااااااااااااااااكسي.. تااااااااااااااااكسي..!&lt;/p&gt;
-&lt;p class=&quot;ar-caption-lost&quot;&gt;&lt;span style=&quot;color:#A5004B&quot;&gt;أفغانستان&lt;/span&gt;&lt;/p&gt;
-&lt;p class=&quot;ar-caption-lost&quot;&gt;&lt;span style=&quot;color:#A5004B&quot;&gt;الهند&lt;/span&gt;&lt;/p&gt;
-&lt;p class=&quot;ar-caption-lost&quot;&gt;&lt;span style=&quot;color:#A5004B&quot;&gt;تايلاند&lt;/span&gt;&lt;/p&gt;
-&lt;p class=&quot;ar-caption-lost&quot;&gt;&lt;span style=&quot;color:#A5004B&quot;&gt;سويسرا&lt;/span&gt;&lt;/p&gt;
-&lt;p class=&quot;ar-caption-lost&quot;&gt;&lt;span style=&quot;color:#A5004B&quot;&gt;نيوزلاندا&lt;/span&gt;&lt;/p&gt;
-&lt;p class=&quot;ar-caption-lost&quot;&gt;&lt;span style=&quot;color:#A5004B&quot;&gt;موريتانيا&lt;/span&gt;&lt;/p&gt;
-&lt;p class=&quot;ar-caption-lost&quot;&gt;&lt;span style=&quot;color:#A5004B&quot;&gt;ألمانيا&lt;/span&gt;&lt;/p&gt;
-&lt;p class=&quot;ar-caption-lost&quot;&gt;&lt;span style=&quot;color:#A5004B&quot;&gt;غزة&lt;/span&gt;&lt;/p&gt;
-&lt;p class=&quot;ar-caption-lost&quot;&gt;&lt;span style=&quot;color:#A5004B&quot;&gt;العراق&lt;/span&gt;&lt;/p&gt;
-&lt;p class=&quot;ar-caption-lost&quot;&gt;&lt;span style=&quot;color:#A5004B&quot;&gt;الصين&lt;/span&gt;&lt;/p&gt;
-&lt;p class=&quot;ar-caption-lost&quot;&gt;&lt;span style=&quot;color:#A5004B&quot;&gt;اليابان&lt;/span&gt;&lt;/p&gt;
-&lt;p class=&quot;ar-caption-lost&quot;&gt;&lt;span style=&quot;color:#A5004B&quot;&gt;بيرو&lt;/span&gt;&lt;/p&gt;
-&lt;p class=&quot;ar-caption-lost&quot;&gt;&lt;span style=&quot;color:#A5004B&quot;&gt;بتشبه عليه؟!&lt;/span&gt;&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/images/articles/taxi-afganistan.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;figcaption&gt;&lt;span style=&quot;color:#A5004B&quot;&gt;أفغانستان&lt;/span&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/images/articles/taxi-india.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;figcaption&gt;&lt;span style=&quot;color:#A5004B&quot;&gt;الهند&lt;/span&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/images/articles/taxi-tahiland.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;figcaption&gt;&lt;span style=&quot;color:#A5004B&quot;&gt;تايلاند&lt;/span&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/images/articles/taxi-switzerland.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;figcaption&gt;&lt;span style=&quot;color:#A5004B&quot;&gt;سويسرا&lt;/span&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/images/articles/taxi-new-zeland.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;figcaption&gt;&lt;span style=&quot;color:#A5004B&quot;&gt;نيوزلاندا&lt;/span&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/images/articles/taxi-mauritania.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;figcaption&gt;&lt;span style=&quot;color:#A5004B&quot;&gt;موريتانيا&lt;/span&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/images/articles/taxi-germany.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;figcaption&gt;&lt;span style=&quot;color:#A5004B&quot;&gt;ألمانيا&lt;/span&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/images/articles/taxi-gaza.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;figcaption&gt;&lt;span style=&quot;color:#A5004B&quot;&gt;غزة&lt;/span&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/images/articles/taxi-iraq.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;figcaption&gt;&lt;span style=&quot;color:#A5004B&quot;&gt;العراق&lt;/span&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/images/articles/taxi-china.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;figcaption&gt;&lt;span style=&quot;color:#A5004B&quot;&gt;الصين&lt;/span&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/images/articles/taxi-yapan.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;figcaption&gt;&lt;span style=&quot;color:#A5004B&quot;&gt;اليابان&lt;/span&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/images/articles/taxi-pero.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;figcaption&gt;&lt;span style=&quot;color:#A5004B&quot;&gt;بيرو&lt;/span&gt;&lt;/figcaption&gt;&lt;/figure&gt;
+&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/images/articles/taxi-egypt.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;figcaption&gt;&lt;span style=&quot;color:#A5004B&quot;&gt;بتشبه عليه؟!&lt;/span&gt;&lt;/figcaption&gt;&lt;/figure&gt;
 </content>
         
     </entry>
@@ -58,6 +58,7 @@
         <content type="html" xml:base="https://el20at.com/articles/a264/">&lt;p&gt;العمل في فريق من الممكن إن يكون شيء رائع، و لكن في بعض الأحيان قد يتحول إلى عمل محبط و في غاية الصعوبة هذا إذا فقدت وسائل الاتصال الجيد بين أعضاء هذا الفريق، فبفقدها ستشعر إنك تقف وحيدا في منتصف طريق مظلم.. تمشي فيه لأول مرة!!&lt;/p&gt;
 &lt;p&gt;&lt;u&gt;ياسمين عبد الشكور – عشرينات – 24/4/2004&lt;/u&gt;&lt;/p&gt;
 &lt;p&gt;العمل في فريق من الممكن أن يكون شيء رائع، و لكن في بعض الأحيان قد يتحول إلى عمل محبط وفي غاية الصعوبة هذا إذا فقدت وسائل الاتصال الجيد بين أعضاء هذا الفريق، فبفقدها ستشعر إنك تقف وحيدا في منتصف طريق مظلم.. تمشي فيه لأول مرة!!&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/images/articles/united.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
 &lt;p&gt;ولنساعدك كي لا تتعرض لمثل هذا الموقف أثناء عملك في فريق فقد قمنا بتحديد عدة طرق لتفادي بعض الأخطاء الشائعة ، بالإضافة إلى بعض النصائح التي ستكون مفيدة بالنسبة لك كعضو في فريق عمل.&lt;/p&gt;
 &lt;p&gt;1 – تواصل..تواصل.. تواصل&lt;/p&gt;
 &lt;p&gt;لو صادفتك مشكلة مع احد أعضاء فريقك لا تصمت أو تحاول علاجها وحدك، تقدم وتحدث معه مباشرة، فكتم المشاعر السلبية تجاة أي أحد من أعضاء الفريق ستجعلك راغب في الانفراد و العزلة بعديا عن بقية أفراد الفريق،بالطبع سيكون من الافضل التخلص من هذة المشاعر بأخراجها و سيعود ذلك بالفائدة على باقى الفريق على المدى الأبعد.&lt;/p&gt;

@@ -1,0 +1,60 @@
+.footerNote {
+	font-family: Tahoma;
+	font-size: 9px;
+	color: #FFFFFF;
+}
+.MainTitle {
+	font-family: "Arabic Transparent";
+	font-size: 24px;
+	font-weight: bold;
+	color: #000000;
+	text-decoration: none;
+}
+.subTitle {
+
+	font-family: "Arabic Transparent";
+	font-size: 18px;
+	font-weight: bold;
+	color: #050505;
+	text-decoration: none;
+}
+.leed {
+
+	font-family: Tahoma;
+	font-size: 11px;
+	color: #000000;
+}
+.sideTitle {
+
+
+	font-family: "Arabic Transparent";
+	font-size: 14px;
+	font-weight: bold;
+	color: #050505;
+	text-decoration: none;
+}
+.grayBorder {
+	border: 1px solid #AFAFAF;
+}
+a:link {
+	color: 5C2D2D;
+	text-decoration: none;
+}
+a:visited {
+	color: 5C2D2D;
+	text-decoration: none;
+}
+a:hover {
+
+	color: #CC3300;
+	text-decoration: underline;
+}
+a:active {
+
+	color: 5C2D2D;
+	text-decoration: none;
+}
+.lightBorder {
+
+	border: 1px solid #CECECE;
+}

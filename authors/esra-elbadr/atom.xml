@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ar">
     <title>أرشيف عشرينات - esra-elbadr</title>
-    <subtitle>أرشيف محتوى بوابة عشرينات (فبراير ٢٠٠٤ – مارس ٢٠١٠): ١٥٬٥٧٦ مقالًا استعدناها من أرشيف الإنترنت.</subtitle>
+    <subtitle>أرشيف محتوى بوابة عشرينات (فبراير ٢٠٠٤ – مارس ٢٠١٠): ١٥٬٥٨٣ مقالًا استعدناها من أرشيف الإنترنت.</subtitle>
     <link rel="self" type="application/atom+xml" href="https://el20at.com/authors/esra-elbadr/atom.xml"/>
     <link rel="alternate" type="text/html" href="https://el20at.com"/>
     <generator uri="https://www.getzola.org/">Zola</generator>
@@ -84,6 +84,7 @@
         <id>https://el20at.com/articles/20at-lifestyle-9950/</id>
         
         <content type="html" xml:base="https://el20at.com/articles/20at-lifestyle-9950/">&lt;p&gt;كثيرة هي العوائل العراقية التي غادرت بلدها ولم تتمكن من إدخال أولادها المدارس&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/currentarticleassets/shool.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
 &lt;p&gt;بنان عمران، طفلة عراقية عمرها سبع سنوات، أخذت الملابس وحقيبة المدرسة التي حصلت عليهم من المفوضية العليا لشؤون اللاجئين بسوريا، وقامت بحضنهم وجعلتهم بقربها على سرير النوم، وهي بفارغ الصبر تنتظر قدوم العام الدراسي الجديد لكي تحمل الحقيبة المرسوم عليها صورة (لولو كاتي)، وذلك بعد أن كانت على مقربة من عدم دخول المدرسة بسبب ظروف عائلتها..&lt;/p&gt;
 &lt;p&gt;كثيرة هي العوائل العراقية المتواجدة بسوريا والتي غادرت العراق ولم تتمكن من إدخال أولادها إلى المدارس؛ بسبب وضع التهجير والوضع المادي الذي تعانيه أغلب هذه العوائل.&lt;/p&gt;
 &lt;p&gt;والمعروف والملموس شغف أبناء الرافدين في إكمال تحصيلهم الدراسي ولكن الكثير منهم تسرب من المدارس ليعمل بأجور قليلة لكي يساعد عائلته في مواكبة الحياة، وبسبب أن الالتحاق بالمدارس يكلفهم الكثير خصوصا إذا كانت العائلة بها أكثر من ابن وبنت في المدارس.&lt;/p&gt;
@@ -144,6 +145,7 @@
         <id>https://el20at.com/articles/20at-lifestyle-9389/</id>
         
         <content type="html" xml:base="https://el20at.com/articles/20at-lifestyle-9389/">&lt;p&gt;قرروا عدم الاستسلام لظروف الغربة التي فرضها عليهم الاحتلال&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/currentarticleassets/koliya.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
 &lt;p&gt;حصلوا بجدارة على درجة الماجستير في الطموح .. إنهم مجموعة من الشباب العراقي قرروا عدم الاستسلام لظروف الغربة التي فرضها عليهم الاحتلال الأمريكي.&lt;/p&gt;
 &lt;p&gt;العديد من الشباب العراقي المتواجد في سوريا قرروا أن لا يضحوا بحلم استكمال دراستهم العليا رغم العقبات المادية وظروف عدم الاستقرار.&lt;/p&gt;
 &lt;p&gt;رائد القيسي (بكالوريوس علوم سياسية) واحد من هؤلاء يقول:&quot;كنت من الأوائل على جامعة بغداد ولكن ظروفنا في العراق لم تمكنني من إكمال دراستي العليا، ولما جئت إلى سوريا وحاولت أن أكمل دراستي هنا فوجدت أن تكاليف دراسة الماجستير تصل إلى خمسة ألاف دولار&quot;.&lt;/p&gt;
@@ -229,7 +231,8 @@
         <link rel="alternate" type="text/html" href="https://el20at.com/articles/20at-arts-8418/"/>
         <id>https://el20at.com/articles/20at-arts-8418/</id>
         
-        <content type="html" xml:base="https://el20at.com/articles/20at-arts-8418/">&lt;p&gt;عندما تحط قدمك أرض الشام فأول ما يقال لك وينصحونك بزيارته هو &quot;المسجد الأموي&quot;.. وعندما تستجيب لهم وتسير باتجاه المسجد لابد أن يصل إلى مسامعك الآذان الجماعي المنبعث من مآذنه..&lt;/p&gt;
+        <content type="html" xml:base="https://el20at.com/articles/20at-arts-8418/">&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/currentarticleassets/images/2fdf.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+&lt;p&gt;عندما تحط قدمك أرض الشام فأول ما يقال لك وينصحونك بزيارته هو &quot;المسجد الأموي&quot;.. وعندما تستجيب لهم وتسير باتجاه المسجد لابد أن يصل إلى مسامعك الآذان الجماعي المنبعث من مآذنه..&lt;/p&gt;
 &lt;p&gt;الآذان الجماعي أسلوب قديم متوارث من عهد بني أمية، وذلك لضخامة الجامع، مما يجعل الجالس في طرفه لا يسمع الآذان إن رفع في طرفه الآخر، فتقرر من زمن الأمويين أن يقام فيه آذان جماعي بأصوات عدد من المؤذنين المشهورين بعذوبة الصوت، فتنساب أصواتهم في اليوم خمس مرات، بالتكبير والتهليل، فتغمر القلوب بدفء الإيمان وبرد اليقين..&lt;/p&gt;
 &lt;h3&gt;ليس له مثيل&lt;/h3&gt;
 &lt;p&gt;تروي كتب التاريخ إن الوليد بن عبد الملك عندما أراد بناء الجامع الأموي؛ قال &quot;إني أريد أن أبني مسجداً لم يبنيه من مضى قبلي، ولا يبني من يأتي بعدي مثله&quot;.. لذا فقد استغرق بناؤه 10 سنوات، وكان ظهور هذا الجامع ثورة على البساطة والتقشف، ويشاع أن عمر بن عبد العزيز، لم يرض عن الإسراف والترف الذي بالجامع، ففكر بنزع بعض النفائس وردّها إلى بيت مال المسلمين.&lt;/p&gt;
@@ -242,6 +245,11 @@
 &lt;p&gt;سلمى الأغا، سيدة أعمال سورية، تقول: &quot;أي شخص يزور أرضنا الحبيبة الشام تكون أول زيارة له للمسجد الأموي، حيث يقوم الزائر بأداء الصلاة وأحيانا الاستماع إلى الدروس التي تقام هنا، وأيضا يلتقط الصور التذكارية في هذا المكان الرائع&quot;.&lt;/p&gt;
 &lt;p&gt;رقية محمد، من الصومال، ترى أن المكان يجعل الفرد يتأمل كثيرا بالهندسة الفائقة وروعة التصميم ونقشات الفسيفساء، ويفكر كيف أن اليد المسلمة كانت لها بصماتها الجميلة في ذلك الزمن.&lt;/p&gt;
 &lt;p&gt;فادي الحاج، مهندس سوري، يقول: &quot;التصميم الذي بني به المسجد يدل على الدقة وعلى التطور الذي بلغه المسلمون آنذاك، فلقد روعي في بناء الجامع ناحية الضغط الجوي بحيث لا تتمكن الحشرات أو العناكب من العيش فيه، ولذا تجد أن الزخارف بقيت تحتفظ بشكلها من ذلك الوقت وحتى يومنا الحالي&quot;.&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/currentarticleassets/images/3fdf.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/currentarticleassets/images/8fdf.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/currentarticleassets/images/7fdf.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/currentarticleassets/images/fdf4.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/currentarticleassets/images/5fdf.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
 </content>
         
     </entry>
@@ -350,7 +358,8 @@
         <link rel="alternate" type="text/html" href="https://el20at.com/articles/20at-arts-8310/"/>
         <id>https://el20at.com/articles/20at-arts-8310/</id>
         
-        <content type="html" xml:base="https://el20at.com/articles/20at-arts-8310/">&lt;p&gt;فرحة عامرة وكبيرة تسود العاصمة السورية دمشق.. عاصمة الثقافة العربية 2008.. فقد جمعت بين أحضانها أبناء العرب لكي يعبروا عن التلاحم الفكري والأدبي ويشاركوا بمختلف الفعاليات والفنون، خاصة ممن هم في سن الشباب..&lt;/p&gt;
+        <content type="html" xml:base="https://el20at.com/articles/20at-arts-8310/">&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/currentarticleassets/images/dmsha.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+&lt;p&gt;فرحة عامرة وكبيرة تسود العاصمة السورية دمشق.. عاصمة الثقافة العربية 2008.. فقد جمعت بين أحضانها أبناء العرب لكي يعبروا عن التلاحم الفكري والأدبي ويشاركوا بمختلف الفعاليات والفنون، خاصة ممن هم في سن الشباب..&lt;/p&gt;
 &lt;p&gt;فمنذ بداية العام الحالي تجذب الاحتفالات والنشاطات الثقافية الخاصة بهذه المناسبة الشباب من أعمار متعددة، وأغلبهم يقبل على العروض المسرحية خاصة عرض الفنانة فيروز، والمنتديات الأدبية والفنية والتي شهدت عرض الفيلم السوري المصري (الآباء الصغار) للفنان دريد لحام وحنان ترك.&lt;/p&gt;
 &lt;p&gt;أما الحضور الأكبر فصب في صالح أوبريت (يسلم ترابك يا شام) الذي جمع بعض المطربين العرب مثل حسين الجسمي من الإمارات وميادة الحناوي من سوريا وعاصي الحلاني من لبنان وهاني شاكر من مصر.. حيث غنى الجميع عن تآلف القلوب العربية وحب الجولان المغتصبة.&lt;/p&gt;
 &lt;h3&gt;سعداء والفرحة تغمرنا&lt;/h3&gt;
@@ -408,7 +417,8 @@
         <link rel="alternate" type="text/html" href="https://el20at.com/articles/20at-arts-8212/"/>
         <id>https://el20at.com/articles/20at-arts-8212/</id>
         
-        <content type="html" xml:base="https://el20at.com/articles/20at-arts-8212/">&lt;p&gt;يعتبر ضريح القائد صلاح الدين الأيوبي من الأضرحة الإسلامية المهمة في دمشق، الذي يزوره تقريبا كل من تطأ قدمه أرض سوريا..&lt;/p&gt;
+        <content type="html" xml:base="https://el20at.com/articles/20at-arts-8212/">&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/currentarticleassets/images/sala1.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+&lt;p&gt;يعتبر ضريح القائد صلاح الدين الأيوبي من الأضرحة الإسلامية المهمة في دمشق، الذي يزوره تقريبا كل من تطأ قدمه أرض سوريا..&lt;/p&gt;
 &lt;p&gt;يقع الضريح قرب المدرسة العزيزية في حي الكلاسة شمالي &quot;الجامع الأموي&quot;..&lt;/p&gt;
 &lt;p&gt;تعلو الضريح قبة، وفوق الضريح تركيبة من خشب الجوز المزين بزخارف منحوتة نحتاً جميلاً، وفي أعلاه نقش آية الكرسي بالخط الكوفي ..&lt;/p&gt;
 &lt;h3&gt;شاهد صور من الضريح.&lt;/h3&gt;
@@ -465,6 +475,7 @@
         <id>https://el20at.com/articles/20at-lifestyle-7594/</id>
         
         <content type="html" xml:base="https://el20at.com/articles/20at-lifestyle-7594/">&lt;p&gt;رغم أني ولدت في الخليج ألا أني أخذت عادات أهلنا في الشام حيث تزوجت قبل عشر سنوات&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/admins.20at.com/aly/bride14.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
 &lt;p&gt;تستطيع المرأة السورية أن تحمل لقب جدة وهي في سن الـ30 بل قد تشاهد أحفاد أحفادها، ورغم أن الكثير من السوريات يعتبرن ذلك شيء جيد إلا أن زواج الفتاة في سن مبكر يحرمها من أشياء كثيرة على رأسها استكمال دراستها.&lt;/p&gt;
 &lt;p&gt;وتوارثت الأجيال عادة الزواج المبكر فهم يرون أنهم بذلك يحصنون الأبناء لكن كثير من الشباب كان لهم رأيا آخر فهذه ربا سلامة في السنة الثانية بمعهد للمحاسبة تقول: &quot;الفتاة السورية محكومة بتقاليد وعادات تفرض عليها الزواج في سن الخامسة عشر فما فوق والتي تصل إلى سن العشرين تقل فرصها في الحصول على شاب غير متزوج ولذلك نجد أن فرص السورية في إكمال دراستها صعبة إذ تنشغل بالزواج ومهامه والمسؤوليات الأخرى من ولادة وتربية للأبناء&quot;.&lt;/p&gt;
 &lt;p&gt;ويوضح رامي الحلاج (22 سنة خريج آداب فرنسي) الأسباب التي تجعل الشباب يفضلون الزواج من فتاة في الـ15 قائلا:&quot;اغلب الأمهات هنا بالشام ترغب بتزويج أبنائها من الفتيات الصغيرات كي تتطبع الزوجة بعادات أهل الزوج وتكون مطيعة ويرون أن الفتاة التي تكبر في العمر وتتكامل شخصيتها قد تتعامل مع زوجها الند بالند وتكثر المشاكل مع أمه&quot;.&lt;/p&gt;
@@ -555,6 +566,7 @@
         <id>https://el20at.com/articles/b1097/</id>
         
         <content type="html" xml:base="https://el20at.com/articles/b1097/">&lt;p&gt;يعلو بذلك صوت تلاوة القران فوق صوت الرصاص والقنابل.&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/images/articles/quraan-iraq-1.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
 &lt;p&gt;بغداد تحت القصف والاعتقال والقتل، هذا هو شريط الأخبار الذي لم يتغير منذ سقوط تلك المدينة الشامخة في أيدي المعتدين..&lt;/p&gt;
 &lt;p&gt;ولكن وسط ذلك الشريط الدموي يبرز إيمان هذه الأمة ليعلو فوق كل أزمة، فيعلو بذلك صوت تلاوة القران فوق صوت الرصاص والقنابل.&lt;/p&gt;
 &lt;p&gt;فرغم الظرف الذي يمر به العراق ورغم المصائب التي تتكالب عليه من كل حدب وصوب، إلا أن مازال الكثير من أبنائه يسعون إلى حفظ القران، وتلاوته وفهم تفسيره وتحفيظه لابناء سيحملون هذا الإرث الرباني إلى أن يشاء الله تعالى.&lt;/p&gt;

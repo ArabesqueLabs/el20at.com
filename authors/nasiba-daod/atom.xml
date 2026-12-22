@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ar">
     <title>أرشيف عشرينات - nasiba-daod</title>
-    <subtitle>أرشيف محتوى بوابة عشرينات (فبراير ٢٠٠٤ – مارس ٢٠١٠): ١٥٬٥٧٦ مقالًا استعدناها من أرشيف الإنترنت.</subtitle>
+    <subtitle>أرشيف محتوى بوابة عشرينات (فبراير ٢٠٠٤ – مارس ٢٠١٠): ١٥٬٥٨٣ مقالًا استعدناها من أرشيف الإنترنت.</subtitle>
     <link rel="self" type="application/atom+xml" href="https://el20at.com/authors/nasiba-daod/atom.xml"/>
     <link rel="alternate" type="text/html" href="https://el20at.com"/>
     <generator uri="https://www.getzola.org/">Zola</generator>
@@ -65,7 +65,8 @@
         <link rel="alternate" type="text/html" href="https://el20at.com/articles/b656/"/>
         <id>https://el20at.com/articles/b656/</id>
         
-        <content type="html" xml:base="https://el20at.com/articles/b656/">&lt;p&gt;يقبل مسلمو بالصين على إنشاء مواقع على الإنترنت للمساعدة في تعليم القرآن الكريم، وبيع المنتجات الإسلامية، وتسهيل نشر المعلومات عن الإسلام بين المسلمين خاصة، وبين أهل الصين بوجه عام.&lt;/p&gt;
+        <content type="html" xml:base="https://el20at.com/articles/b656/">&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/images/main/china-muslim-1.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+&lt;p&gt;يقبل مسلمو بالصين على إنشاء مواقع على الإنترنت للمساعدة في تعليم القرآن الكريم، وبيع المنتجات الإسلامية، وتسهيل نشر المعلومات عن الإسلام بين المسلمين خاصة، وبين أهل الصين بوجه عام.&lt;/p&gt;
 &lt;p&gt;وتضع معظم المواقع الصينية الإسلامية معلومات حول الإسلام كمضامين رئيسية لها، وتعتبر نشر تلك المعلومات وظيفتها الأساسية.&lt;/p&gt;
 &lt;p&gt;فعلى سبيل المثال ينشر موقع &quot;معهد اللغة العربية بمدينة كايوان الصينية&quot; معلومات كاملة عن الدين الإسلامي، تشمل نشأة الإسلام وتطوره، إضافة إلى كيفية أداء الصلوات، وقراءة القرآن الكريم، وغيرها من المعلومات المفيدة الأخرى.&lt;/p&gt;
 &lt;p&gt;وعلى الصفحة الرئيسية للموقع توجد ثماني فقرات، هي: ظهور الدين الإسلامي وتطوره وتوسعه، سور وآيات القرآن الكريم، انتشار المسلمين في العالم، الدين الإسلامي في الصين، المسلمون في الصين، المساجد العالمية والصينية المشهورة وكيفية أداء الصلاة والحج، أركان الإسلام الخمسة.&lt;/p&gt;

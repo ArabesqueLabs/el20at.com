@@ -1,0 +1,266 @@
+.ja-slidewrap {
+	margin: 0;
+	padding: 0;
+	position: relative;
+}
+
+.ja-slide-main-wrap {
+	position: relative;
+	overflow: hidden;
+}
+
+.ja-slide-main {
+	position: absolute;
+	z-index: 1;
+}
+
+.ja-slide-item {
+	display: block;
+	float: left;
+	position: relative;
+	overflow: hidden;
+	margin: 0;
+}
+
+.ja-slide-item img {
+	background: #000000;
+	border: 1px solid #1C1C1C;
+	padding: 4px;
+}
+
+.ja-slide-thumbs-wrap {
+	position: relative;
+	clear: both;
+	overflow: hidden;
+}
+
+.ja-slide-thumbs, .ja-slide-thumbs-mask, .ja-slide-thumbs-handles {
+	position: absolute;
+	top: 0;
+	margin: 0;
+	padding: 0;
+	width: 5000px;
+}
+
+.ja-slide-descs {
+	display: none;	
+}
+
+.ja-slide-thumb, .ja-slide-thumbs-handles span {
+	display: block;
+	margin: 0;
+	float: left;
+	cursor: pointer;
+}
+
+.ja-slide-thumbs-handles span {
+	background: none;
+}
+
+.ja-slide-thumbs-mask-left,
+.ja-slide-thumbs-mask-right,
+.ja-slide-thumbs-mask-center {
+	float: left;
+}
+
+.ja-slide-thumbs-mask-left, .ja-slide-thumbs-mask-right{
+	background: #000000;
+}
+
+.but_prev, .but_next {
+	background: #000000;
+	position: absolute;
+	top: 0;
+	z-index: 99;
+}
+
+.but_prev {
+	background: url(/tm/missing.gif) no-repeat right center;
+	left: 0;
+}
+.but_prev:hover, .but_next:hover {
+	cursor: pointer;
+}
+
+.but_next {
+	background: url(/tm/missing.gif) no-repeat left center;
+	right: 0;
+}
+.maskDesc {
+	display: block;
+	background: #000000;
+	position: absolute;
+	z-index: 100;
+	cursor: pointer;
+}
+
+.maskDesc .ja-slide-descja-slide-desc {
+	padding: 20px 40px;
+	color: #CCCCCC;
+	font-size: 150%;
+}
+
+.maskDesc .ja-slide-desc br {
+	display: none;
+}
+
+.maskDesc .ja-slide-desc h3 {
+	margin: 0;
+	margin: 0;
+	padding: 0;
+	font-family:Arabic Transparent !important;
+	font-size:20px !important;
+	margin-top:-4px;
+}
+
+.maskDesc a.readon {
+	background: url(/tm/missing.gif) no-repeat right 10px;
+	bottom: 10px;
+	color: #810C46;
+	display: block;
+	font-weight: bold;
+	font-size: 100%;
+	position: absolute;
+	padding: 3px 10px 3px 0;
+	right: 20px;
+}
+
+.maskDesc a.readon:hover, .maskDesc a.readon:active, .maskDesc a.readon:focus {
+	background: url(/tm/missing.gif) no-repeat right 10px;
+	color: #FFFFFF;
+}
+
+.ja-slide-buttons {
+	z-index: 900;
+}
+
+.ja-slide-buttons span {
+	background: #000000;
+	color: #FFFFFF;
+	display: block;
+	float: left;
+	margin-right: 5px;
+	padding: 2px 5px;
+	cursor: pointer;
+}
+
+/*JA Sideshow [ Topspotlight 1]*/
+#ja-slideshow .ja-slidewrap {
+	margin: 0;
+	padding: 0;
+	position: absolute;
+	border : 1px solid #aaa; /*Ahmed Elmalkey */
+}
+
+#ja-slideshow .ja-slide-mask {
+	background: #CCCCCC;
+	position: absolute;
+	right: 10px;
+	bottom: 10px;
+	height: 70px;
+	width: 210px;
+	z-index: 99;
+	display: none;
+}
+
+#ja-slideshow .ja-slide-thumbs-wrap {
+	background: #CCCCCC;
+	position: absolute;
+	bottom: 10px;
+	right: 10px;
+	z-index: 100;
+}
+
+#ja-slideshow .ja-slide-buttons {
+	display: block;
+	margin: 0;
+	padding: 0;
+	position: absolute;
+	bottom: 10px;
+	left: 10px;
+	z-index: 101;
+}
+
+#ja-slideshow .ja-slide-thumb img {
+	background: #CCCCCC;
+	border: 1px solid #FFFFFF;
+	margin: 4px;
+}
+
+#ja-slideshow .ja-slide-item img {
+	border:medium none;
+	height:295px;
+	padding:0;
+	width:625px;
+}
+
+#ja-slideshow .maskDesc {
+	background: none;
+}
+
+#ja-slideshow .maskDesc .ja-slide-desc {
+	color: #FFFFFF;
+	font-size: 100%;
+	padding: 20px 10px;
+	position: absolute;
+	top: 0;
+	right: -50px;
+	width: 280px;
+	background:#ffffff; /* ahmed elmalkey*/
+	opacity:0.7;
+	filter :alpha(opacity=70); /*ahmed elmalkey*/
+	height:14px; /*ahmed elmalkey*/
+}
+#ja-slideshow .maskDesc .ja-slide-desc:hover{
+	opacity:0.9; /*ahmed elmalkey */
+	filter :alpha(opacity=90); /*ahmed elmalkey*/
+}
+#ja-slideshow .maskDesc .ja-slide-desc h3 {
+	color: #000000; /*ahmed elmalkey*/
+	text-transform: uppercase;
+	font-size:12px; /* ahmed elmalkey */
+}
+#ja-slideshow .maskDesc .ja-slide-desc p {
+	color: #000000; /*ahmed elmalkey*/
+	
+	
+	
+}
+
+/* Choose style */
+#ja-botsl .ja-slide-buttons {
+	z-index: 900;
+	text-align: center;
+	margin-top: 5px;
+}
+
+#ja-botsl .ja-slide-buttons span {
+	background: #0E0E0E;
+	font-size: 10px;
+	text-transform: uppercase;
+	border: 1px solid #1C1C1C;
+	padding: 1px 2px;
+	float: none;
+	display: inline;
+}
+
+#ja-botsl .ja-slide-buttons span:hover {
+	border: 1px solid #373737;
+	color: #810C46;
+}
+
+#ja-botsl .ja-slide-desc {
+	color: #FFFFFF;
+	font-size: 100%;
+}
+
+#ja-botsl .ja-slide-desc h3 {
+	color: #FFFFFF;
+	background: none;
+	margin: 0;
+	padding: 0;
+}
+
+#ja-botsl .ja-slide-desc p {
+	font-weight: normal;
+}

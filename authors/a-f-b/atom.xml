@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ar">
     <title>أرشيف عشرينات - a-f-b</title>
-    <subtitle>أرشيف محتوى بوابة عشرينات (فبراير ٢٠٠٤ – مارس ٢٠١٠): ١٥٬٥٧٦ مقالًا استعدناها من أرشيف الإنترنت.</subtitle>
+    <subtitle>أرشيف محتوى بوابة عشرينات (فبراير ٢٠٠٤ – مارس ٢٠١٠): ١٥٬٥٨٣ مقالًا استعدناها من أرشيف الإنترنت.</subtitle>
     <link rel="self" type="application/atom+xml" href="https://el20at.com/authors/a-f-b/atom.xml"/>
     <link rel="alternate" type="text/html" href="https://el20at.com"/>
     <generator uri="https://www.getzola.org/">Zola</generator>
@@ -118,7 +118,7 @@
         <id>https://el20at.com/articles/20at-health-11569/</id>
         
         <content type="html" xml:base="https://el20at.com/articles/20at-health-11569/">&lt;p&gt;واتصالات دولية برسوم منخفضة للغاية تصل الى 2سنت للدقيقة..&lt;/p&gt;
-&lt;figure&gt;&lt;img src=&quot;/media/currentarticleassets/photo.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/currentarticleassets/photo.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
 &lt;p&gt;أطلقت المجموعة العملاقة للمعلوماتية جوجل الخميس الماضي خدمة تسمح بالحصول على رقم واحد للمنزل والمكتب الهواتف النقالة ويحول الرسائل الصوتية الى رسائل الكترونية.&lt;/p&gt;
 &lt;p&gt;ويسمح برنامج &quot;جوجل فويس&quot; بتحويل نص رسالة صوتية الى رسالة الكترونية او رسالة نصية (SMS) ونقل هذه الرسالة الى الهاتف النقال أو الكمبيوتر. لكن جوجل قالت عند اطلاق الخدمة من أن هذا النظام &quot;قد يعاني من أخطاء لأنه آلي بشكل كامل&quot;.&lt;/p&gt;
 &lt;p&gt;وتقدم هذه الخدمة اتصالات مجانية في جميع أنحاء الولايات المتحدة واتصالات دولية برسوم منخفضة للغاية تصل الى 2سنت للدقيقة الواحدة، ومع أنه من المتوقع أن تجذب هذه الخدمة عملاء شركات الهاتف التقليدية فهي تمثل تحديا أيضا لخدمة سكاي بي للاتصالات عبر الانترنت، والتي تقدم أسعاراً مماثلة ولديها بالفعل 400 مليون مستخدم مسجل.&lt;/p&gt;
@@ -375,6 +375,7 @@
         <id>https://el20at.com/articles/20at-latest-news-11347/</id>
         
         <content type="html" xml:base="https://el20at.com/articles/20at-latest-news-11347/">&lt;p&gt;الذي رشق بوش بحذائيه وهو ما قد يعرضه للسجن 15 عاما&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/currentarticleassets/zaidi.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
 &lt;p&gt;تبدأ اليوم الخميس محاكمة الصحفي منتظر الزيدي الذي رشق الرئيس الأمريكي جورج بوش بحذائيه أثناء زيارة بوش لبغداد قبل انتهاء ولايته، وتأتي المحاكمة بعد شهرين من الحادث الذي اكتسب الزيدي على أثره شهرة عالمية.&lt;/p&gt;
 &lt;p&gt;وسيمثل الزيدي الصحفي في فضائية البغدادية أمام المحكمة الجنائية المركزية في العراق التي تقع بالقرب من المنطقة الخضراء والمسؤولة عن المتهمين بقضايا إرهاب.&lt;/p&gt;
 &lt;p&gt;وبحسب القضاء العراقي فان الزيدي و هو من مواليد عام 1979، متهم بـ&quot;الاعتداء على رئيس دولة أجنبية، وقد يعاقب بالسجن 15 عاما&quot;.&lt;/p&gt;
@@ -549,7 +550,7 @@
         <id>https://el20at.com/articles/20at-ana-saudi-11181/</id>
         
         <content type="html" xml:base="https://el20at.com/articles/20at-ana-saudi-11181/">&lt;p&gt;اعترفت بالمسؤولية عن 28 عملية انتحارية وإعداد ثمانين إرهابية&lt;/p&gt;
-&lt;figure&gt;&lt;img src=&quot;/media/currentarticleassets/samira.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/currentarticleassets/samira.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
 &lt;p&gt;أعلن مسؤول أمني عراقي اعتقال امرأة لقبها &quot;أم المؤمنين&quot; تولت إعداد ما لا يقل عن ثمانين انتحارية نفذت 28 منهن عمليات أدت إلى سقوط المئات بين قتلى وجرحى.&lt;/p&gt;
 &lt;p&gt;وقال اللواء قاسم عطا المتحدث باسم عمليات بغداد في مؤتمر صحفي أمس الثلاثاء &quot;اعتقلنا المدعوة سميرة احمد جاسم الملقبة +أم المؤمنين+ ومهمتها إعداد الانتحاريات&quot; مشيرا إلى&quot;اعتقالها في 21 يناير الماضي في وكر إرهابي&quot; لم يحدد موقعه.&lt;/p&gt;
 &lt;p&gt;وأكد &quot;اعترافها بالمسؤولية عن 28 عملية انتحارية وإعداد ثمانين إرهابية&quot;.&lt;/p&gt;
@@ -617,7 +618,7 @@
         <id>https://el20at.com/articles/20at-ana-saudi-11135/</id>
         
         <content type="html" xml:base="https://el20at.com/articles/20at-ana-saudi-11135/">&lt;p&gt;ويقتل سنويا نحو 500 شخص في حوادث السير&lt;/p&gt;
-&lt;figure&gt;&lt;img src=&quot;/media/currentarticleassets/pari.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/currentarticleassets/pari.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
 &lt;p&gt;في شوارع بيروت تم توزيع أعضاء من الشرطة الفرنسية خلال الأيام الأخيرة جاءوا من باريس يدربون زملاءهم اللبنانيين على طريقة ضبط السير والتعامل مع السائقين اللبنانيين المعروفين بعدم احترامهم لقوانين السير وبالقيادة المتهورة.&lt;/p&gt;
 &lt;p&gt;وعند تقاطع طرق قرب المتحف الوطني في وسط بيروت وقف &quot;ادومينيك سزيمتشاك&quot; الضابط في شرطة الدائرة الثامنة في باريس يوجه السائقين بيده.&lt;/p&gt;
 &lt;p&gt;وقال مبتسما &quot;عناصر الشرطة في بيروت لديهم اشارات خاصة بهم: يؤشرون للسائقين وهم يقولون بصوت عال يلا يلا&quot;.&lt;/p&gt;
@@ -679,7 +680,7 @@
         <id>https://el20at.com/articles/20at-ana-saudi-10868/</id>
         
         <content type="html" xml:base="https://el20at.com/articles/20at-ana-saudi-10868/">&lt;p&gt;قد جمع خلال 11 ساعة في إطار برنامج للتلفزيون السعودي لجمع التبرعات&lt;/p&gt;
-&lt;figure&gt;&lt;img src=&quot;/media/currentarticleassets/tab.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/currentarticleassets/tab.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
 &lt;p&gt;أفاد مصدر رسمي أن مبلغ 32 مليون دولار قد جمع خلال 11 ساعة في إطار برنامج للتلفزيون السعودي لجمع التبرعات للفلسطينيين ضحايا الهجوم الإسرائيلي الدامي في قطاع غزة.&lt;/p&gt;
 &lt;p&gt;وذكرت وكالة الأنباء السعودية الرسمية أن العاهل السعودي الملك عبد الله بن عبد العزيز الذي يقف وراء حملة التبرعات هذه, تبرع بمبلغ 30 مليون ريال سعودي (ثمانية ملايين دولار) وولي العهد السعودي الأمير سلطان بن عبد العزيز بمبلغ 10 ملايين ريال (2.6 مليون دولار) في الحملة التي استمرت 11 ساعة من البث المباشر ونتج عنها جمع 119.1 مليون ريال (31.7 مليون دولار).&lt;/p&gt;
 &lt;p&gt;وأوضحت الوكالة أن &quot;حملة تلقي التبرعات العينية والنقدية من المواطنين والمقيمين تتواصل في جميع أنحاء المملكة&quot;.&lt;/p&gt;

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ar">
     <title>أرشيف عشرينات - elham-elmirghni</title>
-    <subtitle>أرشيف محتوى بوابة عشرينات (فبراير ٢٠٠٤ – مارس ٢٠١٠): ١٥٬٥٧٦ مقالًا استعدناها من أرشيف الإنترنت.</subtitle>
+    <subtitle>أرشيف محتوى بوابة عشرينات (فبراير ٢٠٠٤ – مارس ٢٠١٠): ١٥٬٥٨٣ مقالًا استعدناها من أرشيف الإنترنت.</subtitle>
     <link rel="self" type="application/atom+xml" href="https://el20at.com/authors/elham-elmirghni/atom.xml"/>
     <link rel="alternate" type="text/html" href="https://el20at.com"/>
     <generator uri="https://www.getzola.org/">Zola</generator>
@@ -22,6 +22,7 @@
         <id>https://el20at.com/articles/a387/</id>
         
         <content type="html" xml:base="https://el20at.com/articles/a387/">&lt;p&gt;ضخت الحكومة بعض &quot;السليكون&quot; في الجسد الديمقراطي المترهل ليبدوا أجمل وأكبر من حجمه الطبيعي على طريقة هيفاء ونانسى(!!) وبقيت قوى المعارضة برخصة مشتتة وغير فاعلة..&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/images/egypt_4.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
 &lt;p&gt;&lt;u&gt;إلهام الميرغني – عشرينات – 25/6/2004&lt;/u&gt;&lt;/p&gt;
 &lt;p&gt;يا بلاد رَمِتنا للأسى والموَات&lt;/p&gt;
 &lt;p&gt;ماعدش حتى للسكوت طعمُهُ&lt;/p&gt;
@@ -34,6 +35,7 @@
 &lt;p&gt;بلاد بلا سجن وبلا جلاد&lt;/p&gt;
 &lt;p&gt;بلاد بلا سادة وعبيد **&lt;/p&gt;
 &lt;p&gt;حصل النظام المصري على مباركة أمريكية لخطواته فيما يسمى بالإصلاح السياسي، وهو ما يؤكد أن الإصلاح الأمريكي لا يستهدف مصالح شعبنا بقدر ما يستهدف بقاء الأنظمة التابعة قابضة على مقدرات شعوبها، ومحافظة على المصالح الأمريكية..&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/images/articles/old.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
 &lt;p&gt;ولذلك التزم النظام بضخ بعض &quot;السليكون&quot; السياسي في الجسد الديمقراطي المترهل؛ ليبدوا أجمل وأكبر من حجمه الطبيعي على طريقة هيفاء ونانسى(!!) وبقيت قوى المعارضة برخصة هشة ومعزولة وعاجزة عن التأثير السياسي..&lt;/p&gt;
 &lt;p&gt;لكن حين نتأمل طريق الإصلاح السياسي نجد عدد من الخوازيق التي وضعها النظام الاستبدادي في وجه قوى التغيير الحقيقي ومنها:&lt;/p&gt;
 &lt;h3 class=&quot;center&quot;&gt;&lt;span style=&quot;color:#FF0000&quot;&gt;التغيير في الصندوق&lt;/span&gt;&lt;/h3&gt;
@@ -49,14 +51,14 @@
 &lt;p&gt;ولعل تأمل تجربة نقابة الفنانين في التسعينات ثم نقابة الصحفيين لخير دليل على الطريق المطلوب لتصحيح الأوضاع المقلوبة في النقابات المهنية.&lt;/p&gt;
 &lt;h3 class=&quot;center&quot;&gt;&lt;span style=&quot;color:#FF0000&quot;&gt;عدم احترام أحكام القضاء&lt;/span&gt;&lt;/h3&gt;
 &lt;p&gt;أصدر القضاء المصري عشرات الأحكام لصالح المصريين، بينما تصر الحكومة على عدم تنفيذ هذه الأحكام القضائية النهائية، ولعل تجارب النقابات المهنية والعمالية، وتجاهل الحكومة للأحكام النهائية لخير دليل على انسداد طريق التغيير عبر القضاء، وإهدار الأحكام، وهو الكفيل بزعزعة أي نظام حاكم، لولا ضعف المعارضة وتفتتها.&lt;/p&gt;
-&lt;p class=&quot;ar-caption-lost&quot;&gt;&lt;span style=&quot;color:#A5004B&quot;&gt;انتفاضة مارس 2003&lt;/span&gt;&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/images/articles/egypt_torture.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;figcaption&gt;&lt;span style=&quot;color:#A5004B&quot;&gt;انتفاضة مارس 2003&lt;/span&gt;&lt;/figcaption&gt;&lt;/figure&gt;
 &lt;h3 class=&quot;center&quot;&gt;&lt;span style=&quot;color:#FF0000&quot;&gt;العنف والتعذيب!&lt;/span&gt;&lt;/h3&gt;
 &lt;p&gt;يرى الأستاذ عادل عيد أن التعذيب ليس خطيئة نظام، بل هو سياسة حكم وأسلوب معتمد على كافة المستويات وجزء من البناء الفكري والسياسي للنظام الحاكم، ولو تأملنا التعذيب الذي يتم في أقسام الشرطة أو إطلاق النار على المتفرجين في مباراة كرة قدم كما حدث في أسوان سنعرف طبيعة ما نتعرض له.&lt;/p&gt;
 &lt;p&gt;أما سلخانات أمن الدولة، ووجود آلاف المعتقلين بدون محاكمة والتعذيب الهمجي للمعارضين لخير دليل على الطبيعة القاسية للذين يحكمون هذا الوطن.&lt;/p&gt;
 &lt;p&gt;إن استشهاد أكرم زهيري المعتقل على ذمة قضية الأخوان المسلمين لن يكون الأخير، طالما ظل التعذيب جزء من سياسات الحكم، وانتزاع الاعترافات بالتعذيب هو الأسلوب المتعارف عليه على جميع مستويات الأمن المصري، رغم إهدار القضاء لهذه الاعترافات.&lt;/p&gt;
 &lt;p&gt;إن الخوازيق القائمة على طريق الإصلاح السياسي تسد كل طرق التغيير الديمقراطي وتضع الجميع أمام طريق الخروج عن الشرعية وإغراق مصر في بحار جديدة من العنف..&lt;/p&gt;
 &lt;p&gt;فهل يهتدي النظام إلى مصالحه، أم يحتمي بالأمريكان؟! هل يزيل النظام الخوازيق التي تعوق طريق التغيير السياسي.. أم يتركها ويتحمل تبعات ذلك؟!&lt;/p&gt;
-&lt;p class=&quot;ar-caption-lost&quot;&gt;&lt;span style=&quot;color:#A5004B&quot;&gt;قانون الغاب&lt;/span&gt;&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/images/articles/egypt_2.gif&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;figcaption&gt;&lt;span style=&quot;color:#A5004B&quot;&gt;قانون الغاب&lt;/span&gt;&lt;/figcaption&gt;&lt;/figure&gt;
 &lt;p&gt;ألا يجعل ذلك المعارضة تفكر في وسائل لتوحدها وتفعيل دورها وتقوية نفوذها حتى تستطيع أن يكون لها دور حقيقي في الإصلاح المطلوب الذي لن يأتي منحة.. أم تنظر المعارضة &quot;منحة الريس&quot; لأنها تعاني من &quot;محنة&quot; ألف ريس داخل صفوفها.&lt;/p&gt;
 &lt;p&gt;** اقرأ أيضاً في عشرينات:&lt;/p&gt;
 &lt;p&gt;&lt;a href=&quot;/articles/component-content-article-1-archive-138/&quot;&gt;&lt;span style=&quot;color:#0000FF&quot;&gt; صفر صفر صفر.. تعيشي يا صفر!&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;

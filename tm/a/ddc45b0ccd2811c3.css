@@ -1,0 +1,65 @@
+.Redlink{
+	font-family:"Arabic Transparent";
+	font-size:19px;
+	font-weight:bolder;
+	color:#ff0000;
+	text-decoration:none;
+	direction:rtl;
+	margin-top:36px;
+	
+
+}
+
+.Redlink2{
+	font-family:"tahoma";
+	font-size:12px;
+	font-weight:bolder;
+	color:#000000;
+	text-decoration:none;
+	direction:rtl;
+	margin-top:15px;
+}
+.Lead2{
+	
+	font-family:"Tahoma";
+	font-size:13px;
+	font-weight:lighter;
+	color:#333333;
+	text-decoration:none;
+	direction:rtl;
+
+	
+}	
+
+.Blacklink{
+
+	font-family:Arabic Transparent;
+	font-size:17px;
+	font-weight:bolder;
+	color:#000000;
+	text-decoration:none;
+	direction:rtl;
+	margin-top:36px;
+}
+
+.Lead{
+	line-height:18px;
+	font-family:"Tahoma";
+	font-size:12px;
+	font-weight:light;
+	color:#333333;
+	text-decoration:none;
+	direction:rtl;
+	margin-top:5px;
+	
+}
+
+.footer{
+	font-family:"Tahoma";
+	font-size:11px;
+	font-weight:light;
+	color:#FFFFFF;
+	text-decoration:none;
+	direction:rtl;
+	margin-top:8px;
+	}

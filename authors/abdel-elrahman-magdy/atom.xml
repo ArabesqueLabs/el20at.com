@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ar">
     <title>أرشيف عشرينات - abdel-elrahman-magdy</title>
-    <subtitle>أرشيف محتوى بوابة عشرينات (فبراير ٢٠٠٤ – مارس ٢٠١٠): ١٥٬٥٧٦ مقالًا استعدناها من أرشيف الإنترنت.</subtitle>
+    <subtitle>أرشيف محتوى بوابة عشرينات (فبراير ٢٠٠٤ – مارس ٢٠١٠): ١٥٬٥٨٣ مقالًا استعدناها من أرشيف الإنترنت.</subtitle>
     <link rel="self" type="application/atom+xml" href="https://el20at.com/authors/abdel-elrahman-magdy/atom.xml"/>
     <link rel="alternate" type="text/html" href="https://el20at.com"/>
     <generator uri="https://www.getzola.org/">Zola</generator>
@@ -101,6 +101,7 @@
         <id>https://el20at.com/articles/b1095/</id>
         
         <content type="html" xml:base="https://el20at.com/articles/b1095/">&lt;p&gt;المواطن العربي دائماً ما يضع المواطن الهندي في ميدان عام ليطلق عليه النكات الساخرة، فكانت أي نكتة تضع الهندي في ثياب الغبي، دون أي تدقيق أو فحص لحقيقة ما يقال عن هذا الشعب الذي يعد من أذكى شعوب العالم.&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/images/articles/india-citizen.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
 &lt;p&gt;اثنان وقفا يتجادلان..&lt;/p&gt;
 &lt;p&gt;الأول: الخادم الهندي الذي يقوم على خدمتي غبي جدا&lt;/p&gt;
 &lt;p&gt;الثاني: لا الخادم الهندي الذي يخدمني أغبى منه كثير&lt;/p&gt;

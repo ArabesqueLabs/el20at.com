@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ar">
     <title>أرشيف عشرينات - mi-ibrahim</title>
-    <subtitle>أرشيف محتوى بوابة عشرينات (فبراير ٢٠٠٤ – مارس ٢٠١٠): ١٥٬٥٧٦ مقالًا استعدناها من أرشيف الإنترنت.</subtitle>
+    <subtitle>أرشيف محتوى بوابة عشرينات (فبراير ٢٠٠٤ – مارس ٢٠١٠): ١٥٬٥٨٣ مقالًا استعدناها من أرشيف الإنترنت.</subtitle>
     <link rel="self" type="application/atom+xml" href="https://el20at.com/authors/mi-ibrahim/atom.xml"/>
     <link rel="alternate" type="text/html" href="https://el20at.com"/>
     <generator uri="https://www.getzola.org/">Zola</generator>
@@ -22,6 +22,7 @@
         <id>https://el20at.com/articles/masr-33/</id>
         
         <content type="html" xml:base="https://el20at.com/articles/masr-33/">&lt;p&gt;تاكسي..انت سامعني&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/admins.20at.com/masr/taxi.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
 &lt;p&gt;- &quot;فاضي يا أسطى؟؟&lt;/p&gt;
 &lt;p&gt;- آه فاضي ..&lt;/p&gt;
 &lt;p&gt;- حيث كدة أنا بقى مش فاضي&quot; ..&lt;/p&gt;
@@ -58,6 +59,7 @@
         <id>https://el20at.com/articles/b532/</id>
         
         <content type="html" xml:base="https://el20at.com/articles/b532/">&lt;p&gt;برامج تليفزيون الواقع، هو الهوس السائد في هذا الزمان، إذن تعالوا لنستعرض كم البرامج التي تنهال فوق علينا؛ لكي ننبهر بما نظن أنهم نحن، ونقول: &quot;يا ليتنا كنا مكانهم&quot;!&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/images/main/realtv3.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
 &lt;p&gt;هل فكرت يوماً لماذا أصبحت مشاهد وأفلام الكوارث بكل أشكالها، محببة للمشاهدين؟!.. برغم كم الدمار الذي تلحقه؟!..&lt;/p&gt;
 &lt;p&gt;..هل لأنها طبيعية، لم تعالج بالحاسبات، ولم يتدخل في صنعها يد بشر؟!.. ربما هذا هو السبب..&lt;/p&gt;
 &lt;p&gt;واحتمال أيضاً لأن لحظة حلول الكوارث دائماً ما تنبئ عما يخفيه كل شخص؛ فهي تظهر معدنه الأصيل، وعفويته غير المعهودة!&lt;/p&gt;

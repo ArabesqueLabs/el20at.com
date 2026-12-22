@@ -35,6 +35,7 @@
 .ar-recording__title { color: var(--al-color-text); font-weight: 700; }
 .ar-recording__meta, .ar-poll__meta { color: var(--t9-color-text-faint); font-size: 0.85em; }
 .ar-recording__player { display: block; inline-size: 100%; max-inline-size: 34rem; margin-block-start: 10px; }
+.ar-recording__player--video { aspect-ratio: 4 / 3; max-block-size: 360px; background: #000; }
 .ar-recording__links { margin: 8px 0 0; font-size: 0.9em; }
 /* polls */
 .ar-poll__q { margin: 0 0 4px; color: var(--al-color-accent); font-size: 1.1em; font-weight: 700; }

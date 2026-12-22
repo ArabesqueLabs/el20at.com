@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ar">
     <title>أرشيف عشرينات - amr-elshobka</title>
-    <subtitle>أرشيف محتوى بوابة عشرينات (فبراير ٢٠٠٤ – مارس ٢٠١٠): ١٥٬٥٧٦ مقالًا استعدناها من أرشيف الإنترنت.</subtitle>
+    <subtitle>أرشيف محتوى بوابة عشرينات (فبراير ٢٠٠٤ – مارس ٢٠١٠): ١٥٬٥٨٣ مقالًا استعدناها من أرشيف الإنترنت.</subtitle>
     <link rel="self" type="application/atom+xml" href="https://el20at.com/authors/amr-elshobka/atom.xml"/>
     <link rel="alternate" type="text/html" href="https://el20at.com"/>
     <generator uri="https://www.getzola.org/">Zola</generator>
@@ -66,7 +66,7 @@
         <id>https://el20at.com/articles/masr-n19029/</id>
         
         <content type="html" xml:base="https://el20at.com/articles/masr-n19029/">&lt;p&gt;إن شعور المصريين بالمهانة الوطنية والقومية جاء عقب قيام إسرائيل بعدوانها على أهل غزة&lt;/p&gt;
-&lt;figure&gt;&lt;img src=&quot;/media/masr.20at.com/siteassets/images/takhateef/masryalyom.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/masr.20at.com/siteassets/images/takhateef/masryalyom.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
 &lt;p&gt;نكأت المجزرة الإسرائيلية التى حدثت فى قطاع غزة أمس الأول، جراحا فلسطينية وعربية غائرة، وأوضحت حجم الفشل العربى، والعجز الشعبى، وكيف هان العرب على أنفسهم فهانوا على العالم وأصبحت دماؤهم رخيصة وأوطانهم مستباحة، يتفرجون ببلادة على جرائم وحشية صارت جزءاً من العمل اليومى لألة الإرهاب الإسرائيلية.&lt;/p&gt;
 &lt;p&gt;وأهم من يتصور أن الدماء التى تسقط فى غزة هى فقط دماء المقاومين (مهما كانت أخطاء قادتهم وحساباتهم الخاطئة)، فدماء المتفرجين تسقط كل يوم تحت صخور جبل المقطم فى الدويقة وفى العبّارات والقطارات، وبالمبيدات الكيميائية، وكل من يتصور أن الفشل العربى راجع إلى كوننا لا نحارب إسرائيل واهم، لأننا رسبنا جميعا حين فشلنا فى معركة التنمية والديمقراطية، وفى أن نصبح قوة ردع لسياسات إسرائيل العدوانية، وجرائمها المتكررة.&lt;/p&gt;
 &lt;p&gt;لم يطالب أحد الحكومة المصرية، بإعلان الحرب على إسرائيل، ولا التدخل عسكريا للدفاع عن الشعب الفلسطينى الأعزل، إنما فقط بإظهار إنجازات «عصر السلام»، التى يفترض أن تكون فى صورة إصلاح سياسى واقتصادى، وفى وزن دولى وإقليمى قادر على التأثير فى المعادلة الدولية (بقدر)، خاصة فى الحليف الاستراتيجى الأمريكى، بصورة تساعد على وقف العدوان الإسرائيلى، مترجما قدرات مصر الداخلية على الساحة الدولية، والتى يفترض أن تكون فى أفضل حالاتها، نظراً لأننا نعيش مرحلة سلام منذ ما يقرب من ثلاثين عاما، وأننا لم ندخل فى مواجهة عسكرية منذ حرب ١٩٧٣.&lt;/p&gt;
@@ -106,7 +106,7 @@
         <link rel="alternate" type="text/html" href="https://el20at.com/articles/masr-egyptian-newspapers-10794/"/>
         <id>https://el20at.com/articles/masr-egyptian-newspapers-10794/</id>
         
-        <content type="html" xml:base="https://el20at.com/articles/masr-egyptian-newspapers-10794/">&lt;figure&gt;&lt;img src=&quot;/media/masr.20at.com/siteassets/images/takhateef/masryalyom.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+        <content type="html" xml:base="https://el20at.com/articles/masr-egyptian-newspapers-10794/">&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/masr.20at.com/siteassets/images/takhateef/masryalyom.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
 &lt;p&gt;تعثرت مشاريع الإصلاح الحكومية فى الاقتصاد، وفشلت فى ترجمة الدردشة حول الإصلاح السياسى إلى واقع معاش، كذلك فشلت الأحزاب السياسية بامتياز، وانتهت الحركات الاحتجاجية السياسية كحركة كفاية وأخواتها، وفشل الإخوان فى أن يتحولوا إلى تيار سياسى مدنى يؤمن بالديمقراطية والمواطنة، وظلوا سعداء لأنهم حافظوا على وحدة الجماعة التنظيمية حتى لو كان ذلك على حساب فشلهم فى أن يكونوا طرفا فى أى ترتيبات سياسية مقبلة، وتعثرت منظمات المجتمع المدنى وفشل المثقفون والكُتّاب فى أن يشكلوا تيارا متجانسا يسهم فى عملية الإصلاح السياسى، وتعايشنا جميعا مع «جمهورية الكلام» والرغى والفتاوى.&lt;/p&gt;
 &lt;p&gt;وتواكب مع هذه الصورة انهيارات أخرى فى التعليم والصحة والأمن، وباقى مؤسسات الدولة وأجهزتها السيادية، وإذا كنا قد فشلنا فى السياسة، فكان يمكن أن ننجح فى الاستثمار المهنى والعلمى، فنجد جامعة وطنية يتيمة ناجحة، أو مؤسسة عامة واحدة تعمل وفق معايير الحد الأدنى، أو صحيفة واحدة مثل «الشرق الأوسط» أو «الحياة» أو «الأهرام» منذ أربعين عاما.&lt;/p&gt;
 &lt;p&gt;والسؤال: إذا كان هذا هو طبيعة المشهد السياسى الحالى الذى تعثرت فيه الحكومة والمعارضة والحركات السياسية، فكيف سيكون عليه المستقبل؟&lt;/p&gt;
@@ -147,7 +147,7 @@
         <link rel="alternate" type="text/html" href="https://el20at.com/articles/masr-n18887/"/>
         <id>https://el20at.com/articles/masr-n18887/</id>
         
-        <content type="html" xml:base="https://el20at.com/articles/masr-n18887/">&lt;figure&gt;&lt;img src=&quot;/media/masr.20at.com/siteassets/images/takhateef/masryalyom.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+        <content type="html" xml:base="https://el20at.com/articles/masr-n18887/">&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/masr.20at.com/siteassets/images/takhateef/masryalyom.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
 &lt;p&gt;ما الذى جرى للمصريين؟ سؤال طرحه كثير من المثقفين، ويردده مواطنون فى كل مكان، ونسمعه من أهالينا وأصدقائنا بصورة يومية، حتى صار من الصعب أن نجد شعبا آخر ساخطا، ليس فقط على سياسات حكومته، إنما أيضا على مجتمعه وسلوكيات شعبه.&lt;/p&gt;
 &lt;p&gt;والمؤكد أن المجتمع المصرى عرف تحولات عميقة أفقدته جانباً كبيراً من قدرته على التفكير السوى حتى لا نقول العقلانى، وغاص فى دائرة جهنمية من الخزعبلات وتوافه الأمور جعلته غير قادر حتى على أن يساعد نفسه من أجل الخروج من أزماته الاقتصادية والسياسية الخانقة، بقدر ما ساهم بسلبيته واستسلامه للأمر الواقع فى تفاقمها.&lt;/p&gt;
 &lt;p&gt;والحقيقة أن الكارثة التى أصابت مصر ليست فقط كارثة سياسية، إنما بالأساس مجتمعية، فالخلل لا يعود إلى أن للحكم توجهات يمينية، والبديل فى سياسات اشتراكية، أو أنه حكم علمانى، والشعب يرى أن الإسلام هو الحل، إنما الكارثة فى غياب التوجه السياسى والكفاءة الإدارية معا، بصورة أثرت على نسيج المجتمع المصرى وقدرته على الفعل العاقل ولا نقول العقلانى.&lt;/p&gt;
@@ -192,7 +192,7 @@
         <link rel="alternate" type="text/html" href="https://el20at.com/articles/masr-n17628/"/>
         <id>https://el20at.com/articles/masr-n17628/</id>
         
-        <content type="html" xml:base="https://el20at.com/articles/masr-n17628/">&lt;figure&gt;&lt;img src=&quot;/media/masr.20at.com/siteassets/images/takhateef/masryalyom.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+        <content type="html" xml:base="https://el20at.com/articles/masr-n17628/">&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/masr.20at.com/siteassets/images/takhateef/masryalyom.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
 &lt;p&gt;حين يقترب عدد ضحايا حادث الدويقة من مائة مواطن، وحين تشير بعض التقارير إلي وجود مئات آخرين تحت الأنقاض، نصبح أمام كارثة لا حادثة، تضاف إلي سجل الكوارث الحكومية الممتد منذ عدة سنوات.&lt;/p&gt;
 &lt;p&gt;والحقيقة أن الدويقة ليست سوي «نموذج» متكرر في طريقة تعامل الحكومة مع كل ما يتعلق بالناس ومشكلاتهم اليومية من صحة وتعليم وسكن ومواصلات وزراعة، فقد فشلت في وضع سياسة ناجحة لمواجهة هذه المشكلات، بل إن هذه السياسة في حد ذاتها تحولت إلي سبب رئيسي وراء تكرار هذه الكوارث.&lt;/p&gt;
 &lt;p&gt;واختصرت المعالجة الحكومية أسباب هذه الكوارث في مشكلة رئيس حي، أو في عدم وعي الناس، أو فساد هنا أو هناك، وهي كلها مسائل قد تكون صحيحة، ولكنها في الحقيقة لا تقدم تفسيراً مقنعاً لأسباب تكرار مثل هذا النوع من الكوارث،&lt;/p&gt;
@@ -235,7 +235,7 @@
         <link rel="alternate" type="text/html" href="https://el20at.com/articles/masr-n17557/"/>
         <id>https://el20at.com/articles/masr-n17557/</id>
         
-        <content type="html" xml:base="https://el20at.com/articles/masr-n17557/">&lt;figure&gt;&lt;img src=&quot;/media/masr.20at.com/siteassets/images/takhateef/masryalyom.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+        <content type="html" xml:base="https://el20at.com/articles/masr-n17557/">&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/masr.20at.com/siteassets/images/takhateef/masryalyom.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
 &lt;p&gt;ان من الصعب علي أكثر المتفائلين بدور الرأسمالية المصرية أن يتصور أن يأتي اليوم الذي يتحول فيه سلوك بعض رجال الأعمال المصريين إلي سلوك عصابات، ويتحول دور الرأسمالية في خلق منظومة قيم تحث علي العمل والجدية والابتكار، إلي سلوكيات مشينة تقدم أسوأ نموذج لعموم المصريين.&lt;/p&gt;
 &lt;p&gt;والمؤكد أن خطورة حالة هشام طلعت ليست في مناقشتها من زاوية أنها حالة فردية أم لا، إنما في كونها عاكسة لبيئة ونظام صنعها ودعمها حتي آخر لحظة، فالرجل من أركان مجموعة المال والسياسة الحاكمة، وهو قيادي في الحزب الحاكم ومقرب من مجموعة الفكر الجديد،&lt;/p&gt;
 &lt;p&gt;وبالتالي إذا كان اتهامه بهذه الجريمة أمراً فردياً فإن الظروف التي ساعدته علي الصعود المالي والسياسي لا تجعل جريمته مجرد حالة فردية، إنما هي جريمة نظام بأكمله صارت رموزه الاقتصادية تحمل كل هذا السواد تجاه البشر.&lt;/p&gt;
@@ -280,7 +280,7 @@
         <link rel="alternate" type="text/html" href="https://el20at.com/articles/masr-egyptian-newspapers-10005/"/>
         <id>https://el20at.com/articles/masr-egyptian-newspapers-10005/</id>
         
-        <content type="html" xml:base="https://el20at.com/articles/masr-egyptian-newspapers-10005/">&lt;figure&gt;&lt;img src=&quot;/media/masr.20at.com/siteassets/images/takhateef/masryalyom.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+        <content type="html" xml:base="https://el20at.com/articles/masr-egyptian-newspapers-10005/">&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/masr.20at.com/siteassets/images/takhateef/masryalyom.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
 &lt;p&gt;حين يكشف المقدم علي رزق، رئيس وحدة الإطفاء في مجلسي الشعب والشوري، أنه أرسل 50 مذكرة تحذيرية لقادة المجلس المحترق، يحذرهم فيها من غياب نظام متطور للإطفاء، ويطالبهم بضرورة رفع كفاءة المباني وإنشاء نظام حديث للإنذار، ولا يتلقي أي رد علي مدار ما يقرب من عام، نصبح أمام مشهد نادر للتبلد وانعدام المسؤولية، عودنا عليه الحكم الحالي منذ عقود وبات يهدد كل شيء.&lt;/p&gt;
 &lt;p&gt;ومع أن حالة المقدم رزق ليست هي القاعدة داخل أجهزة الدولة المختلفة، إلا أنها بالتأكيد مازالت موجودة، وهناك كثير من العناصر التي تعمل في صمت ونزاهة داخل هذه الأجهزة رغم كل الانهيار الذي أصابها.&lt;/p&gt;
 &lt;p&gt;والحقيقة أن حالة اللامبالاة، التي أصابت المجتمع المصري مؤخرًا، جعلته في وضع عاجز، ليس فقط عن تحسين أوضاعه إنما أيضا عن مواجهة سلبياته، وصار الخروج من كارثة مجرد ممر للدخول إلي أخري.&lt;/p&gt;
@@ -341,7 +341,7 @@
         <link rel="alternate" type="text/html" href="https://el20at.com/articles/masr-egyptian-newspapers-9819/"/>
         <id>https://el20at.com/articles/masr-egyptian-newspapers-9819/</id>
         
-        <content type="html" xml:base="https://el20at.com/articles/masr-egyptian-newspapers-9819/">&lt;figure&gt;&lt;img src=&quot;/media/masr.20at.com/siteassets/images/takhateef/masryalyom.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+        <content type="html" xml:base="https://el20at.com/articles/masr-egyptian-newspapers-9819/">&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/masr.20at.com/siteassets/images/takhateef/masryalyom.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
 &lt;p&gt;الفارق بين دولة الجباية ودولة القانون، أن الأولي هدفها جلب الأموال بكل الطرق غير المشروعة حتي لو سحقت مواطنيها، أما دولة القانون فهي التي تسن التشريعات بغرض تحسين أحوال هؤلاء المواطنين، وبناء وطن يسوده العدل واحترام القانون.&lt;/p&gt;
 &lt;p&gt;والمؤكد أن قانون المرور الجديد هو نموذج «لحالة الجباية» التي تصاعدت في مصر مؤخرا، رغم أنه ببعض الحس والجهد كان يمكن للحكم أن يقدم قانوناً يحسن من حالة المرور، ولا يصبح هدفه جباية الأموال ونشر الفساد.&lt;/p&gt;
 &lt;p&gt;وكما سبق أن ذكرنا، فإن مصر كان يمكن لها، وهي دولة غير ديمقراطية، أن تبني نظاما إداريا به حد أدني من الكفاءة وعدم الفساد، وتسن قوانين تحترمها وتخدم بها مواطنيها، كما فعل كثير من الدول غير الديمقراطية، ولكن مصر في العقود الثلاثة الأخيرة فشلت تماما في التقدم نحو بناء نظام سياسي ديمقراطي، أو بناء نظام قانوني وإداري به حد أدني من الكفاءة والشفافية، وعاش الشعب المصري فترة سيئة في تاريخه صابرا تارة ومتعايشا بالفهلوة والشطارة تارة أخري.&lt;/p&gt;
@@ -381,7 +381,7 @@
         <link rel="alternate" type="text/html" href="https://el20at.com/articles/masr-n15437/"/>
         <id>https://el20at.com/articles/masr-n15437/</id>
         
-        <content type="html" xml:base="https://el20at.com/articles/masr-n15437/">&lt;figure&gt;&lt;img src=&quot;/media/masr.20at.com/siteassets/images/takhateef/masryalyom.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+        <content type="html" xml:base="https://el20at.com/articles/masr-n15437/">&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/masr.20at.com/siteassets/images/takhateef/masryalyom.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
 &lt;p&gt;لم يكن يتوقع أكثر المتشائمين أن تقدم الحكومة المصرية علي استخدام كل هذه القسوة، تجاه من دعوا للإضراب الافتراضي الذي احتضنته المواقع الإلكترونية، وكل هذا العنف بحق من قاموا بالإضراب الحقيقي في المحلة الكبري، بعيداً عن بعض التخريب الذي شابه.&lt;/p&gt;
 &lt;p&gt;ولم يكن يتخيل الكثيرون أن تقدم وزارة الداخلية علي اعتقال شابة صغيرة في عمر الزهور هي إسراء عبدالفتاح، وزميلتها نادية مبروك، رغم قرار النائب العام بالإفراج عنهما، في بادرة تهدم فكرة دولة القانون من أساسها.&lt;/p&gt;
 &lt;p&gt;ولأني أعرف جيداً إسراء عبدالفتاح، التي كثيرا ماحضرت ندوات سياسية وثقافية، واتسمت تعليقاتها بالحماس والبراءة الشديدة، واعتادت أن تتصل بي من حين لآخر لتعلق علي بعض ما أقول أو أكتب، وأحيانا لخجلها أو كما كانت تقول «لا ترغب في إزعاجي»،&lt;/p&gt;
@@ -460,7 +460,8 @@
         <link rel="alternate" type="text/html" href="https://el20at.com/articles/masr-egyptian-newspapers-6764/"/>
         <id>https://el20at.com/articles/masr-egyptian-newspapers-6764/</id>
         
-        <content type="html" xml:base="https://el20at.com/articles/masr-egyptian-newspapers-6764/">&lt;p&gt;ربما من الصعب أن نجد بلداً يحتفل بعيده الوطني، كما تحتفل مصر بعيد ثورة ٢٣ يوليو ١٩٥٢، ومن المستحيل أن نجد مناسبة عاكسة لكل ما نشهده من فوضي في المجال السياسي والاجتماعي، مثلما هو الحال بالنسبة لطريقة احتفال الحكم بعيد الاستقلال الوطني.&lt;/p&gt;
+        <content type="html" xml:base="https://el20at.com/articles/masr-egyptian-newspapers-6764/">&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/admins.20at.com/cherine/l_0814.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+&lt;p&gt;ربما من الصعب أن نجد بلداً يحتفل بعيده الوطني، كما تحتفل مصر بعيد ثورة ٢٣ يوليو ١٩٥٢، ومن المستحيل أن نجد مناسبة عاكسة لكل ما نشهده من فوضي في المجال السياسي والاجتماعي، مثلما هو الحال بالنسبة لطريقة احتفال الحكم بعيد الاستقلال الوطني.&lt;/p&gt;
 &lt;p&gt;والحقيقة أن لكل نظام سياسي قيماً أساسية تعتبر هي إطاره العام ومصدر شرعيته، ومن خلال الإيمان بها يخرج كثير من السياسات والممارسات الفرعية ذات الطابع التفصيلي، وهو الأمر الذي بدا غائبا في الحالة المصرية، منذ أن قبل الرئيس مبارك، منذ ما يقرب من عقدين، دعوة من الحكومة البريطانية في يوم ٢٣ يوليو لزيارة إنجلترا، معتبرا أن هذا اليوم &quot;أجازة&quot; في مصر ويمكن الاستفادة منه &quot;بالعمل&quot;.&lt;/p&gt;
 &lt;p&gt;والحقيقة أن هذا فهم خاص في التعامل مع العيد الوطني، وهو الأمر الذي انتقل إلي كثير من مؤسساتنا الحكومية ومنها وزارة الخارجية، وأصبح أمرا مخجلا أن تقوم كثير من سفارتنا في الخارج بالاحتفال بذكري ثورة ٢٣ يوليو يوم ١٩ أو ٢٢ أو ١٨ تبعا لليوم الإجازة، أو إرضاء لمسؤولين في تلك الدول يرغبون في أخذ إجازتهم قبل ٢٣ يوليو، وفي أحيان أخري لأسباب أكثر &quot;تفاهة &quot; من ذلك.&lt;/p&gt;
 &lt;p&gt;والسؤال الذي لم نطرحه علي أنفسنا: هل فكرت ـ مجرد تفكير ـ سفارة فرنسية أو أمريكية واحدة، أن تعدل موعد الاحتفال بعيد الثورة الفرنسية من ١٤ يوليو، أو عيد الاستقلال الأمريكي من ٤ يوليو إلي يوم آخر؟! بالطبع لا، وهل خطر علي بال مسؤول كبير أو صغير في هذه البلدان أن يعدل في موعد العيد الوطني لبلاده علي اعتبار أنه يوم مثل باقي الأيام &quot;وما حدش واخد باله &quot;. لقد ظل احتفال هذه البلدان بالعيد الوطني يتم في موعده بالثانية، والاحتفال الذي تقيمه سفارات هذه الدول في بلادنا لا يمكن تقديمه أو تأخيره ساعة واحدة.&lt;/p&gt;
@@ -531,6 +532,7 @@
         <id>https://el20at.com/articles/20at-archive-5351/</id>
         
         <content type="html" xml:base="https://el20at.com/articles/20at-archive-5351/">&lt;p&gt;ولكنه لم يحدث بل لم يشعر الحكم حتي بأهمية تعديل المادة ٧٧ من أجل فتح الباب أمام منافسة من داخله&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/admins.20at.com/masr/hashaes.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
 &lt;p&gt;مدهشة حقا طريقة تعامل الحكومة مع التعديلات الدستورية، ومدهشة أيضا الطريقة التي صاغ بها «ترزية الدساتير» الجدد عبارات المواد الدستورية بطريقة ركيكة تعكس غياب حد أدني من الحس السياسي والثقافة القانونية.&lt;/p&gt;
 &lt;p&gt;والمؤكد أن قطاعا واسعا من النخبة المصرية كان يأمل في تغيير ولو محدود للأمام، يعبر عن النظام بمعناه الواسع، وليس توازنات الحكم بالمعني الضيق، ويفتح الباب أمام أشكال للمنافسة السياسية مفهومة وشفافة ولو من داخل النظام وبين أجنحته المختلفة المرئي منها وغير المرئي، ولكنها جاءت بعد كل هذا الصراخ بلا طحن، وصيغت التعديلات الدستورية بصورة أسوأ مما توقع من لايزالون متفائلين.&lt;/p&gt;
 &lt;p&gt;والحقيقة أن من بين الـ ٣٤ مادة من مواد الدستور التي أجري عليها تعديلات، مجموعة «المواد الاشتراكية» التي كان يجب تغييرها منذ زمن، ولكن المفارقة أن المادة الوحيدة التي كان تغييرها سيمثل خطوة حقيقية إلي الأمام، كانت إلغاء نسبة الـ٥٠% «عمال وفلاحين» من مجلس الشعب،&lt;/p&gt;
@@ -607,6 +609,7 @@
         <id>https://el20at.com/articles/masr-429/</id>
         
         <content type="html" xml:base="https://el20at.com/articles/masr-429/">&lt;p&gt;وتعد هذه المرة من المرات النادرة منذ عقود التي يتحدث فيها أحد رؤساء الوزراء في أمر سياسي، ولأن الرجل اضطر أن يتكلم في السياسة بعد أن أصبح رئيس وزراء، فلم يتابع ما توافقت عليه النخبة السياسية المصرية&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/admins.20at.com/masr/mahde.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
 &lt;p&gt;مدهشة حقا تصريحات رئيس الوزراء المصري التي أطلقها مؤخرا في ختام أعمال منتدي شرم الشيخ العالمي، حين أكد علي أن مصر دولة علمانية، وأنها ترفض مشروع الإخوان في إقامة دولة دينية، ودعا إلي التحقق من صفة المرشحين في الانتخابات التشريعية القادمة لمعرفة ما إذا كانوا يحملون فصائل &quot;دم إخوانية&quot; أم لا.&lt;/p&gt;
 &lt;p&gt;مطالبا باستبعاد المستقلين من الذين لا يهرولون إلي الحزب الحاكم عقب إعلان النتائج، من الترشح في الانتخابات التشريعية.&lt;/p&gt;
 &lt;p&gt;وتعد هذه المرة من المرات النادرة منذ عقود التي يتحدث فيها أحد رؤساء الوزراء في أمر سياسي، ولأن الرجل اضطر أن يتكلم في السياسة بعد أن أصبح رئيس وزراء، فلم يتابع ما توافقت عليه النخبة السياسية المصرية (الغريب عنها) من تبني تعبير الدولة المدنية والدستور المدني عوضا عن لفظ علماني لما له من صدي سلبي في نفوس قطاعات واسعة من المصريين يبدو فيها أنه ضد الدين.&lt;/p&gt;

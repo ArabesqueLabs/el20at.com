@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ar">
     <title>أرشيف عشرينات - diana-makld</title>
-    <subtitle>أرشيف محتوى بوابة عشرينات (فبراير ٢٠٠٤ – مارس ٢٠١٠): ١٥٬٥٧٦ مقالًا استعدناها من أرشيف الإنترنت.</subtitle>
+    <subtitle>أرشيف محتوى بوابة عشرينات (فبراير ٢٠٠٤ – مارس ٢٠١٠): ١٥٬٥٨٣ مقالًا استعدناها من أرشيف الإنترنت.</subtitle>
     <link rel="self" type="application/atom+xml" href="https://el20at.com/authors/diana-makld/atom.xml"/>
     <link rel="alternate" type="text/html" href="https://el20at.com"/>
     <generator uri="https://www.getzola.org/">Zola</generator>
@@ -27,7 +27,8 @@
         <link rel="alternate" type="text/html" href="https://el20at.com/articles/masr-n17143/"/>
         <id>https://el20at.com/articles/masr-n17143/</id>
         
-        <content type="html" xml:base="https://el20at.com/articles/masr-n17143/">&lt;p&gt;في مصر هناك 162 ألف مدوّن غالبيتهم من الشباب..&lt;/p&gt;
+        <content type="html" xml:base="https://el20at.com/articles/masr-n17143/">&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/masr.20at.com/siteassets/images/takhateef/sharqawsat.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
+&lt;p&gt;في مصر هناك 162 ألف مدوّن غالبيتهم من الشباب..&lt;/p&gt;
 &lt;p&gt;تبلغ نسبة المدونين المصريين من المدونين العرب 30%..&lt;/p&gt;
 &lt;p&gt;إنها بعض من معطيات وأرقام رسمية أعلنها «مركز المعلومات ودعم اتخاذ القرار» التابع لمجلس الوزراء المصري أعلنها قبل أسابيع.&lt;/p&gt;
 &lt;p&gt;التقرير المسهب الصادر عن هذا المركز على قدر أهميته لكنه يثير تساؤلات ليست عابرة.&lt;/p&gt;
@@ -98,6 +99,7 @@
         <id>https://el20at.com/articles/20at-archive-5292/</id>
         
         <content type="html" xml:base="https://el20at.com/articles/20at-archive-5292/">&lt;p&gt;فمدونة كريم لا تزال متاحة لمن يريد الاطلاع عليها وحجم التضامن معه ومع مدونين آخرين في ازدياد يدل عليه حجم الحملات التضامنية الالكترونية وأعداد المنضوين فيها&lt;/p&gt;
+&lt;figure&gt;&lt;img src=&quot;https://media.el20at.com/media/admins.20at.com/masr/3amer.jpg&quot; alt=&quot;&quot; loading=&quot;lazy&quot;&gt;&lt;/figure&gt;
 &lt;p&gt;قررّ القضاء المصري سجن المدوّن عبد الكريم نبيل سليمان، المعروف باسم «كريم عامر»، لمدة أربع سنوات، منها ثلاثٌ بتهمة ازدراء الأديان وسنة بتهمة إهانة رئيس الجمهورية.&lt;/p&gt;
 &lt;p&gt;ولعل هذا الحكم غير المسبوق بحقّ مدون مصري انتقد المؤسسة التعليمية الدينية واتهمها بنشر أفكار متطرفة، كما انتقد السلطات الحاكمة في مصر عبر شبكة الانترنت، هو واحد من ذروات المواجهة بين المدونين والمؤسسات الحاكمة والمؤسسات التقليدية في منطقتنا العربية التي تراوحت الملاحقات فيها ما بين الاعتقال والسجن والتعذيب وأحياناً القتل.&lt;/p&gt;
 &lt;p&gt;قبل الأشهر الأخيرة التي شهدت ارتفاعاً في وتيرة ونوعية ملاحقة المدونين واعتقالهم وصولا إلى سجنهم، كما في حالة عامر، كانت العديد من الانتقادات التي تطلقها أوساط محافظة ومتشددة حول دور شبكة الانترنت ومستخدميها في العالم العربي تنطلق من فكرة تبسيطية قائمة على اختزال دور شبكة المعلومات الالكترونية هذه، بكونها وسيلة للتسلية والدردشة وبأنها منبر للإباحية. لاحقاً، أضيف إلى هذه الاتهامات عنوان آخر هو أن الانترنت باتت سلاحاً جديداً بيد الجماعات المتشددة، وهو كذلك.&lt;/p&gt;
